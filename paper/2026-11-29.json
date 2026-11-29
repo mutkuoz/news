@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Anthropic Closes a $93.5 Billion IPO, and the Market Is Still Deciding What It Is Worth",
+  "deck": "The first major frontier AI lab to go public raised about $119.5 billion in total and has traded above and below its $83 offer price",
+  "body": [
+   "Anthropic has closed its initial public offering, selling 1.127 billion Class A shares at $83 each, including the underwriters' full option to buy 147 million more. The sale raised about $93.5 billion gross, of which roughly $91.6 billion went to the company and the rest to selling stockholders.",
+   "A concurrent private placement of Class N shares added about $26.0 billion, bringing total gross proceeds to roughly $119.5 billion. The shares trade on the Nasdaq Global Select Market under the symbol ANT, and trading began on 19 November.",
+   "The first days were rough. According to the Associated Press, the stock hit a high of $115 on its first day, then slid. On Friday it rose 11% to $91.88, still well below that peak but above the $83 offer price, as Wall Street posted its best week since April 2025 with the S&P 500 up 5.6%.",
+   "The company is also showing what it sells. Its latest models, Claude Fable 5.2 and Mythos 5.2, were released on 9 November and produce output up to 30% faster than the 5.1 versions. Anthropic's own interviews with 58 customers found firms mostly use AI to raise output, and that the visible labour effect is less hiring and fewer contractors rather than layoffs.",
+   "The page announcing the close does not state an IPO valuation, so any figure for the company's market value should be treated as an estimate until a filing says otherwise."
+  ],
+  "image": {
+   "src": "/assets/times/news-ipo-close.jpg",
+   "alt": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+   "caption": "Anthropic's announcement graphic for the close of its initial public offering.",
+   "credit": "Photo: anthropic.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read Anthropic's 'Working with AI' research post and note which tasks it says companies hand to coding agents; it is a map of where junior technical work is shifting.",
+    "Skim the closing announcement and a recent Fable 5.2 page for how the company describes its models, then try Fable on one real project to compare its speed and cost against what you use now."
+   ]
+  },
+  "source": "https://www.anthropic.com/news/ipo-close"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Ankara Ratifies a 10-Year Defence Pact With Saudi Arabia and Pakistan",
+   "body": [
+    "Pakistan and Türkiye pledged on 27 November to support Saudi Arabia against continuing Houthi attacks, after more than two hours of three-way talks in Islamabad under the Joint Mecca Defense Agreement. President Erdoğan has completed Türkiye's ratification of the pact.",
+    "Pakistan describes the agreement as defensive, and its defence minister said Pakistan would use 'whatever means are available' to defend Saudi Arabia. The pact runs for 10 years with a secretariat based in Saudi Arabia, and the three countries also backed diplomatic efforts to ease regional tensions."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Anthropic Lets Claude Agents Rewrite Its Own API in Rust",
+   "body": [
+    "Anthropic says it used Claude agents to move its Messages API from Python to Rust. The agents compared the two implementations against live requests and fixed the differences, under human review.",
+    "The company reports about 70% lower processor use per request and a 20% shorter median time to the first response token."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,297.49",
+   "change": "+1.60%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,129.50",
+   "change": "+2.31%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,774.94",
+   "change": "+1.18%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$150.49",
+   "change": "+0.80%"
+  },
+  {
+   "name": "Intel",
+   "value": "$57.40",
+   "change": "+5.38%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,977",
+   "change": "+2.18%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "50.77",
+   "change": "+0.19%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$95.44",
+   "change": "+0.88%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,640",
+   "change": "+2.94%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$59,203",
+   "change": "−1.11%"
+  }
+ ],
+ "markets_note": "Closing prices from paper_data.py; US indices are Friday's close.",
+ "weather": {
+  "now": "12° / 2°",
+  "cond": "overcast",
+  "summary": "Now 2°C, feels like 0°C, humidity 71%.",
+  "days": [
+   {
+    "d": "SUN",
+    "c": "Sunny",
+    "t": "12° / 2°"
+   },
+   {
+    "d": "MON",
+    "c": "Cloudy",
+    "t": "6° / 2°"
+   },
+   {
+    "d": "TUE",
+    "c": "Light snow",
+    "t": "3° / 0°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "$93.5B",
+   "text": "gross raised in Anthropic's IPO at $83 a share"
+  },
+  {
+   "big": "5.6%",
+   "text": "S&P 500 gain this week, its best since April 2025"
+  },
+  {
+   "big": "70%",
+   "text": "lower CPU per request after Anthropic's Rust migration"
+  }
+ ]
+}
