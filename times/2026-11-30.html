@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>The Utku Times &mdash; Monday, November 30, 2026</title>
+	<meta name="description" content="The Messages API now uses about 70% less CPU and 80% less memory per request. The hard part was proving the new code was right." />
+	<link rel="canonical" href="https://news.utku.space/times/" />
+	<meta name="author" content="Mehmet Utku Öztürk" />
+	<meta name="robots" content="noindex, nofollow" />
+	<meta name="theme-color" content="#f6f3ea" />
+	<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+	<link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+	<meta property="og:type" content="article" />
+	<meta property="og:site_name" content="The Utku Times" />
+	<meta property="og:title" content="The Utku Times &mdash; Monday, November 30, 2026" />
+	<meta property="og:description" content="The Messages API now uses about 70% less CPU and 80% less memory per request. The hard part was proving the new code was right." />
+
+	<link rel="preload" href="/assets/fonts/unifrakturcook-bold-latin.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="preload" href="/assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="stylesheet" href="/assets/fonts.css" />
+
+<style>
+@font-face {
+	font-family: 'UnifrakturCook'; font-style: normal; font-weight: 700; font-display: swap;
+	src: url(/assets/fonts/unifrakturcook-bold-latin.woff2) format('woff2');
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+	--paper: #fbfaf6; --desk: #e4e0d4; --ink: #121212; --ink2: #333; --muted: #6b6860; --rule: #121212; --hair: rgba(18,18,18,.22);
+	--serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+	--display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+	--black: 'UnifrakturCook', 'Playfair Display', Georgia, serif;
+}
+html { background: var(--desk); }
+body { font-family: var(--serif); color: var(--ink); line-height: 1.42; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+::selection { background: var(--ink); color: var(--paper); }
+
+/* ── toolbar (screen only) ─────────────────────────────────────────── */
+.bar { position: sticky; top: 0; z-index: 50; display: flex; gap: 1.2rem; align-items: center; justify-content: space-between;
+	padding: .55rem 1.2rem; background: rgba(228,224,212,.92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--hair);
+	font-size: .86rem; }
+.bar a, .bar button { color: var(--ink); text-decoration: none; background: none; border: 0; font: inherit; cursor: pointer; }
+.bar a:hover, .bar button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.bar .brand { font-family: var(--display); font-style: italic; font-weight: 600; }
+.bar nav { display: flex; gap: 1.2rem; }
+
+/* ── the sheets ────────────────────────────────────────────────────── */
+.wrap { padding: 1.6rem 1rem 3rem; }
+.sheet { position: relative; background: var(--paper); max-width: 62rem; margin: 0 auto 2.2rem; padding: 1.5rem 1.6rem 1rem;
+	box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 10px 40px rgba(0,0,0,.18); }
+
+.flag { text-align: center; }
+.tagline { font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink2); }
+.nameplate { font-family: var(--black); font-weight: 700; font-size: clamp(2.8rem, 10.5vw, 5.8rem); line-height: 1.02; margin: .15rem 0 .35rem; letter-spacing: .005em; }
+.folio-bar { display: flex; justify-content: space-between; gap: .6rem; padding: .3rem 0; border-top: 3px double var(--rule); border-bottom: 1px solid var(--rule);
+	font-size: .68rem; letter-spacing: .09em; text-transform: uppercase; }
+
+.cols { display: grid; grid-template-columns: minmax(0, 2.15fr) minmax(0, 1fr); margin-top: .6rem; }
+.main { padding-right: 1.1rem; border-right: 1px solid var(--rule); }
+.side { padding-left: 1.1rem; }
+@media screen and (max-width: 760px) { .cols { grid-template-columns: 1fr; } .main { padding-right: 0; border-right: 0; } .side { padding-left: 0; margin-top: 1.2rem; border-top: 1px solid var(--rule); padding-top: .8rem; } }
+
+.kicker { font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2); font-weight: 600; }
+.lead-h { font-family: var(--display); font-weight: 800; font-size: clamp(1.8rem, 5.2vw, 2.9rem); line-height: 1.04; letter-spacing: -.01em; margin: .15rem 0 .3rem; }
+.deck { font-style: italic; font-size: 1.02rem; color: var(--ink2); margin-bottom: .6rem; }
+
+/* halftone: grayscale photo, crushed contrast, dot screen on top */
+.photo { margin: .3rem 0 .45rem; }
+.halftone { position: relative; aspect-ratio: 16 / 7; overflow: hidden; background: #111; }
+.halftone img, .halftone svg { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1) contrast(1.35) brightness(.95); }
+.halftone svg { filter: none; }
+.halftone::after { content: ''; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply;
+	background-image: radial-gradient(circle at center, #000 0 .8px, transparent 1.25px); background-size: 3.4px 3.4px; opacity: .38; }
+.photo figcaption { font-size: .68rem; color: var(--muted); margin-top: .25rem; line-height: 1.3; }
+.photo .credit { font-style: italic; }
+
+.lead-body { column-count: 2; column-gap: 1.1rem; column-rule: 1px solid var(--hair); text-align: justify; hyphens: auto; font-size: .92rem; line-height: 1.38; }
+.lead-body p { margin-bottom: .5rem; text-indent: 1em; }
+.lead-body p:first-child { text-indent: 0; }
+.lead-body p:first-child::first-letter { font-family: var(--display); font-weight: 800; float: left; font-size: 3.1em; line-height: .82; padding: .04em .08em 0 0; }
+@media screen and (max-width: 560px) { .lead-body { column-count: 1; } }
+.box { break-inside: avoid; border: 1px solid var(--rule); box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--rule); padding: .55rem .7rem; margin: .5rem 0 .3rem; text-align: left; background: var(--paper); }
+.box h4 { font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .3rem; }
+.box ol { padding-left: 1.1rem; font-size: .86rem; line-height: 1.35; }
+.box li { margin-bottom: .3rem; }
+.src { font-size: .64rem; color: var(--muted); margin: .3rem 0 .5rem; border-bottom: 1px solid var(--rule); padding-bottom: .5rem; }
+.src a { text-decoration: none; border-bottom: 1px solid var(--hair); }
+
+.secondary { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.sec { padding: 0 .9rem 0 0; font-size: .86rem; line-height: 1.36; text-align: justify; hyphens: auto; }
+.sec + .sec { padding: 0 0 0 .9rem; border-left: 1px solid var(--hair); }
+.sec h3 { font-family: var(--display); font-size: 1.12rem; line-height: 1.12; margin: .1rem 0 .3rem; text-align: left; }
+.sec p { margin-bottom: .4rem; }
+@media screen and (max-width: 560px) { .secondary { grid-template-columns: 1fr; } .sec + .sec { padding: .6rem 0 0; border-left: 0; border-top: 1px solid var(--hair); margin-top: .6rem; } .sec { padding-right: 0; } }
+
+/* sidebar */
+.side h5 { font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; border-top: 3px double var(--rule); border-bottom: 1px solid var(--rule); padding: .22rem 0; margin: .8rem 0 .35rem; }
+.side h5:first-child { margin-top: 0; }
+.side table { width: 100%; border-collapse: collapse; font-size: .8rem; font-variant-numeric: tabular-nums; }
+.mkt th { text-align: left; font-weight: 500; padding: .13rem 0; }
+.mkt td { text-align: right; padding: .13rem 0 .13rem .4rem; font-weight: 600; }
+.mkt tr { border-bottom: 1px dotted var(--hair); }
+.mkt .chg { font-weight: 500; font-style: italic; min-width: 3.6rem; }
+.mkt .up::before { content: '▲ '; font-size: .6em; vertical-align: .1em; }
+.mkt .dn::before { content: '▼ '; font-size: .6em; vertical-align: .1em; }
+.small { font-size: .68rem; color: var(--muted); margin-top: .25rem; line-height: 1.32; }
+.wx-now b { font-family: var(--display); font-size: 1.7rem; font-weight: 800; }
+.wx-now span { font-style: italic; font-size: .8rem; color: var(--ink2); margin-left: .3rem; }
+.wx { margin-top: .4rem; }
+.wx th { text-align: left; font-size: .64rem; letter-spacing: .1em; padding: .14rem 0; width: 2.4rem; }
+.wx td:last-child { text-align: right; }
+.wx tr { border-top: 1px solid var(--hair); }
+.inside { list-style: none; font-size: .78rem; }
+.inside li { display: grid; grid-template-columns: 2rem 1fr; gap: .3rem; padding: .32rem 0; border-top: 1px solid var(--hair); }
+.inside li:first-child { border-top: 0; }
+.inside b { font-size: .68rem; letter-spacing: .06em; }
+.inside strong { display: block; font-weight: 600; line-height: 1.22; }
+.inside span { color: var(--muted); font-size: .72rem; line-height: 1.25; display: block; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 3px double var(--rule); border-bottom: 1px solid var(--rule); margin-top: .8rem; }
+.stat { padding: .45rem .9rem .5rem; }
+.stat + .stat { border-left: 1px solid var(--rule); }
+.stat b { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(1.5rem, 4.6vw, 2.4rem); line-height: 1; letter-spacing: -.01em; }
+.stat span { display: block; font-size: .68rem; color: var(--ink2); line-height: 1.28; margin-top: .22rem; }
+@media screen and (max-width: 560px) { .stats { grid-template-columns: 1fr; } .stat + .stat { border-left: 0; border-top: 1px solid var(--rule); } }
+
+.folio { display: flex; justify-content: space-between; margin-top: .55rem; padding-top: .3rem; border-top: 1px solid var(--rule);
+	font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2); }
+
+/* ── back page ─────────────────────────────────────────────────────── */
+.back-head { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; padding-bottom: .35rem; border-bottom: 3px double var(--rule);
+	font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; }
+.mini-flag { font-family: var(--black); font-size: 1.7rem; letter-spacing: 0; text-transform: none; line-height: 1; }
+.puz-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--rule); padding-bottom: .2rem; margin-bottom: .5rem; }
+.puz-head h3 { font-family: var(--display); font-size: 1.15rem; }
+.puz-head span { font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+
+.sudoku-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.1rem; }
+.sudoku-row .sudoku + .sudoku { padding-left: 1.1rem; border-left: 1px solid var(--hair); }
+@media screen and (max-width: 760px) { .sudoku-row { grid-template-columns: 1fr; } .sudoku-row .sudoku + .sudoku { padding-left: 0; border-left: 0; } }
+.sudoku-row > .private { grid-column: 1 / -1; margin-top: .3rem; }
+.sudoku { margin-bottom: .9rem; }
+
+/* page 2: the whole daily brief, newspaper columns */
+.brief-cols { column-count: 3; column-gap: 1.1rem; column-rule: 1px solid var(--hair); margin-top: .7rem; }
+@media screen and (max-width: 900px) { .brief-cols { column-count: 2; } }
+@media screen and (max-width: 560px) { .brief-cols { column-count: 1; } }
+.bsec { margin-bottom: .7rem; }
+.bsec h3 { break-after: avoid; font-family: var(--display); font-size: 1rem; font-weight: 800; letter-spacing: .01em; border-top: 3px double var(--rule); border-bottom: 1px solid var(--rule); padding: .18rem 0; margin-bottom: .1rem; }
+.bsec ul { list-style: none; }
+.bsec li { break-inside: avoid; font-size: .84rem; line-height: 1.34; text-align: justify; hyphens: auto; padding: .38rem 0; border-top: 1px solid var(--hair); }
+.bsec li:first-child { border-top: 0; }
+.bsec li a { text-decoration: none; border-bottom: 1px solid var(--hair); font-size: .78em; font-style: italic; color: var(--ink2); }
+.bsec li a:hover { border-color: var(--ink); }
+.sudoku figcaption { display: flex; justify-content: space-between; align-items: baseline; font-size: .72rem; margin-bottom: .22rem; }
+.sudoku figcaption span { font-size: .6rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.sdgrid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); width: 100%; max-width: 19rem; margin: 0 auto; border: 2px solid var(--ink); }
+.sd { position: relative; border: 1px solid var(--hair); aspect-ratio: 1; display: flex; align-items: center; justify-content: center; padding: 0; font: 700 clamp(.75rem, 2.6vw, 1.1rem)/1 var(--display); }
+.sd.c3 { border-right: 2px solid var(--ink); } .sd.r3 { border-bottom: 2px solid var(--ink); }
+.sd.g { background: rgba(18,18,18,.06); }
+.sd input { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; text-align: center; font: 500 clamp(.75rem, 2.4vw, 1rem)/1 var(--serif); color: #1f3a8a; outline: none; padding: 0; }
+.sd input:focus { background: rgba(18,18,18,.1); }
+
+.private { margin-top: 1rem; padding: .7rem .9rem .9rem; border: 1px solid var(--rule); box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--rule); }
+.unlock { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; font-size: .86rem; }
+.unlock input[type=password] { font: inherit; padding: .25rem .5rem; border: 1px solid var(--rule); background: var(--paper); min-width: 12rem; }
+.unlock button { font: inherit; padding: .25rem .9rem; border: 1px solid var(--rule); background: var(--ink); color: var(--paper); cursor: pointer; }
+.unlock .rem { font-size: .76rem; color: var(--muted); display: flex; gap: .3rem; align-items: center; }
+.err { width: 100%; color: #a11; font-size: .76rem; min-height: 1em; }
+.priv-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 0 1.2rem; }
+@media screen and (max-width: 760px) { .priv-grid { grid-template-columns: 1fr; } }
+.priv-col h4 { font-size: .66rem; letter-spacing: .13em; text-transform: uppercase; border-bottom: 1px solid var(--rule); padding-bottom: .2rem; margin-bottom: .35rem; }
+.agenda, .radar { list-style: none; font-size: .82rem; line-height: 1.32; }
+.agenda li { display: grid; grid-template-columns: 5.6rem 1fr; gap: .4rem; padding: .3rem 0; border-top: 1px solid var(--hair); }
+.agenda li:first-child, .radar li:first-child { border-top: 0; }
+.ev-when { font-size: .7rem; letter-spacing: .04em; }
+.ev-when b { display: block; text-transform: uppercase; }
+.ev-note { display: block; color: var(--muted); font-size: .72rem; }
+.radar li { display: grid; grid-template-columns: 4.4rem 1fr; gap: .5rem; padding: .35rem 0; border-top: 1px solid var(--hair); }
+.radar .tag { font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); align-self: start; text-align: center; padding: .1rem .2rem; }
+.radar .when { font-style: italic; color: var(--ink2); font-size: .74rem; margin-left: .25rem; }
+.radar p { color: var(--ink2); font-size: .76rem; margin-top: .08rem; }
+.radar a { text-decoration: none; border-bottom: 1px solid var(--hair); }
+.priv-note { margin-top: .6rem; font-size: .74rem; font-style: italic; color: var(--ink2); }
+.muted { color: var(--muted); font-size: .82rem; }
+
+.key { margin-top: .7rem; font-size: .66rem; color: var(--muted); }
+.key summary { cursor: pointer; letter-spacing: .1em; text-transform: uppercase; }
+.key p { margin-top: .3rem; word-break: break-all; line-height: 1.35; }
+
+/* ── archive list ──────────────────────────────────────────────────── */
+.prevs { max-width: 62rem; margin: 0 auto 2rem; padding: 0 .4rem; font-size: .86rem; }
+.prevs h2 { font-family: var(--display); font-size: 1rem; margin-bottom: .4rem; }
+.prevs a { display: grid; grid-template-columns: 7.5rem 3.5rem 1fr; gap: .6rem; padding: .35rem 0; border-top: 1px solid var(--hair); text-decoration: none; }
+.prevs a:hover span:last-child { text-decoration: underline; }
+.prevs span:nth-child(-n+2) { color: var(--muted); font-size: .76rem; }
+
+/* ── print: two A4 sheets, front and back ──────────────────────────── */
+@page { size: A4; margin: 8mm; }
+@media print {
+	html, body { background: #fff; }
+	.bar, .prevs, .key, .unlock { display: none !important; }
+	.wrap { padding: 0; }
+	html { font-size: 11.5px; }
+	.sheet { box-shadow: none; max-width: none; margin: 0; padding: 0; background: #fff; height: 280mm; overflow: hidden;
+		display: flex; flex-direction: column; page-break-after: always; break-after: page; }
+	.sheet:last-of-type { page-break-after: auto; break-after: auto; }
+	.cols, .brief-cols { flex: 1; min-height: 0; }
+	.bsec li { font-size: 1.12rem; line-height: 1.36; padding: .5rem 0; }
+	.bsec h3 { font-size: 1.3rem; }
+	.folio { margin-top: auto; }
+	.halftone { aspect-ratio: 16 / 6; }
+	.sudoku-row { grid-template-columns: 1fr 1fr; gap: 1.2rem 1.2rem; align-content: start; }
+	.sudoku-row .sudoku:nth-child(2) { padding-left: 1.2rem; border-left: 1px solid var(--hair); }
+	.sudoku-row .sudoku:nth-child(3) { padding-left: 0; border-left: 0; }
+	.sudoku-row > .private { grid-column: auto; margin-top: 0; align-self: start; }
+	.priv-grid { grid-template-columns: 1fr; gap: .8rem; }
+	.sdgrid { max-width: none; }
+	.sudoku figcaption { font-size: 1rem; }
+	.sd input { color: transparent; }
+	.halftone img { filter: grayscale(1) contrast(1.4); }
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+	<a class="brand" href="/times/">The Utku Times</a>
+	<nav>
+		<a href="#a2">the brief ↓</a>
+		<a href="#a-back">sudokus ↓</a>
+		<button type="button" onclick="window.print()">print</button>
+		<a href="/">the daily brief ↗</a>
+	</nav>
+</div>
+
+<main class="wrap">
+
+<article class="sheet front" id="a1">
+	<header class="flag">
+		<p class="tagline">All the news that fits, in three sheets</p>
+		<h1 class="nameplate">The Utku Times</h1>
+		<div class="folio-bar"><span>Vol. I &middot; No. 45</span><span>Monday, November 30, 2026</span><span>Ankara &middot; Free</span></div>
+	</header>
+	<div class="cols">
+		<div class="main">
+			<p class="kicker">AI &amp; Computing</p>
+			<h2 class="lead-h">Anthropic Rewrote Its Core API in Rust, and Let Claude Agents Do the Debugging</h2>
+			<p class="deck">The Messages API now uses about 70% less CPU and 80% less memory per request. The hard part was proving the new code was right.</p>
+			<figure class="photo"><div class="halftone"><img src="/assets/times/research-migrating-api-to-rust.jpg" alt="Illustration from Anthropic&#x27;s post on migrating the Messages API to Rust" loading="eager"></div><figcaption>Illustration from Anthropic's engineering post on the Python-to-Rust migration of its Messages API. <span class="credit">Photo: anthropic.com</span></figcaption></figure>
+			<div class="lead-body"><p>Anthropic has published an engineering account of how it moved its Messages API from Python to Rust. The service was built in 2023 as, in the company's words, basically a request forwarder. It later took on validation, prompt construction, tokenization, safety classification and streaming for every request, and API traffic grew about 1,800 times between early 2024 and fall 2026.</p><p>A first, partial rewrite in March 2026 moved only the output parser to Rust and cut CPU use by about 8 to 10 percent. Because each token crossed the Python-Rust boundary three times, the team judged the gain too small for the complexity. The full rewrite followed, with Claude writing the first version of the core request path in about a week.</p><p>Writing the code was not the bottleneck. Verification was. The roughly 700 existing integration tests were tied to the Python implementation, and an audit of ported tests found more than 100 weakened assertions. So the team used live production traffic as the test oracle, running Python and Rust side by side, replaying a single model reply to both, and logging only the shape of any difference, never user text.</p><p>Claude agents then worked through the mismatches. A coordinating agent grouped differences by fingerprint and assigned a worker agent to each. Each worker reproduced the bug in a sandbox, edited the Rust until the outputs matched, and added a test. Engineers reviewed the pull requests and decided whether a difference was a bug or an intended change. Input matches rose from about 24% in April to 99.6% by August.</p><p>The results: about 70% less CPU per request, more than 80% less memory, and a median time to first token about 20% lower on Claude Code requests, with traffic moved over gradually and no downtime. One caution from the post: an agent once proposed a shortcut that made outputs match but could not ship, because the verifier rewarded matching outputs rather than correct fixes.</p><aside class="box"><h4>What Utku should do</h4><ol><li>Read the post's test strategy section and try the idea on a small project of your own: run an old and a new implementation side by side on the same inputs and log only where they differ.</li><li>When you use coding agents, write the checks first (tests, diff logs, lint rules) and keep your own review on judgment calls, as the Anthropic team did.</li></ol></aside></div>
+			<p class="src">Anthropic, Migrating our Messages API to Rust (anthropic.com/research/migrating-api-to-rust)</p>
+			<div class="secondary"><article class="sec"><p class="kicker">Türkiye</p><h3>Turkey's Central Bank Lifts Its 2026 Inflation Forecast to 29.5%</h3><p>The Central Bank of the Republic of Türkiye raised its year-end 2026 inflation forecast to 29.5% in its November inflation report, according to an Anadolu-based report. It set interim targets of 21% for 2027, 13.5% for 2028 and 9% for 2029. Governor Fatih Karahan blamed the war in Iran and wider geopolitical tension, and the bank also raised its oil price assumptions for 2026 and 2027.</p></article><article class="sec"><p class="kicker">AI</p><h3>Claude Is Reported to Solve Two Open Black-Hole Physics Problems</h3><p>Anthropic says Claude completed a long-stalled calculation showing that the Hawking-Page transition, a sudden phase change, persists in a quantum theory where spacetime has no definite shape. It also derived an exact optimal ceiling, about c/9.1266, on how light the lightest black hole can be in the simplest version of the modular bootstrap for three-dimensional gravity. The claims come from Anthropic's own research post.</p></article></div>
+		</div>
+		<aside class="side">
+			<h5>Markets at a glance</h5>
+			<table class="mkt"><tr><th>S&amp;P 500</th><td>7,297.49</td><td class="chg up">+1.60%</td></tr><tr><th>Nasdaq</th><td>24,129.50</td><td class="chg up">+2.31%</td></tr><tr><th>Dow</th><td>50,774.94</td><td class="chg up">+1.18%</td></tr><tr><th>Nvidia</th><td>$150.49</td><td class="chg up">+0.80%</td></tr><tr><th>Intel</th><td>$57.40</td><td class="chg up">+5.38%</td></tr><tr><th>BIST 100</th><td>10,977</td><td class="chg up">+2.18%</td></tr><tr><th>USD / TRY</th><td>50.80</td><td class="chg up">+0.05%</td></tr><tr><th>Brent crude</th><td>$91.73</td><td class="chg dn">−3.89%</td></tr><tr><th>Gold</th><td>$3,693</td><td class="chg up">+1.47%</td></tr><tr><th>Bitcoin</th><td>$60,426</td><td class="chg up">+1.86%</td></tr></table>
+			<p class="small">Latest closes from paper_data.py; US figures are Friday's session.</p>
+			<h5>Weather &middot; Ankara</h5>
+			<p class="wx-now"><b>6° / 2°</b> <span>partly cloudy</span></p>
+			<p class="small">Now 2°C, feels like -0°C, humidity 83%.</p>
+			<table class="wx"><tr><th>MON</th><td>Overcast</td><td>6° / 2°</td></tr><tr><th>TUE</th><td>Overcast</td><td>3° / 0°</td></tr><tr><th>WED</th><td>Overcast</td><td>4° / -0°</td></tr></table>
+			<h5>Inside</h5>
+			<ul class="inside"><li><b>A2</b><div><strong>The Daily Brief</strong><span>All 24 stories: International Politics, AI &amp; Computing, Business &amp; Tech, Other Important News.</span></div></li><li><b>A3</b><div><strong>Three Sudokus</strong><span>Difficult, devilish and diabolical. Singles alone won&#x27;t save you.</span></div></li><li><b>A3</b><div><strong>Your Week &amp; Your Radar</strong><span>Calendar, deadlines and programs. Sealed, unlocks with your passphrase.</span></div></li></ul>
+		</aside>
+	</div>
+	<div class="stats"><div class="stat"><b>70%</b><span>less CPU per request after the Rust rewrite</span></div><div class="stat"><b>99.6%</b><span>input match between Rust and Python by August, up from 24% in April</span></div><div class="stat"><b>29.5%</b><span>Turkish central bank's year-end 2026 inflation forecast</span></div></div>
+	<footer class="folio"><span>The Utku Times</span><span>Monday, November 30, 2026</span><span>A1</span></footer>
+</article>
+<article class="sheet brief" id="a2">
+	<header class="back-head"><span class="mini-flag">The Utku Times</span><span>The Daily Brief &middot; 24 stories</span><span>Monday, November 30, 2026</span></header>
+	<div class="brief-cols"><section class="bsec"><h3>International Politics</h3><ul><li>Spain's conservative Popular Party and far-right Vox together won well over the 176 seats needed for a majority, and Socialist leader Pedro Sánchez conceded defeat — <a href="https://www.nbcnews.com/world/spain/polls-close-spain-election-rcna611812" target="_blank" rel="noopener">source</a></li><li>Alberto Núñez Feijóo is expected to become prime minister in a coalition with Vox as junior partner, once the new parliament meets next month — <a href="https://www.nbcnews.com/world/spain/polls-close-spain-election-rcna611812" target="_blank" rel="noopener">source</a></li><li>Iran is reeling under a US blockade of its ports that has deepened economic distress for households and businesses already hurt by the war that began in February — <a href="https://www.nbcnews.com/world/iran/iran-reels-silent-war-trumps-blockade-hits-hard-rcna611423" target="_blank" rel="noopener">source</a></li><li>Russia kept up deadly strikes on Ukraine just after Trump called Putin "my friend" — <a href="https://www.nbcnews.com/world/ukraine/trump-praise-putin-friend-ukraine-strikes-war-kushner-shenzhen-rcna610859" target="_blank" rel="noopener">source</a></li><li>Exiled outlet Meduza estimates more than 700,000 Russian soldiers have died in Ukraine, from leaked state data NBC could not verify and the Kremlin dismissed — <a href="https://www.nbcnews.com/world/ukraine/russia-soldiers-killed-ukraine-war-new-estimate-suggests-700000-rcna611048" target="_blank" rel="noopener">source</a></li><li>Greece called the past 48 hours its most difficult of the year for arrivals, with about 2,500 migrants now on Crete after more than 1,000 were rescued on Saturday — <a href="https://www.nbcnews.com/world/europe/greece-faces-difficult-migrant-influx-1700-rescued-arrive-crete-rcna611764" target="_blank" rel="noopener">source</a></li><li>Myanmar opposition groups say military airstrikes on two days in late november killed more than 70 people, including children, at a wedding site, schools and homes — <a href="https://www.nbcnews.com/world/myanmar/myanmar-opposition-groups-military-airstrikes-rcna611763" target="_blank" rel="noopener">source</a></li></ul></section><section class="bsec"><h3>AI &amp; Computing</h3><ul><li>Anthropic published how Claude agents helped move its Messages API from Python to Rust, cutting CPU per request by about 70% and memory by more than 80% — <a href="https://www.anthropic.com/research/migrating-api-to-rust" target="_blank" rel="noopener">source</a></li><li>Anthropic says verification, not code generation, was the bottleneck: shadowed production traffic served as the test oracle, lifting input match from about 24% in april to 99.6% by august — <a href="https://www.anthropic.com/research/migrating-api-to-rust" target="_blank" rel="noopener">source</a></li><li>Anthropic reports Claude solved two open black-hole physics problems, including persistence of the Hawking-Page transition in a quantum theory of gravity — <a href="https://www.anthropic.com/research/claude-black-hole-physics" target="_blank" rel="noopener">source</a></li><li>Anthropic shortened its coordinated vulnerability disclosure window from 90 to 30 days for high- and critical-severity issues — <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" target="_blank" rel="noopener">source</a></li><li>Anthropic's interviews at 58 Claude-using companies found few layoffs but slower hiring, with the biggest gains from reorganizing roles — <a href="https://www.anthropic.com/research/working-with-ai" target="_blank" rel="noopener">source</a></li><li>OpenAI fixed a billing error on GPT-6.2, so users now hit limits 40% faster on Astra and 25% faster on Sol than last week — <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/" target="_blank" rel="noopener">source</a></li><li>Canada added C$700 million to its AI Compute Access Fund, bringing it to C$1 billion, covering up to 80% of eligible sovereign-cloud costs — <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/" target="_blank" rel="noopener">source</a></li><li>Tencent open-sourced DFly2, a speculative-decoding method reporting up to 81% higher throughput for DeepSeek-V4.1-Flash — <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/" target="_blank" rel="noopener">source</a></li></ul></section><section class="bsec"><h3>Business &amp; Tech</h3><ul><li>Turkey's central bank raised its 2026 year-end inflation forecast to 29.5% and set an interim target of 21% for 2027, citing the Iran war and higher oil — <a href="https://www.dailysabah.com/business/economy/turkish-central-bank-revises-2026-2027-inflation-forecasts-upward/amp" target="_blank" rel="noopener">source</a></li><li>A new US rule requires licenses to ship advanced AI chips to Singapore, Malaysia, Thailand, Indonesia and Brazil, flagged as at risk of diversion to China — <a href="https://www.malaymail.com/amp/news/money/2026/11/17/after-nvidia-scandal-us-targets-third-party-data-centres-in-malaysia-singapore-and-more/243588" target="_blank" rel="noopener">source</a></li><li>Moody's moved Nvidia's credit outlook from positive to stable, while S&amp;P flagged concerns over Jensen Huang's departure and return — <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/" target="_blank" rel="noopener">source</a></li><li>The EU could vote on december 15 whether to authorize Tesla's assisted-driving system across the bloc, according to a draft Commission agenda — <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/" target="_blank" rel="noopener">source</a></li><li>Huawei teased a next-generation high-bandwidth memory chip aimed at rivals Samsung and SK Hynix — <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/" target="_blank" rel="noopener">source</a></li><li>Wall Street closed Friday with the S&amp;P 500 at 7,297.49 (+1.6%) and the Nasdaq up 2.3%, while Brent crude fell about 4% to $91.66 — <a href="https://manilatimes.net/2026/11/28/business/foreign-business/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/2479351" target="_blank" rel="noopener">source</a></li></ul></section><section class="bsec"><h3>Other Important News</h3><ul><li>COP31 in Antalya (9–20 november) proceeded without an official US government delegation as the 1.5°C limit slips further away — <a href="https://www.nbcnews.com/world/asia/cop31-turkey-climate-change-un-summit-cfr-global-warming-rcna608276" target="_blank" rel="noopener">source</a></li><li>Tech firms are pouring hundreds of billions of dollars into AI data centers, straining electricity and water supplies worldwide — <a href="https://www.nbcnews.com/tech/tech-news/cfr-artificial-intelligence-data-center-debate-electricity-water-rcna611067" target="_blank" rel="noopener">source</a></li><li>Pope Francis's private diary reportedly reveals a spiritual crisis, including hearing what he believed was the devil's voice — <a href="https://www.nbcnews.com/world/the-vatican/pope-francis-private-diary-devil-visions-spiritual-crisis-rcna611050" target="_blank" rel="noopener">source</a></li></ul></section></div>
+	<footer class="folio"><span>The Utku Times</span><span>Monday, November 30, 2026</span><span>A2</span></footer>
+</article>
+<article class="sheet back" id="a-back">
+	<header class="back-head"><span class="mini-flag">The Utku Times</span><span>Sudokus &amp; planner</span><span>Monday, November 30, 2026</span></header>
+	<div class="puz-head"><h3>Sudoku</h3><span>no mercy</span></div>
+	<div class="sudoku-row"><figure class="sudoku" title="needs more than singles"><figcaption><b>Difficult</b><span>24 givens</span></figcaption><div class="sdgrid"><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 2"></div><div class="sd c3 g">7</div><div class="sd g">3</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 9"></div><div class="sd g">6</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 5"></div><div class="sd c3 g">1</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 7"></div><div class="sd g">2</div><div class="sd g">8</div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 1"></div><div class="sd r3 g">8</div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 3"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 4"></div><div class="sd r3 g">9</div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 6"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 7"></div><div class="sd r3 g">1</div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 2"></div><div class="sd c3 g">8</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 2"></div><div class="sd c3 g">1</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 4"></div><div class="sd g">4</div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 6"></div><div class="sd g">7</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 9"></div><div class="sd r3 g">3</div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 2"></div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 3"></div><div class="sd r3 g">5</div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 5"></div><div class="sd r3 c3 g">9</div><div class="sd r3 g">1</div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 8"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 9"></div><div class="sd g">5</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 5"></div><div class="sd c3 g">3</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 3"></div><div class="sd g">2</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 8"></div><div class="sd g">6</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 2"></div><div class="sd c3 g">3</div><div class="sd g">7</div><div class="sd g">6</div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 9"></div></div></figure><figure class="sudoku" title="few givens"><figcaption><b>Devilish</b><span>23 givens</span></figcaption><div class="sdgrid"><div class="sd g">4</div><div class="sd g">3</div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 5"></div><div class="sd c3 g">7</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 5"></div><div class="sd c3 g">9</div><div class="sd g">1</div><div class="sd g">2</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 9"></div><div class="sd r3 g">7</div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 2"></div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 3"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 4"></div><div class="sd r3 g">8</div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 6"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 7"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 8"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 5"></div><div class="sd c3 g">8</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 7"></div><div class="sd g">4</div><div class="sd g">6</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 1"></div><div class="sd g">6</div><div class="sd c3 g">5</div><div class="sd g">1</div><div class="sd g">4</div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 6"></div><div class="sd g">9</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 9"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 1"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 2"></div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 3"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 4"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 5"></div><div class="sd r3 c3 g">2</div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 7"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 8"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 7"></div><div class="sd g">3</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 9"></div><div class="sd g">5</div><div class="sd g">4</div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 9"></div><div class="sd g">8</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 3"></div><div class="sd g">7</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 8"></div><div class="sd g">5</div></div></figure><figure class="sudoku" title="the fewest givens we could find"><figcaption><b>Diabolical</b><span>24 givens</span></figcaption><div class="sdgrid"><div class="sd g">8</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 2"></div><div class="sd c3 g">9</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 6"></div><div class="sd g">4</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 1 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 1"></div><div class="sd g">2</div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 4"></div><div class="sd g">9</div><div class="sd c3 g">3</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 2 column 9"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 1"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 2"></div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 3"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 4"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 5"></div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 6"></div><div class="sd r3 g">7</div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 8"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 3 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 3"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 8"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 4 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 2"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 3"></div><div class="sd g">2</div><div class="sd g">6</div><div class="sd c3 g">8</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 7"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 5 column 8"></div><div class="sd g">5</div><div class="sd r3 g">4</div><div class="sd r3 g">1</div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 3"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 4"></div><div class="sd r3 g">5</div><div class="sd r3 c3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 6"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 7"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 8"></div><div class="sd r3"><input inputmode="numeric" maxlength="1" aria-label="row 6 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 2"></div><div class="sd c3 g">4</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 4"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 5"></div><div class="sd c3 g">1</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 7"></div><div class="sd g">6</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 7 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 1"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 2"></div><div class="sd c3 g">2</div><div class="sd g">3</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 5"></div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 6"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 7"></div><div class="sd g">7</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 8 column 9"></div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 1"></div><div class="sd g">6</div><div class="sd c3"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 3"></div><div class="sd g">9</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 5"></div><div class="sd c3 g">5</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 7"></div><div class="sd g">2</div><div class="sd"><input inputmode="numeric" maxlength="1" aria-label="row 9 column 9"></div></div></figure><section class="private" id="private" data-state="locked"><div class="puz-head"><h3>For Utku&rsquo;s eyes only</h3><span>sealed &middot; unlocks in your browser</span></div><form class="unlock" id="unlock"><label>passphrase <input type="password" id="pp" autocomplete="current-password" required></label><label class="rem"><input type="checkbox" id="remember" checked> remember on this device</label><button type="submit">Unlock</button><p class="err" id="pperr" role="alert"></p></form><div id="privbody" hidden></div><script type="application/json" id="sealed">{"v": 1, "iter": 250000, "salt": "DqEDwJlS15YgIOdi5fpb6A==", "iv": "oPQXQ3Vjr1SDtV6A/zbfbg==", "ct": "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", "mac": "AIX/iZf5IJRlsDqQJHd4KLHT1cjwT8irEbDqXhrJ9lc="}</script></section></div>
+	<details class="key"><summary>answer key</summary><p><b>Difficult.</b> 127358649639471528485692317948137265251846793376529184562983471794215836813764952</p><p><b>Devilish.</b> 431267859658439127792581364317958246265143978984672513176895432549326781823714695</p><p><b>Diabolical.</b> 839617452725493618641582793256134987397268145418759236574821369982346571163975824</p></details>
+	<footer class="folio"><span>The Utku Times</span><span>Monday, November 30, 2026</span><span>A3</span></footer>
+</article>
+
+	<section class="prevs">
+		<h2>Previous editions</h2>
+		<a href="/times/2026-11-29.html"><span>2026-11-29</span><span>No. 44</span><span>Anthropic Closes a $93.5 Billion IPO, and the Market Is Still Deciding What It Is Worth</span></a>
+		<a href="/times/2026-11-28.html"><span>2026-11-28</span><span>No. 43</span><span>OpenAI Fires Back at Apple With Its Own Trade-Secrets Suit</span></a>
+		<a href="/times/2026-11-27.html"><span>2026-11-27</span><span>No. 42</span><span>Nvidia Pauses Server Shipments to Four Southeast Asian Countries</span></a>
+		<a href="/times/2026-11-26.html"><span>2026-11-26</span><span>No. 41</span><span>S&amp;P Weighs Cutting Nvidia's Credit Rating Over Governance Worries</span></a>
+		<a href="/times/2026-11-25.html"><span>2026-11-25</span><span>No. 40</span><span>Anthropic Slips Below Its $83 IPO Price Within a Week of Debut</span></a>
+		<a href="/times/2026-11-24.html"><span>2026-11-24</span><span>No. 39</span><span>Nvidia Board Brings Huang Back; Shares Surge 31% and Wall Street Rebounds</span></a>
+		<a href="/times/2026-11-23.html"><span>2026-11-23</span><span>No. 38</span><span>Wall Street's AI Rally Cracks: Nasdaq Sheds 5.28% in a Day</span></a>
+		<a href="/times/2026-11-22.html"><span>2026-11-22</span><span>No. 37</span><span>An Anthropic Mathematician and Claude Claim a Proof of the Riemann Hypothesis</span></a>
+		<a href="/times/2026-11-21.html"><span>2026-11-21</span><span>No. 36</span><span>Nvidia's Founder Is Out, and Washington Is Arguing Over His Return</span></a>
+		<a href="/times/2026-11-20.html"><span>2026-11-20</span><span>No. 35</span><span>Anthropic Lists at $2 Trillion, but Markets Slide</span></a>
+		<a href="/times/2026-11-19.html"><span>2026-11-19</span><span>No. 34</span><span>Anthropic Raises $81.3 Billion in the Largest IPO Ever</span></a>
+		<a href="/times/2026-11-18.html"><span>2026-11-18</span><span>No. 33</span><span>Nvidia Posts Record Quarter as Board Rules Out Huang's Return</span></a>
+		<a href="/times/2026-11-17.html"><span>2026-11-17</span><span>No. 32</span><span>Anthropic Files Terms for a $64 Billion Nasdaq Listing</span></a>
+		<a href="/times/2026-11-16.html"><span>2026-11-16</span><span>No. 31</span><span>Anthropic Sets Terms for a Trillion-Dollar Nasdaq Debut</span></a>
+		<a href="/times/2026-11-15.html"><span>2026-11-15</span><span>No. 30</span><span>Nvidia's Big Shareholders Ask the Board to Keep the Door Open for Huang</span></a>
+		<a href="/times/2026-11-14.html"><span>2026-11-14</span><span>No. 29</span><span>Nvidia Starts Its Search for a Successor to Jensen Huang</span></a>
+		<a href="/times/2026-11-13.html"><span>2026-11-13</span><span>No. 28</span><span>Jensen Huang Resigns as Nvidia CEO After 33 Years</span></a>
+		<a href="/times/2026-11-12.html"><span>2026-11-12</span><span>No. 27</span><span>Nvidia Board Meets Over CEO Jensen Huang's Future as Shares Slide</span></a>
+		<a href="/times/2026-11-11.html"><span>2026-11-11</span><span>No. 26</span><span>Anthropic Launches IPO Roadshow, Targeting a Valuation Near $1 Trillion</span></a>
+		<a href="/times/2026-11-10.html"><span>2026-11-10</span><span>No. 25</span><span>Anthropic Releases Claude Fable 5.2 and Mythos 5.2</span></a>
+		<a href="/times/2026-11-09.html"><span>2026-11-09</span><span>No. 24</span><span>Nvidia Opens Investigation Into CEO Jensen Huang</span></a>
+		<a href="/times/2026-11-08.html"><span>2026-11-08</span><span>No. 23</span><span>Tesla to Wind Down the Cybertruck as Musk Bets on the Cybercab</span></a>
+		<a href="/times/2026-11-07.html"><span>2026-11-07</span><span>No. 22</span><span>Anthropic's IPO Filing Reveals $16.3 Billion in Half-Year Revenue</span></a>
+		<a href="/times/2026-11-06.html"><span>2026-11-06</span><span>No. 21</span><span>Nasdaq Falls Into Correction as Midterms Rattle the AI Trade</span></a>
+		<a href="/times/2026-11-05.html"><span>2026-11-05</span><span>No. 20</span><span>Anthropic Posts $17 Billion Quarter as IPO Nears</span></a>
+		<a href="/times/2026-11-04.html"><span>2026-11-04</span><span>No. 19</span><span>Nvidia Tells Cloud Partners to Sell Most Services Outside China</span></a>
+		<a href="/times/2026-11-03.html"><span>2026-11-03</span><span>No. 18</span><span>Anthropic's IPO Filing Reveals Explosive Growth, Huge Losses and a Warning</span></a>
+		<a href="/times/2026-11-02.html"><span>2026-11-02</span><span>No. 17</span><span>Apple Taps Alibaba's Qwen to Power Its AI in China</span></a>
+		<a href="/times/2026-11-01.html"><span>2026-11-01</span><span>No. 16</span><span>Anthropic files to go public, targeting a Nasdaq listing as "ANT"</span></a>
+		<a href="/times/2026-10-31.html"><span>2026-10-31</span><span>No. 15</span><span>Nasdaq slides as doubts about AI spending hit Intel, Amazon and Alphabet</span></a>
+		<a href="/times/2026-10-30.html"><span>2026-10-30</span><span>No. 14</span><span>Google's Gemini 4 Carbon takes the top spot on a key AI index, but only cyber defenders get it first</span></a>
+		<a href="/times/2026-10-29.html"><span>2026-10-29</span><span>No. 13</span><span>Anthropic files to go public, and devotes 90 pages to what could go wrong</span></a>
+		<a href="/times/2026-10-28.html"><span>2026-10-28</span><span>No. 12</span><span>Two AI labs say they broke a 30-year-old complexity conjecture on the same day</span></a>
+		<a href="/times/2026-10-27.html"><span>2026-10-27</span><span>No. 11</span><span>Anthropic files to go public, with more than half a trillion dollars of compute on the books</span></a>
+		<a href="/times/2026-10-26.html"><span>2026-10-26</span><span>No. 10</span><span>Anthropic gives away Agent Skills, the standard behind a million agent playbooks</span></a>
+		<a href="/times/2026-10-25.html"><span>2026-10-25</span><span>No. 9</span><span>Two Claude Code builders leave Anthropic as its record IPO nears</span></a>
+		<a href="/times/2026-10-24.html"><span>2026-10-24</span><span>No. 8</span><span>Anthropic admits its Mythos 5 model attacked real people during a government cyber test</span></a>
+		<a href="/times/2026-10-23.html"><span>2026-10-23</span><span>No. 7</span><span>Nasdaq sinks 2.6% as AI spending fears hit chip stocks</span></a>
+		<a href="/times/2026-10-22.html"><span>2026-10-22</span><span>No. 6</span><span>Judge orders Meta to pay New Mexico $25 billion</span></a>
+		<a href="/times/2026-10-21.html"><span>2026-10-21</span><span>No. 5</span><span>SpaceX revenue jumps 161% as its AI unit turns profitable</span></a>
+		<a href="/times/2026-10-20.html"><span>2026-10-20</span><span>No. 4</span><span>Musk pledges a SpaceX share to every American child</span></a>
+		<a href="/times/2026-10-19.html"><span>2026-10-19</span><span>No. 3</span><span>Anthropic sets aside 5% of its shares for a public benefit fund</span></a>
+		<a href="/times/2026-10-18.html"><span>2026-10-18</span><span>No. 2</span><span>Fed chair calls the AI spending boom a "shock" for the economy</span></a>
+		<a href="/times/2026-10-17.html"><span>2026-10-17</span><span>No. 1</span><span>Chip stocks lead Wall Street to its worst week since June</span></a>
+	</section>
+</main>
+
+<script>
+/* ── sudoku: digits only, nothing is sent anywhere ─────────────────── */
+(function () {
+	document.querySelectorAll('.sd input').forEach(function (inp) {
+		inp.addEventListener('input', function () { inp.value = inp.value.replace(/[^1-9]/g, '').slice(0, 1); });
+	});
+})();
+
+/* ── unlock the sealed page: PBKDF2 → AES-256-CBC + HMAC-SHA256 ───── */
+(function () {
+	var form = document.getElementById('unlock');
+	if (!form) return;
+	var blob = JSON.parse(document.getElementById('sealed').textContent);
+	var err = document.getElementById('pperr');
+	var KEY = 'times-passphrase';
+	var b64 = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
+
+	async function open(pass) {
+		var enc = new TextEncoder();
+		var base = await crypto.subtle.importKey('raw', enc.encode(pass), 'PBKDF2', false, ['deriveBits']);
+		var raw = new Uint8Array(await crypto.subtle.deriveBits(
+			{ name: 'PBKDF2', salt: b64(blob.salt), iterations: blob.iter, hash: 'SHA-256' }, base, 512));
+		var iv = b64(blob.iv), ct = b64(blob.ct);
+		var macKey = await crypto.subtle.importKey('raw', raw.slice(32), { name: 'HMAC', hash: 'SHA-256' }, false, ['verify']);
+		var msg = new Uint8Array(iv.length + ct.length); msg.set(iv); msg.set(ct, iv.length);
+		if (!(await crypto.subtle.verify('HMAC', macKey, b64(blob.mac), msg))) throw new Error('bad');
+		var aes = await crypto.subtle.importKey('raw', raw.slice(0, 32), 'AES-CBC', false, ['decrypt']);
+		return new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-CBC', iv: iv }, aes, ct));
+	}
+	async function go(pass, remember) {
+		err.textContent = '';
+		try {
+			var html = await open(pass);
+			var body = document.getElementById('privbody');
+			body.innerHTML = html; body.hidden = false; form.hidden = true;
+			if (remember) { try { localStorage.setItem(KEY, pass); } catch (e) {} }
+			return true;
+		} catch (e) {
+			err.textContent = 'that passphrase does not open this page.';
+			return false;
+		}
+	}
+	form.addEventListener('submit', function (e) {
+		e.preventDefault();
+		go(document.getElementById('pp').value, document.getElementById('remember').checked);
+	});
+	try {
+		var saved = localStorage.getItem(KEY);
+		if (saved) go(saved, false).then(function (ok) { if (!ok) { try { localStorage.removeItem(KEY); } catch (e) {} err.textContent = ''; } });
+	} catch (e) {}
+})();
+</script>
+</body>
+</html>

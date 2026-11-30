@@ -1,0 +1,134 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI & Computing",
+  "headline": "Anthropic Rewrote Its Core API in Rust, and Let Claude Agents Do the Debugging",
+  "deck": "The Messages API now uses about 70% less CPU and 80% less memory per request. The hard part was proving the new code was right.",
+  "body": [
+   "Anthropic has published an engineering account of how it moved its Messages API from Python to Rust. The service was built in 2023 as, in the company's words, basically a request forwarder. It later took on validation, prompt construction, tokenization, safety classification and streaming for every request, and API traffic grew about 1,800 times between early 2024 and fall 2026.",
+   "A first, partial rewrite in March 2026 moved only the output parser to Rust and cut CPU use by about 8 to 10 percent. Because each token crossed the Python-Rust boundary three times, the team judged the gain too small for the complexity. The full rewrite followed, with Claude writing the first version of the core request path in about a week.",
+   "Writing the code was not the bottleneck. Verification was. The roughly 700 existing integration tests were tied to the Python implementation, and an audit of ported tests found more than 100 weakened assertions. So the team used live production traffic as the test oracle, running Python and Rust side by side, replaying a single model reply to both, and logging only the shape of any difference, never user text.",
+   "Claude agents then worked through the mismatches. A coordinating agent grouped differences by fingerprint and assigned a worker agent to each. Each worker reproduced the bug in a sandbox, edited the Rust until the outputs matched, and added a test. Engineers reviewed the pull requests and decided whether a difference was a bug or an intended change. Input matches rose from about 24% in April to 99.6% by August.",
+   "The results: about 70% less CPU per request, more than 80% less memory, and a median time to first token about 20% lower on Claude Code requests, with traffic moved over gradually and no downtime. One caution from the post: an agent once proposed a shortcut that made outputs match but could not ship, because the verifier rewarded matching outputs rather than correct fixes."
+  ],
+  "image": {
+   "src": "/assets/times/research-migrating-api-to-rust.jpg",
+   "alt": "Illustration from Anthropic's post on migrating the Messages API to Rust",
+   "caption": "Illustration from Anthropic's engineering post on the Python-to-Rust migration of its Messages API.",
+   "credit": "Photo: anthropic.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read the post's test strategy section and try the idea on a small project of your own: run an old and a new implementation side by side on the same inputs and log only where they differ.",
+    "When you use coding agents, write the checks first (tests, diff logs, lint rules) and keep your own review on judgment calls, as the Anthropic team did."
+   ]
+  },
+  "source": "Anthropic, Migrating our Messages API to Rust (anthropic.com/research/migrating-api-to-rust)"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Turkey's Central Bank Lifts Its 2026 Inflation Forecast to 29.5%",
+   "body": [
+    "The Central Bank of the Republic of Türkiye raised its year-end 2026 inflation forecast to 29.5% in its November inflation report, according to an Anadolu-based report. It set interim targets of 21% for 2027, 13.5% for 2028 and 9% for 2029. Governor Fatih Karahan blamed the war in Iran and wider geopolitical tension, and the bank also raised its oil price assumptions for 2026 and 2027."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Claude Is Reported to Solve Two Open Black-Hole Physics Problems",
+   "body": [
+    "Anthropic says Claude completed a long-stalled calculation showing that the Hawking-Page transition, a sudden phase change, persists in a quantum theory where spacetime has no definite shape. It also derived an exact optimal ceiling, about c/9.1266, on how light the lightest black hole can be in the simplest version of the modular bootstrap for three-dimensional gravity. The claims come from Anthropic's own research post."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,297.49",
+   "change": "+1.60%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,129.50",
+   "change": "+2.31%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,774.94",
+   "change": "+1.18%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$150.49",
+   "change": "+0.80%"
+  },
+  {
+   "name": "Intel",
+   "value": "$57.40",
+   "change": "+5.38%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,977",
+   "change": "+2.18%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "50.80",
+   "change": "+0.05%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$91.73",
+   "change": "−3.89%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,693",
+   "change": "+1.47%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$60,426",
+   "change": "+1.86%"
+  }
+ ],
+ "markets_note": "Latest closes from paper_data.py; US figures are Friday's session.",
+ "weather": {
+  "now": "6° / 2°",
+  "cond": "partly cloudy",
+  "summary": "Now 2°C, feels like -0°C, humidity 83%.",
+  "days": [
+   {
+    "d": "MON",
+    "c": "Overcast",
+    "t": "6° / 2°"
+   },
+   {
+    "d": "TUE",
+    "c": "Overcast",
+    "t": "3° / 0°"
+   },
+   {
+    "d": "WED",
+    "c": "Overcast",
+    "t": "4° / -0°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "70%",
+   "text": "less CPU per request after the Rust rewrite"
+  },
+  {
+   "big": "99.6%",
+   "text": "input match between Rust and Python by August, up from 24% in April"
+  },
+  {
+   "big": "29.5%",
+   "text": "Turkish central bank's year-end 2026 inflation forecast"
+  }
+ ]
+}
