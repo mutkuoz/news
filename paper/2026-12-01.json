@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI & Business",
+  "headline": "Anthropic Hits the Brakes: Next Model Delayed, and a Speed Limit Proposed for AI Self-Improvement",
+  "deck": "Dario Amodei delays pretraining to January and asks for a 60-90 day waiting period before frontier models help build their successors. Investors cheered: the shares rose nearly 16%.",
+  "body": [
+   "Anthropic chief executive Dario Amodei published an essay on Monday titled 'We must pace the frontier, part 2'. In it he said pretraining of the company's next model will be pushed back to January so that it can meet its safety and security goals. It is his first major post since Anthropic's Nasdaq listing on November 19.",
+   "The essay lays out five principles that could underpin legislation: risk assessment standards for leading AI companies, rigorous testing and auditing, independent evaluators embedded inside the labs, pacing of advanced capabilities, and preventing full recursive self-improvement, where an AI system designs its own successor without humans.",
+   "The most concrete idea is a speed limit on that last point. Cutting-edge models would be barred from improving future models for 60 to 90 days, with regulators able to extend the window. Amodei called the waiting period 'a control rod that limits the speed of the AI automation loop'. Anthropic will test a 14-day version itself as an experiment.",
+   "OpenAI answered the same day. Sam Altman and Greg Brockman argued that AI companies should work together on common standards for superintelligence, with limits on how much smarter than humans it may become that adjust as safety techniques improve. Altman wrote that the details will matter a lot.",
+   "Markets read the delay as discipline rather than weakness. Anthropic shares closed up nearly 16% on Monday and finished above $100 for the first time since the stock debuted, after a volatile first week of trading. The timing also matters politically, with Democrats due to take control of Congress in January."
+  ],
+  "image": {
+   "src": "/assets/times/dario-amodei.jpg",
+   "alt": "Dario Amodei, chief executive of Anthropic, speaking on stage",
+   "caption": "Dario Amodei, Anthropic's chief executive, in a file photo; he published the 'pace the frontier' essay on Monday.",
+   "credit": "Photo: TechCrunch, CC BY 2.0, via Wikimedia Commons"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read Amodei's essay itself and note which of the five principles you would write into law; it is a ready-made essay topic about AI governance.",
+    "If you build with Claude, expect the next model later than planned, so pin your projects to Claude Fable 5.2 or Mythos 5.2 and avoid relying on release dates."
+   ]
+  },
+  "source": "CNBC"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Two New Şırnak Oil Fields Start Pumping 84,000 Barrels a Day",
+   "body": [
+    "Türkiye has begun production at two newly discovered oil fields in Şırnak province, according to Daily Sabah. The energy ministry says the fields are producing about 84,000 barrels a day from 184 wells.",
+    "The news comes as the central bank, which raised its 2026 inflation forecast to 29.5% on November 12, points to elevated energy prices as the main upside risk, with the Iran war keeping oil costly."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Nvidia Will Verify Where Its Chips Are, as Jensen Huang Heads to Congress",
+   "body": [
+    "Nvidia expanded its export-control programme on Monday. Non-US neocloud providers must use its Fleet Intelligence tool to verify each chip's identity and location; Nvidia says the technology already runs on at least 100,000 data-center GPUs.",
+    "It is also adding a chief compliance officer. Huang faces a closed-door House briefing on Tuesday and a public Senate Banking Committee appearance on Thursday."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,344.73",
+   "change": "+0.65%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,479.21",
+   "change": "+1.45%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,823.73",
+   "change": "+0.10%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$152.55",
+   "change": "+1.37%"
+  },
+  {
+   "name": "Intel",
+   "value": "$59.20",
+   "change": "+3.14%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,945",
+   "change": "−0.29%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "50.84",
+   "change": "+0.08%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$89.37",
+   "change": "−6.58%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,648",
+   "change": "−0.49%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$60,465",
+   "change": "+0.84%"
+  }
+ ],
+ "markets_note": "Latest quotes from market data feeds at time of printing.",
+ "weather": {
+  "now": "3° / -1°",
+  "cond": "overcast",
+  "summary": "Now -1°C, feels like -4°C, humidity 68%.",
+  "days": [
+   {
+    "d": "TUE",
+    "c": "Patchy rain nearby",
+    "t": "3° / -1°"
+   },
+   {
+    "d": "WED",
+    "c": "Moderate snow",
+    "t": "3° / -0°"
+   },
+   {
+    "d": "THU",
+    "c": "Moderate snow",
+    "t": "4° / 1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "16%",
+   "text": "Anthropic's share-price jump on Monday after the pacing essay."
+  },
+  {
+   "big": "60-90",
+   "text": "days proposed as the waiting period before frontier models may improve successors."
+  },
+  {
+   "big": "$89.10",
+   "text": "Brent crude per barrel, as listed in the markets table."
+  }
+ ]
+}
