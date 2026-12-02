@@ -1,0 +1,135 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business",
+  "headline": "Warren Buffett, Investing's Patient Sage, Dies at 96",
+  "deck": "The man who turned a failing textile mill into a $1.2 trillion conglomerate died on Tuesday. Berkshire's leadership says history will call him the greatest investor of all time.",
+  "body": [
+   "Warren Buffett died on Tuesday, December 1, 2026, at the age of 96, Berkshire Hathaway announced. He had led the company as chairman and chief executive for six decades.",
+   "Buffett built Berkshire from a struggling textile business into a conglomerate with holdings in insurance, railroads, media, utilities and consumer brands. Under his leadership the company returned nearly 20% a year, compounded, almost double the S&P 500. Berkshire closed Tuesday worth $1.2 trillion, and his personal fortune stood at about $160 billion.",
+   "Succession was settled well before his death. Greg Abel became chief executive at the end of 2025, and in September 2026 Abel became chairman emeritus while Buffett's son Howard Buffett took over as chairman. Abel said: History will record Warren as the greatest investor of all time. His longtime partner Charlie Munger died in November 2023.",
+   "Buffett also gave away much of his wealth. He pledged in 2006 to donate 99% of his fortune and has given more than $60 billion. In July 2026 he said he aimed to distribute all of his Berkshire wealth by 2034.",
+   "CNBC also reported that in his final interviews he warned the stock market was turning into a casino, a last caution from an investor known for buy-and-hold patience."
+  ],
+  "image": {
+   "src": "/assets/times/warren-buffett.jpg",
+   "alt": "Billionaires Warren Buffett and Sandro Salsano lunch in Omaha",
+   "caption": "Warren Buffett at lunch in Omaha, the city where he lived and ran Berkshire Hathaway for six decades.",
+   "credit": "Photo: Berkshirehathaway1948, CC0, via Wikimedia Commons"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read Buffett's shareholder letters, which Berkshire publishes free, and note how he explains a business in plain words; it is a good model for writing about your own projects.",
+    "Treat the buy-and-hold lesson as a habit: pick one skill or project and compound on it for years instead of chasing each new framework."
+   ]
+  },
+  "source": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Steel Plant Blast in Izmir Kills 16",
+   "body": [
+    "An explosion at a steel plant in Türkiye's Izmir killed 16 people and injured 13, Daily Sabah reported on Tuesday. Further details on the cause were not available in the report we read."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Nvidia Bets on Open Models With Nemotron 4",
+   "body": [
+    "Nvidia announced Nemotron 4, an open-weight family for coding and agents in three tiers: Ultra for advanced planning, Super for agents, and Lightning for cheap high-volume work. Super arrives first, in early 2027. Nvidia gave no benchmark figures.",
+    "Amazon also released an open-weight model, Ergo, with a free commercial license, at $1 per million input tokens and $3 per million output tokens on Bedrock."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,404.20",
+   "change": "+0.81%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,800.05",
+   "change": "+1.31%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,935.33",
+   "change": "+0.22%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$156.67",
+   "change": "+2.70%"
+  },
+  {
+   "name": "Intel",
+   "value": "$62.54",
+   "change": "+5.64%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,141",
+   "change": "+1.79%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "50.85",
+   "change": "+0.05%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$92.39",
+   "change": "−2.53%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,598",
+   "change": "−0.80%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$59,698",
+   "change": "+0.27%"
+  }
+ ],
+ "markets_note": "S&P 500 unavailable today.",
+ "weather": {
+  "now": "3° / -0°",
+  "cond": "heavy snow",
+  "summary": "Now -0°C, feels like -3°C, humidity 88%.",
+  "days": [
+   {
+    "d": "WED",
+    "c": "Moderate snow",
+    "t": "3° / -0°"
+   },
+   {
+    "d": "THU",
+    "c": "Light snow",
+    "t": "4° / 1°"
+   },
+   {
+    "d": "FRI",
+    "c": "Sunny",
+    "t": "4° / -1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "96",
+   "text": "Warren Buffett's age at death"
+  },
+  {
+   "big": "$1.2T",
+   "text": "Berkshire Hathaway's value at Tuesday's close"
+  },
+  {
+   "big": "~20%",
+   "text": "Berkshire's compounded annual return under Buffett"
+  }
+ ]
+}
