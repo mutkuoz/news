@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI",
+  "headline": "Jeff Dean's Discovery Loop Opens With a $1.2 Billion Seed Round",
+  "deck": "The Google veteran's new public benefit corporation will use AI agents to run research experiments, backed by Khosla, Radical Ventures and Alphabet.",
+  "body": [
+   "Jeff Dean, who left Google in August, announced that his new startup Discovery Loop has closed a $1.2 billion seed round. Radical Ventures and Khosla Ventures led it, with Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also investing. The valuation was not disclosed.",
+   "More than 200 angel investors joined, among them Geoffrey Hinton, Yann LeCun, John Hennessy, Jennifer Doudna, Fei-Fei Li and Vint Cerf. Dean's co-founders are Sanjay Ghemawat, Quoc Le and Oriol Vinyals.",
+   "Discovery Loop is a public benefit corporation that aims to bring the benefits of science and technology to the world much faster. It uses AI to run research experiments whose results could become products. It has not said whether it will sell technology, products based on scientific discoveries, or both, though Dean says it has shared early results with a small group of companies.",
+   "The company built its own infrastructure, including a version control system, a distributed file system, a cluster scheduler and a coding harness, and its agents help improve those internal tools. Dean claims the team is at least 10x as productive per person as what he has seen elsewhere.",
+   "The team is small: about 43 people hired after roughly 400 interviews, including ACM Prize in Computing holders and International Olympiad in Informatics medalists."
+  ],
+  "image": {
+   "src": "/assets/times/discovery-loop-raises-whopping-1-2b-seed.webp",
+   "alt": "Jeff Dean's Discovery Loop announcement",
+   "caption": "Illustration from TechCrunch's report on Discovery Loop's $1.2 billion seed round.",
+   "credit": "Photo: techcrunch.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Study how Discovery Loop describes agents running experiments and improving their own tooling; it is a concrete pattern for automating a research loop in your own projects.",
+    "Watch for its hiring and research posts: the team mixes competitive-programming medalists with researchers, so olympiad-style problem solving is a visible path in."
+   ]
+  },
+  "source": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Syria Reopens Its Embassy in Ankara After 14 Years",
+   "body": [
+    "Syria's embassy in Ankara has resumed operations after a 14-year diplomatic hiatus, with Foreign Minister Esad Hasan Şeybani speaking at the opening ceremony, Daily Sabah reported.",
+    "Separately, President Erdoğan received the DEM Party at the Presidential Complex, and the party urged legal reforms to advance the terror-free Türkiye process."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "OpenAI Restores Cursor's Access After New SpaceX Deal",
+   "body": [
+    "OpenAI said it reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build and expands access to its Astra models for more developers and businesses. The deal adds stronger protections on how models and outputs can be used.",
+    "In August OpenAI had said it would cut off Cursor after SpaceX acquired the coding product, reportedly for $60 billion, and the November 12 cutoff date was later extended."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,401.26",
+   "change": "−0.04%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,689.01",
+   "change": "−0.45%"
+  },
+  {
+   "name": "Dow",
+   "value": "51,257.32",
+   "change": "+0.63%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$151.72",
+   "change": "−3.16%"
+  },
+  {
+   "name": "Intel",
+   "value": "$60.50",
+   "change": "−3.26%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,108",
+   "change": "−0.30%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "50.87",
+   "change": "+0.04%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$92.54",
+   "change": "−2.93%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,698",
+   "change": "+0.49%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$59,272",
+   "change": "−0.59%"
+  }
+ ],
+ "markets_note": "Closing prices from the previous session.",
+ "weather": {
+  "now": "3° / 1°",
+  "cond": "heavy snow",
+  "summary": "Now 1°C, feels like -0°C, humidity 100%.",
+  "days": [
+   {
+    "d": "THU",
+    "c": "Moderate snow",
+    "t": "3° / 1°"
+   },
+   {
+    "d": "FRI",
+    "c": "Sunny",
+    "t": "4° / -1°"
+   },
+   {
+    "d": "SAT",
+    "c": "Cloudy",
+    "t": "3° / -2°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "$1.2B",
+   "text": "Discovery Loop's seed round, with a valuation undisclosed"
+  },
+  {
+   "big": "43",
+   "text": "people on Discovery Loop's team after about 400 interviews"
+  },
+  {
+   "big": "92%",
+   "text": "chance of a Fed rate hike on December 9, per futures"
+  }
+ ]
+}
