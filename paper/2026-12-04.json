@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Tech & Markets",
+  "headline": "Tech Giants Urge Quantum-Safe Encryption as Bitcoin Sinks to a Two-Year Low",
+  "deck": "A joint call from eight of the biggest tech companies, prompted by AI-driven cryptography findings, sent crypto tumbling on Thursday.",
+  "body": [
+   "Eight of the world's largest technology companies, among them OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare, co-signed a statement late on Wednesday urging the world to adopt post-quantum encryption as soon as possible. Cloudflare chief executive Matthew Prince added: \"Do not ignore this. Do not underestimate it.\"",
+   "The statement followed a Monday release from Anthropic of mathematical findings that it said could undermine cryptographic systems, but only in theory. The company said the results do not have practical, real-world consequences for today's security systems. The NSA then warned that unspecified discoveries by AI companies posed a \"significant threat\" to cryptographic systems protecting sensitive information.",
+   "A later NSA statement, co-signed by the White House Office of the National Cyber Director and CISA, struck a calmer tone: AI companies have disclosed discoveries affecting some cryptography in use, but these do not present an immediate, widespread threat. A person familiar with the situation said unreleased findings from a frontier AI lab may shorten the timeline for attacks on the curve25519 and P-256 curves. No one knows when such attacks might become possible.",
+   "Markets reacted anyway. Bitcoin fell 13.7% on Thursday to about $51,500, down from $59,543 a day earlier, and came close to $51,000, its lowest level in two years. Binance co-CEO Yi He said recent advances do not pose an immediate threat to Bitcoin, Ethereum or other major networks.",
+   "For now the practical message is migration rather than panic: the signatories are asking organisations to move to encryption designed to withstand quantum computers, even though the details of what was discovered have not been made public."
+  ],
+  "image": {
+   "src": "/assets/times/ion-ai-advances-anthropic-nsa-rcna612556.jpg",
+   "alt": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+   "caption": "An NBC News broadcast segment on the encryption warning from major AI and tech companies.",
+   "credit": "Photo: nbcnews.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Check which of your own projects rely on curve25519 or P-256 (TLS, SSH, JWT signing) and note which libraries already offer post-quantum options.",
+    "Do not treat the headline as an exploit: read Anthropic's published findings yourself and separate the theoretical result from what is practically breakable today."
+   ]
+  },
+  "source": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Inflation Edges Back Above 30% as Reserves Hit a 2.5-Year Low",
+   "body": [
+    "Türkiye's annual inflation rose to 30.08% in November from 29.77% in October, though monthly price growth slowed to 1.11% from 2.58%. Core inflation eased to 27.9%.",
+    "The central bank raised its year-end forecast to 29.5% from 28% and analysts expect no rate cut in December, with the policy rate at 36%. Separately, central bank reserves fell to a 2.5-year low as physical gold holdings dropped sharply."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Anthropic to Join the Nasdaq-100 on December 21",
+   "body": [
+    "Anthropic will enter the Nasdaq-100 before the market opens on Monday, December 21, under the index's fast-entry provisions. Its shares closed up 8% at $121.04 on Thursday, above the $111.50 opening price of its Nasdaq debut last month.",
+    "Nasdaq will announce the full annual reconstitution after the close on December 11."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,405.98",
+   "change": "+0.06%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,773.02",
+   "change": "+0.34%"
+  },
+  {
+   "name": "Dow",
+   "value": "51,156.87",
+   "change": "−0.20%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$150.57",
+   "change": "−0.76%"
+  },
+  {
+   "name": "Intel",
+   "value": "$63.06",
+   "change": "+4.23%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,888",
+   "change": "−1.98%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "50.98",
+   "change": "+0.18%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$89.57",
+   "change": "−3.63%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,719",
+   "change": "−1.37%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$52,389",
+   "change": "−11.01%"
+  }
+ ],
+ "markets_note": "Latest available quotes.",
+ "weather": {
+  "now": "5° / -0°",
+  "cond": "cloudy",
+  "summary": "Now 1°C, feels like -1°C, humidity 92%.",
+  "days": [
+   {
+    "d": "FRI",
+    "c": "Sunny",
+    "t": "5° / -0°"
+   },
+   {
+    "d": "SAT",
+    "c": "Cloudy",
+    "t": "4° / -3°"
+   },
+   {
+    "d": "SUN",
+    "c": "Moderate snow",
+    "t": "1° / -2°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "13.7%",
+   "text": "Bitcoin's one-day fall on Thursday, to about $51,500"
+  },
+  {
+   "big": "8",
+   "text": "tech companies co-signed the post-quantum encryption call"
+  },
+  {
+   "big": "30.08%",
+   "text": "Türkiye's annual inflation rate in November"
+  }
+ ]
+}
