@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Tech & Markets",
+  "headline": "TSMC Adds $100 Billion to Arizona as Chip Stocks Slide",
+  "deck": "At a groundbreaking attended by President Trump, the chipmaker lifted its planned US investment to $365 billion, while Nvidia and other chip stocks fell sharply.",
+  "body": [
+   "President Trump joined TSMC executives on Friday for the groundbreaking of a new chip campus in Phoenix, Arizona. Company executives said the project would create 40,000 construction jobs, and chief executive CC Wei said the facility would directly create 18,000 jobs at the company.",
+   "Just before Trump spoke, Wei announced an extra $100 billion of investment. Trump put TSMC's total Arizona commitment at $365 billion and said it was five times greater than the Manhattan Project, a comparison the report notes is after adjusting for inflation. TSMC had originally expected to invest $265 billion. The project includes a 900-acre south campus in South Phoenix.",
+   "Executives from Apple, Broadcom, Qualcomm, AMD and Nvidia attended. Nvidia chief executive Jensen Huang did not, with a spokesperson pointing to the ongoing investigations into him. Nvidia is TSMC's largest customer, followed by Apple. Trump also said TSMC would likely build in Texas, where the company has proposed a $22.6 billion plant in Brazos County.",
+   "Markets did not cheer. TSMC shares fell more than 4%, Nvidia dropped more than 7%, Broadcom and AMD each lost about 7.5%, and the Nasdaq fell 2.3%. That selloff coincided with a Wall Street Journal report that OpenAI's revenue fell short of its internal target, which unsettled AI-linked stocks.",
+   "The campus also faces hard limits. A 2022 report projected an annual shortfall of 26,300 bachelor's degrees in Arizona through 2030, and TSMC's first Arizona plant reportedly uses about 1.7 billion gallons of water a year in a city under a drought alert since 2022. TSMC received $6.6 billion in grants and $5 billion in loans under the CHIPS Act."
+  ],
+  "image": {
+   "src": "/assets/times/c-groundbreaking-for-arizona-chip-campus.jpg",
+   "alt": "Trump at the TSMC Arizona groundbreaking",
+   "caption": "The groundbreaking in Phoenix, where TSMC is expanding its Arizona chip campus.",
+   "credit": "Photo: aljazeera.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Track the compute supply chain behind the models you use: TSMC makes the chips Nvidia sells, so a hiccup in one shows up in cloud GPU prices and availability. Note which of your projects depend on a single provider.",
+    "Read TSMC's and Nvidia's next earnings notes and look at how each describes AI demand, so you can tell real demand signals from a one-day stock move."
+   ]
+  },
+  "source": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Magnitude 5.5 Earthquake Shakes Çorum, Felt in Ankara",
+   "body": [
+    "A magnitude 5.5 earthquake struck İskilip district in Çorum province at 3:01 p.m. local time on Thursday, at a depth of 12.03 km according to AFAD. It was felt in Ankara, Çankırı, Kırıkkale, Samsun, Kayseri, Amasya and Kastamonu.",
+    "AFAD president Önder Bozkurt said no deaths or injuries had been reported. There were 42 incident reports across five provinces, 24 of them in Çorum, and 16 aftershocks, the strongest measuring 3.9. Classes were suspended for a day in İskilip and nearby villages, and residents were urged to avoid potentially unsafe buildings."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "OpenAI Reportedly Misses Revenue Target, Shaking AI Stocks",
+   "body": [
+    "OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter goal, the Wall Street Journal reported. The paper attributed the stall mainly to a lukewarm reception for GPT-6.2, released in mid-November.",
+    "Nasdaq 100 futures fell more than 2% overnight, South Korea's Kospi closed 5% lower and Nvidia, Oracle, CoreWeave and AMD fell in after-hours trading. OpenAI is reportedly struggling to close a new $20 billion round, originally planned at $30 billion, as it prepares for a listing next year."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,297.07",
+   "change": "−1.47%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,186.78",
+   "change": "−2.37%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,760.79",
+   "change": "−0.77%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$138.81",
+   "change": "−7.81%"
+  },
+  {
+   "name": "Intel",
+   "value": "$58.51",
+   "change": "−7.22%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,922",
+   "change": "+0.32%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "50.98",
+   "change": "+0.20%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$91.44",
+   "change": "−1.61%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,820",
+   "change": "+1.30%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$44,078",
+   "change": "−16.46%"
+  }
+ ],
+ "markets_note": "Closing figures from the previous US session.",
+ "weather": {
+  "now": "4° / -1°",
+  "cond": "partly cloudy",
+  "summary": "Now -0°C, feels like -4°C, humidity 81%.",
+  "days": [
+   {
+    "d": "SAT",
+    "c": "Overcast",
+    "t": "4° / -1°"
+   },
+   {
+    "d": "SUN",
+    "c": "Moderate snow",
+    "t": "2° / -2°"
+   },
+   {
+    "d": "MON",
+    "c": "Moderate snow",
+    "t": "0° / -4°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "$365bn",
+   "text": "TSMC's total planned US investment, per Trump"
+  },
+  {
+   "big": "-7.8%",
+   "text": "Nvidia's one-day move on Friday"
+  },
+  {
+   "big": "~$50bn",
+   "text": "OpenAI annualized revenue, nearly 20% below target"
+  }
+ ]
+}
