@@ -1,0 +1,127 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI & Security",
+  "headline": "Tech Giants and NSA Urge Rush to Quantum-Safe Encryption",
+  "deck": "Eight major companies backed a US government warning after AI labs reported cryptography findings, and Bitcoin fell about 14% in a day.",
+  "body": [
+   "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a rare joint statement late on Wednesday. They said they strongly support US government guidance and urged organisations to move to post-quantum encryption as soon as possible.",
+   "The NSA had called on operators of government networks to adopt post-quantum encryption immediately, citing recent discoveries by AI companies that affect older encryption standards. A joint NSA, ONCD and CISA statement said officials did not assess an immediate and widespread threat, but wanted standards upgraded expeditiously.",
+   "The announcement followed days of rumours that AI had cracked an older encryption standard. On Monday, Anthropic said it had found an algorithm that could theoretically break post-quantum standards, and said it posed no practical or real-world threat. Anthropic and OpenAI later published their own joint statement supporting a fast move to post-quantum standards.",
+   "Experts read the urgent tone as a signal. Daniele Micciancio of UC San Diego said it may mean officials have concrete concerns, such as AI advances shortening the timeline before encryption becomes vulnerable. Cloudflare chief executive Matthew Prince said the firms had been briefed on something, without details, and suggested the shift might better be called post-AI.",
+   "Markets reacted. Bitcoin fell about 13.7% on Thursday to near $51,500, its lowest level in two years, from a Wednesday close of $59,543. Binance co-chief executive Yi He said recent advances pose no immediate threat to major networks, since today's quantum computers remain far from breaking their signatures."
+  ],
+  "image": {
+   "src": "/assets/times/quantum-encryption-after-us-govt-warning.jpg",
+   "alt": "Illustration for the post-quantum encryption story",
+   "caption": "The story's own image, from the Al Jazeera report on the encryption warning.",
+   "credit": "Photo: aljazeera.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read NIST's three finalised post-quantum standards (ML-KEM, ML-DSA, SLH-DSA) and check which cryptography libraries your own projects depend on, so you know what would need upgrading.",
+    "Follow Anthropic's and OpenAI's statements for details as they appear, and treat unsourced claims about AI breaking encryption as rumour until a primary source confirms them."
+   ]
+  },
+  "source": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "UN Disaster Chief Praises Türkiye on Climate Resilience",
+   "body": [
+    "A UN official commended Türkiye's leadership on climate resilience this week, according to Daily Sabah. Separately, Türkiye secured the extradition of a wanted crime boss from Serbia, and a Daily Sabah report on invasive species warns that non-native species threaten the country's ecosystems."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "MI6 Chief Tells Leaders to Act Now on AI Risks",
+   "body": [
+    "Blaise Metreweli, head of MI6, told the Doha Forum on Saturday that no nation can make exponential technology safe alone. She warned of complex cyber disruption and said MI6 is tracking possible uses of AI to develop chemical or biological weapons.",
+    "UK Prime Minister Andy Burnham plans to prioritise AI safety during the UK's G20 presidency next year, seeking an agreement on four guardrails: human control, transparency about risks, independent verification and AI as a force for good."
+   ]
+  }
+ ],
+ "markets": [
+ {
+  "name": "S&P 500",
+  "value": "7,297.07",
+  "change": "−1.47%"
+ },
+ {
+  "name": "Nasdaq",
+  "value": "24,186.78",
+  "change": "−2.37%"
+ },
+ {
+  "name": "Dow",
+  "value": "50,760.79",
+  "change": "−0.77%"
+ },
+ {
+  "name": "Nvidia",
+  "value": "$138.81",
+  "change": "−7.81%"
+ },
+ {
+  "name": "Intel",
+  "value": "$58.51",
+  "change": "−7.22%"
+ },
+ {
+  "name": "BIST 100",
+  "value": "10,922",
+  "change": "+0.32%"
+ },
+ {
+  "name": "USD / TRY",
+  "value": "50.98",
+  "change": "+0.20%"
+ },
+ {
+  "name": "Brent crude",
+  "value": "$91.63",
+  "change": "−1.41%"
+ },
+ {
+  "name": "Gold",
+  "value": "$3,783",
+  "change": "+0.33%"
+ },
+ {
+  "name": "Bitcoin",
+  "value": "$44,235",
+  "change": "−2.48%"
+ }
+]
+,
+ "weather": {
+ "now": "1° / -2°",
+ "cond": "light snow",
+ "summary": "Now -1°C, feels like -4°C, humidity 82%.",
+ "days": [
+  {
+   "d": "SUN",
+   "c": "Moderate snow",
+   "t": "1° / -2°"
+  },
+  {
+   "d": "MON",
+   "c": "Light snow",
+   "t": "-0° / -4°"
+  },
+  {
+   "d": "TUE",
+   "c": "Light snow",
+   "t": "-2° / -5°"
+  }
+ ]
+}
+,
+ "stats": [
+  {"big":"8","text":"major tech companies signed the joint post-quantum encryption statement"},
+  {"big":"13.7%","text":"Bitcoin fell on Thursday to near $51,500, a two-year low"},
+  {"big":"82","text":"US aircraft lost or damaged in the Iran war since February"}
+ ]
+}
