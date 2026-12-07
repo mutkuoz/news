@@ -1,0 +1,106 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI & Policy",
+  "headline": "AI Labs Promise Outside Safety Auditors by Year's End",
+  "deck": "Six companies in the White House AI accord set deadlines with the administration's task force, but the pledges are voluntary and nothing defines what an audit must check.",
+  "body": [
+   "Six companies that signed the White House AI accord (SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic) agreed deadlines with the administration's AI task force. Semafor reported the dates on Thursday, citing a Trump administration official, and the White House published the commitments that evening.",
+   "By 31 December 2026 each company is to form an internal team to monitor model safety, hire an external auditor and announce a roadmap and timeline for technical safety controls. By 31 January 2027 they are to have minimum internal standards for those controls in place and aim to hold a meeting of an independent board committee to review compliance.",
+   "The controls are meant to monitor model alignment in critical areas, including cybersecurity and biosecurity, and the companies will coordinate through the Frontier Model Forum. The task force is chaired by Director of National Intelligence Jay Clayton. It first met in October, when it told labs to report rogue behaviour; the September accord had four commitments but no dates.",
+   "Critics point to the gaps. Semafor reported there are no clear consequences for missing a date and that the definition of critical areas is unclear. Bloomberg reported that no deadline was set to fully implement the safeguards and no audit completion date was set. Miles Brundage, a former OpenAI policy researcher who runs the auditing nonprofit AVERI, said: \"Besides audits not being required under US law, there's nothing to really audit companies against.\"",
+   "The announcement came a day after the NSA, CISA and the Office of the National Cyber Director said cryptography flaws disclosed by OpenAI and Anthropic did not present an immediate and widespread threat. Whether the new deadlines produce real outside scrutiny will first be visible when auditors are named this month."
+  ],
+  "image": {
+   "src": "/assets/times/uditors-deadline-trump-task-force-accord.jpg",
+   "alt": "Photo accompanying the original article",
+   "caption": "The White House AI task force, chaired by Jay Clayton, set the audit deadlines.",
+   "credit": "Photo: thenextweb.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Watch which external auditors the labs name before 31 December; third-party AI evaluation is a growing field worth learning the vocabulary of.",
+    "Read the White House commitments and the Frontier Model Forum material, then try writing a one-page test plan for how you would audit a model for cybersecurity risk."
+   ]
+  },
+  "source": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Earthquake Shakes Central Türkiye; Snow Warnings Follow",
+   "body": [
+    "A magnitude 5.5 earthquake struck the Iskilip district of Çorum on Thursday at 3:01 p.m. local time, at a depth of 12.03 kilometres, according to AFAD. The agency received 42 incident reports across five provinces, 24 of them in Çorum, and said no deaths or injuries had been reported. Sixteen aftershocks followed, the strongest measuring 3.9, and schools in Iskilip closed for a day.",
+    "On Saturday the Interior Ministry, citing the State Meteorological Service, warned of heavy snow in central Anatolia and heavy rain in Marmara, with risks of flash floods, blizzards, icy roads and transport disruption on Sunday."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "DeepSeek May Close Its Most Capable Models",
+   "body": [
+    "DeepSeek's new safety policy, published Thursday, says a model that matches the world's leading systems in any of four risk areas (cyberattacks, chemical and biological threats, harmful manipulation, and AI escaping human control) stays closed unless the company documents a sufficient safety margin.",
+    "Models below the strongest open-weight rival can be released as usual. The policy covers future releases only, and DeepSeek concedes there is no consensus on where the red lines sit."
+   ]
+  }
+ ],
+ "markets": [
+ {
+  "name": "S&P 500",
+  "value": "7,297.07",
+  "change": "−1.47%"
+ },
+ {
+  "name": "Nasdaq",
+  "value": "24,186.78",
+  "change": "−2.37%"
+ },
+ {
+  "name": "Dow",
+  "value": "50,760.79",
+  "change": "−0.77%"
+ },
+ {
+  "name": "Nvidia",
+  "value": "$138.81",
+  "change": "−7.81%"
+ },
+ {
+  "name": "Intel",
+  "value": "$58.51",
+  "change": "−7.22%"
+ },
+ {
+  "name": "BIST 100",
+  "value": "10,922",
+  "change": "+0.32%"
+ },
+ {
+  "name": "USD / TRY",
+  "value": "51.02",
+  "change": "+0.06%"
+ },
+ {
+  "name": "Brent crude",
+  "value": "$92.97",
+  "change": "+1.46%"
+ },
+ {
+  "name": "Gold",
+  "value": "$3,798",
+  "change": "+0.38%"
+ },
+ {
+  "name": "Bitcoin",
+  "value": "$47,020",
+  "change": "+9.30%"
+ }
+]
+,
+ "markets_note": "",
+ "stats": [
+  {"big": "6", "text": "AI companies pledged external safety auditors"},
+  {"big": "31 Dec", "text": "deadline to hire an outside auditor"},
+  {"big": "-7.81%", "text": "Nvidia's move in the latest market close"}
+ ]
+}
