@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Tesla and SpaceX Call Off the Biggest Merger Ever Attempted",
+  "deck": "Special committees disbanded after the two sides could not agree on a price, and Tesla shares fell 12% at the open.",
+  "body": [
+   "Elon Musk's plan to merge Tesla and SpaceX collapsed before Wall Street opened on Monday, 7 December, after both companies abandoned talks over valuation. They also disbanded the special committees formed in October to explore the deal. On Friday's close the two were worth a combined $3.4 trillion, with SpaceX at $1.8 trillion and Tesla at $1.6 trillion, which would have made the tie-up the largest merger in history.",
+   "Investors reacted at once. Tesla shares plunged 12% at the open and SpaceX shares fell 3.8%. Dan Ives of Yorkville Ives said Tesla needed a valuation above $475 per share for a deal and that the SpaceX board could not get there. He called a deal \"clearly off for now\" but said it could still happen at some point.",
+   "The split reflects who holds the power. Musk has about 80% of the voting power at SpaceX but owns only about one-fifth of Tesla's stock. Gil Luria of DA Davidson said the initiative came from SpaceX, and that Tesla's negotiating committee could say no because Musk no longer has a controlling stake. Shawn Campbell, an adviser at Camelthorn Investments, which owns both stocks, called it independent directors doing their job.",
+   "Outside the boardrooms the obstacles were large. SpaceX is tied to US national security through government contracts, while Tesla's biggest vehicle factory is in Shanghai, so regulators worldwide were likely to push back. Democrats are also set to take control of Congress in January and have vowed to scrutinise Musk's businesses. Investor sentiment on AI has soured recently as well.",
+   "The companies are not walking away entirely. They are still deepening ties through a joint semiconductor factory in central Texas, which is central to Musk's AI ambitions."
+  ],
+  "image": {
+   "src": "/assets/times/ils-to-take-off-amid-valuation-roadblock.jpg",
+   "alt": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
+   "caption": "Musk's two companies stay linked through a Texas chip plant even as the merger talks end.",
+   "credit": "Photo: aljazeera.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read the ownership detail: about 80% of SpaceX votes versus about one-fifth of Tesla stock explains why one board could say no. Check voting power, not just share counts, whenever you read about a deal.",
+    "Watch the joint Texas chip factory, the part of the Tesla-SpaceX tie that survives. Chips and AI compute are where the story goes next."
+   ]
+  },
+  "source": "Al Jazeera / Reuters"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Aselsan Now Sells to 100 Countries",
+   "body": [
+    "Turkish defence electronics maker Aselsan says it now exports to 100 countries. Its first overseas sale was a batch of radios to Belgium in 1983. New export deals in the first nine months of 2026 totalled $1.9 billion, up 34% on last year, and the order backlog hit a record $30.7 billion at the end of September.",
+    "Among recent contracts is a $1.1 billion air defence export signed on 3 November with an undisclosed customer. CEO Ahmet Akyol said reaching 100 countries is \"the beginning of much bigger ambitions.\""
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Free Claude Code Led Researchers to Start More Projects, Not Publish More Papers",
+   "body": [
+    "Anthropic ran a randomized trial with quantitative social scientists in the US and Canada. 400 got two months of free Claude Max with Claude Code and 560 served as controls. After six months the treated group had started 14% more empirical projects, but papers submitted or posted rose only 4%, a difference that could be chance.",
+    "The authors flag limits: output was self-reported, the window was short, and some authors are Anthropic-affiliated."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,222.54",
+   "change": "−1.02%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,826.04",
+   "change": "−1.49%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,420.61",
+   "change": "−0.67%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$130.87",
+   "change": "−5.72%"
+  },
+  {
+   "name": "Intel",
+   "value": "$55.64",
+   "change": "−4.91%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,692",
+   "change": "−2.11%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.02",
+   "change": "+0.09%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$89.62",
+   "change": "−0.30%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,809",
+   "change": "+0.63%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$47,078",
+   "change": "+1.44%"
+  }
+ ],
+ "markets_note": "S&P 500 and Bitcoin unavailable today.",
+ "weather": {
+  "now": "-2° / -5°",
+  "cond": "partly cloudy",
+  "summary": "Now -4°C, feels like -8°C, humidity 72%.",
+  "days": [
+   {
+    "d": "TUE",
+    "c": "Light snow",
+    "t": "-2° / -5°"
+   },
+   {
+    "d": "WED",
+    "c": "Light snow",
+    "t": "-0° / -7°"
+   },
+   {
+    "d": "THU",
+    "c": "Cloudy",
+    "t": "3° / -6°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "12%",
+   "text": "Tesla's drop at the open after the merger talks ended"
+  },
+  {
+   "big": "$3.4tn",
+   "text": "combined value of Tesla and SpaceX at Friday's close"
+  },
+  {
+   "big": "$475",
+   "text": "per-share value Tesla needed for a deal, per one analyst"
+  }
+ ]
+}
