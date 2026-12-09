@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI & Computing",
+  "headline": "US Charges Executive Over Nvidia Servers Sent to China",
+  "deck": "A new indictment names Megaspeed for the first time and adds a third defendant to a case over roughly $2.5bn of smuggled AI hardware.",
+  "body": [
+   "The US Justice Department unsealed a superseding indictment in New York on Tuesday charging Shuwei \"Sam\" Shao, 52, a Chinese executive, with conspiring to divert servers carrying Nvidia chips to China. Prosecutors say the servers were bought for Megaspeed, a Singapore cloud company, and its customers. It is the first time prosecutors have named Megaspeed in a criminal case.",
+   "Shao owns several companies, and prosecutors say one makes components for Chinese missile and radar systems. They allege he financed the server purchases and coordinated their shipment, and that one customer was a technology conglomerate with ties to the Chinese military. Attorney General Todd Blanche said: \"As alleged, Shao coordinated the shipment of Nvidia GPUs to China and used his companies as a front.\"",
+   "The case builds on charges filed in March against Yih-Shyan \"Wally\" Liaw, 71, and Ruei-Tsang \"Steven\" Chang, 53, who worked at a US server maker at the time. Prosecutors say the group helped divert about $2.5bn of servers with Nvidia GPUs, and staged non-working \"dummy\" servers to pass compliance checks after the real machines had shipped. The equipment included Nvidia B200 and H200 GPUs. All three men face three conspiracy counts, and the export-control count carries up to 20 years in prison.",
+   "Liaw is awaiting trial, while Shao and Chang are fugitives, and Shao is believed to be in China. A broker in the scheme, Ting-Wei \"Willy\" Sun, pleaded guilty in October. The indictment charges no one at Nvidia or Megaspeed. Blanche said on Sunday that the department had no evidence of a crime by Nvidia or its chief executive Jensen Huang, and Megaspeed says it runs a legitimate business.",
+   "The case lands in a politically charged week for Nvidia. Lawmakers have released a transcript of the company's top lawyer on how it vetted Megaspeed, a shareholder has sued the board over rehiring Huang, and Huang is due for a classified briefing with the House Intelligence Committee on Thursday."
+  ],
+  "image": {
+   "src": "/assets/times/indictment-shuwei-shao-super-micro-china.jpg",
+   "alt": "Nvidia chips and servers in the export-control case",
+   "caption": "Nvidia-powered servers sit at the centre of a US export-control prosecution.",
+   "credit": "Photo: thenextweb.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read the indictment coverage for how the alleged scheme worked: dummy servers and shell orders passed compliance checks. It is a real example of why export controls on AI chips are hard to enforce.",
+    "Watch Thursday's House Intelligence briefing. Whether Congress tightens chip rules will shape who can build and rent frontier AI compute."
+   ]
+  },
+  "source": "The Next Web / Al Jazeera"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Ankara Promises More Credit, Lower Inflation",
+   "body": [
+    "Finance Minister Mehmet Şimşek said on 7 December that Türkiye will sharply expand targeted lending in 2027 without easing monetary tightening or fiscal discipline. The Investment Commitment Advance Loan programme was raised to TL 750 billion, and a TL 250 billion working-capital programme has the state covering 12 percentage points of interest costs.",
+    "He called year-end 2027 inflation of 21% or lower realistic, against 30.1% in November, and projected the 2026 budget deficit at about 3% of GDP. Separately, MSCI has set a June 2027 deadline for regulatory progress or Türkiye risks being cut to Frontier or Standalone status."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Microsoft's Brad Smith: AI Is \"Slipping Beyond Our Control\"",
+   "body": [
+    "Microsoft vice chair and president Brad Smith called for a bolder approach to AI rules, including comprehensive federal legislation in the US. His proposals include restricting the most dangerous AI capabilities, government testing of advanced models and know-your-customer rules for cloud providers.",
+    "With Washington yet to pass federal AI rules, 30 US states enacted 115 AI-related laws between 1 January and 15 October."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,257.08",
+   "change": "+0.48%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,026.11",
+   "change": "+0.84%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,738.80",
+   "change": "+0.63%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$129.86",
+   "change": "−0.77%"
+  },
+  {
+   "name": "Intel",
+   "value": "$55.35",
+   "change": "−0.52%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,665",
+   "change": "−0.25%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.06",
+   "change": "+0.08%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$88.46",
+   "change": "−2.52%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,790",
+   "change": "−0.17%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$47,153",
+   "change": "−0.53%"
+  }
+ ],
+ "markets_note": "Latest quotes from market data feed.",
+ "weather": {
+  "now": "0° / -6°",
+  "cond": "clear",
+  "summary": "Now -6°C, feels like -10°C, humidity 83%.",
+  "days": [
+   {
+    "d": "WED",
+    "c": "Light freezing rain",
+    "t": "0° / -6°"
+   },
+   {
+    "d": "THU",
+    "c": "Partly Cloudy",
+    "t": "3° / -6°"
+   },
+   {
+    "d": "FRI",
+    "c": "Heavy snow",
+    "t": "1° / -2°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "$2.5bn",
+   "text": "of Nvidia-GPU servers prosecutors say were diverted to China"
+  },
+  {
+   "big": "20 yrs",
+   "text": "maximum prison term on the export-control count"
+  },
+  {
+   "big": "21%",
+   "text": "year-end 2027 inflation Türkiye's finance minister calls realistic"
+  }
+ ]
+}
