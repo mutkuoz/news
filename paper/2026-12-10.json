@@ -1,0 +1,137 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Samsung to Buy Cooling Firm Modexus for $14.5 Billion",
+  "deck": "The Korean giant's largest overseas acquisition bets that keeping AI chips cool is the next bottleneck of the data-center boom.",
+  "body": [
+   "Samsung Electronics has agreed to buy Modexus Solutions, a US maker of data-center cooling systems, for about $14.5 billion in cash. Reports cited by AFP, attributed to Bloomberg News, say it is the largest overseas acquisition ever made by a South Korean company.",
+   "Samsung will pay $267.35 per share for 100% of Modexus. It plans to fund the purchase from cash on hand, and the agreement has no financing condition. The boards of both companies approved the deal unanimously, and Samsung aims to close it by mid-2027.",
+   "Samsung says the purchase will expand its global presence in cooling and heating, ventilation and air conditioning for AI data centers. It points to Modexus's portfolio of air and liquid cooling, including its chiller technology.",
+   "The logic is physical: high-performance AI chips give off enormous heat, and data centers need advanced cooling to prevent equipment failures and cut energy use. Samsung and rival SK hynix are major suppliers of advanced AI memory chips, and South Korean chipmakers' profits and share prices have surged this year as AI infrastructure demand strains the global memory supply.",
+   "The announcement came weeks after South Korea's central bank raised its growth forecasts, citing an AI-driven export surge. For Samsung, the deal moves it from selling the chips inside data centers toward supplying the systems that keep them running."
+  ],
+  "image": {
+   "src": "/assets/times/ooling-firm-for-145b-in-data-center-push.jpg",
+   "alt": "Samsung and the Modexus cooling deal",
+   "caption": "Samsung is paying about $14.5 billion to move into data-center cooling.",
+   "credit": "Photo: dailysabah.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read up on liquid versus air cooling for GPU racks: heat and power, not just chips, now limit how much AI compute can be built.",
+    "Watch how the deal's cash price and mid-2027 close play out, as a gauge of whether AI infrastructure spending is spreading beyond chipmakers."
+   ]
+  },
+  "source": "Daily Sabah / AFP"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye / AI",
+   "headline": "Türkiye Releases BILGE, Its Own Open AI Models",
+   "body": [
+    "Türkiye's TÜBİTAK BİLGEM will release BILGE, a family of open-source language models, with downloads available from 11 December. They were trained from scratch on a raw data pool of about 1 trillion Turkish words.",
+    "The family has a 1-billion and a 9-billion-parameter model, two 27-billion-parameter models (one follows instructions, one translates between Turkish and English) and a fifth that turns Turkish text into numerical representations for meaning-based document search.",
+    "Anyone can download the models from the Open Models section of bilge.gov.tr. There is no chat website: users run them on their own computers or servers, and text entered into them is not sent to TÜBİTAK."
+   ]
+  },
+  {
+   "kicker": "Economy",
+   "headline": "Fed Raises Rates a Quarter Point to 4%-4.25%",
+   "body": [
+    "The US Federal Reserve raised its benchmark rate by a quarter point to a range of 4% to 4.25% at its final meeting of the year, its second hike of 2026. The vote was unanimous.",
+    "Chair Kevin Warsh named technology and AI as the largest drivers of growth, but the labour market is weakening: the US lost 6,000 jobs in November, the third month this year with more job losses than gains."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,258.07",
+   "change": "+0.01%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,063.38",
+   "change": "+0.16%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,735.17",
+   "change": "−0.01%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$132.82",
+   "change": "+2.28%"
+  },
+  {
+   "name": "Intel",
+   "value": "$57.55",
+   "change": "+3.97%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,812",
+   "change": "+1.38%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.08",
+   "change": "+0.03%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$87.64",
+   "change": "−2.30%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,809",
+   "change": "+0.19%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$48,968",
+   "change": "+3.53%"
+  }
+ ],
+ "markets_note": "Prices as fetched this morning by paper_data.py.",
+ "weather": {
+  "now": "3° / -6°",
+  "cond": "partly cloudy",
+  "summary": "Now -4°C, feels like -7°C, humidity 88%.",
+  "days": [
+   {
+    "d": "THU",
+    "c": "Cloudy",
+    "t": "3° / -6°"
+   },
+   {
+    "d": "FRI",
+    "c": "Heavy snow",
+    "t": "2° / -2°"
+   },
+   {
+    "d": "SAT",
+    "c": "Mist",
+    "t": "4° / -4°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "$14.5bn",
+   "text": "what Samsung will pay in cash for Modexus Solutions"
+  },
+  {
+   "big": "4%-4.25%",
+   "text": "the Fed's new benchmark rate range after a unanimous hike"
+  },
+  {
+   "big": "1 trillion",
+   "text": "Turkish words used to train the new BILGE models"
+  }
+ ]
+}
