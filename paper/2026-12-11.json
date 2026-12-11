@@ -1,0 +1,101 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Nvidia Will Own Its Chips Abroad to Stop Them Reaching China",
+  "deck": "Facing export-control probes, the chipmaker says it will keep ownership of the systems it ships to regional clouds, as shares hit their lowest level of the year.",
+  "body": [
+    "Nvidia said it will supply complete, integrated systems to regional cloud providers and retain ownership of them for their whole useful life, so it can track where they are and who uses them. Providers must name their end users and hold any required Commerce Department license before granting access.",
+    "Nvidia plans periodic physical inspections, and its Fleet Intelligence software will verify each GPU's identity and location, with findings shared with the US government. The newest Vera Rubin generation will reach regional providers only under this framework, starting immediately.",
+    "The move follows a chip-diversion scandal around Megaspeed, a Singapore data-centre company. US prosecutors this week charged a Chinese executive with diverting Nvidia servers for it, and Nvidia disclosed SEC, Justice Department and Commerce investigations in a delayed quarterly report that also cited weaknesses in its financial reporting controls. It said it is reasonably possible it will face penalties for violating export controls.",
+    "CEO Jensen Huang apologized in a written statement to the House Intelligence Committee for an affair and for poor judgment about security, and Nvidia cut his base salary to $1 through early 2028. Nvidia shares fell more than 5 percent on Thursday to about $124.50, their lowest level of the year, and are more than 40 percent below their October peak."
+  ],
+  "image": {"src": "/assets/times/uang-house-intelligence-retain-ownership.jpg", "alt": "Nvidia and Jensen Huang", "caption": "Nvidia chief Jensen Huang, whose company now says it will own the systems it ships abroad.", "credit": "Photo: thenextweb.com"},
+  "box": {"title": "What Utku should do", "items": ["Read Nvidia's disclosed export-control framework: it shows how real AI hardware access is governed, a good topic to know cold.", "Treat Nvidia-dependent plans with care: with shares near a yearly low and probes open, favor portable, hardware-agnostic code."]},
+  "source": "thenextweb.com"
+ },
+ "secondary": [
+  {"kicker": "Türkiye", "headline": "Türkiye Releases BILGE, Open Turkish AI Models", "body": ["TÜBİTAK BİLGEM made its BILGE model family available for download from December 11 at bilge.gov.tr. It is built on a raw pool of about 1 trillion Turkish words.", "The family includes 1 billion and 9 billion parameter models trained from scratch, two 27 billion parameter models (one instruction-following, one for Turkish-English translation) and a model for document search. Text processed on users' own systems is not sent to TÜBİTAK."]},
+  {"kicker": "AI", "headline": "Anthropic Studies What 500,000 People Want From AI", "body": ["Anthropic published research on nearly 500,000 interviews about what people want from AI, and a separate piece on when the acceleration in AI capabilities might continue.", "It also updated the alignment and AI R&D risk assessments from its August 2026 Risk Report."]}
+ ],
+ "markets": [
+ {
+  "name": "S&P 500",
+  "value": "7,046.57",
+  "change": "−2.91%"
+ },
+ {
+  "name": "Nasdaq",
+  "value": "23,334.34",
+  "change": "−3.03%"
+ },
+ {
+  "name": "Dow",
+  "value": "49,148.59",
+  "change": "−3.13%"
+ },
+ {
+  "name": "Nvidia",
+  "value": "$125.57",
+  "change": "−5.46%"
+ },
+ {
+  "name": "Intel",
+  "value": "$53.28",
+  "change": "−7.42%"
+ },
+ {
+  "name": "BIST 100",
+  "value": "10,840",
+  "change": "+0.25%"
+ },
+ {
+  "name": "USD / TRY",
+  "value": "51.15",
+  "change": "+0.30%"
+ },
+ {
+  "name": "Brent crude",
+  "value": "$88.48",
+  "change": "−1.89%"
+ },
+ {
+  "name": "Gold",
+  "value": "$3,674",
+  "change": "−1.92%"
+ },
+ {
+  "name": "Bitcoin",
+  "value": "$46,617",
+  "change": "−7.54%"
+ }
+],
+ "markets_note": "Close of the latest session; prices from the paper's data tool.",
+ "weather": {
+ "now": "1° / -3°",
+ "cond": "heavy snow",
+ "summary": "Now 0°C, feels like -3°C, humidity 78%.",
+ "days": [
+  {
+   "d": "FRI",
+   "c": "Heavy snow",
+   "t": "1° / -3°"
+  },
+  {
+   "d": "SAT",
+   "c": "Mist",
+   "t": "3° / -4°"
+  },
+  {
+   "d": "SUN",
+   "c": "Heavy snow",
+   "t": "3° / -3°"
+  }
+ ]
+},
+ "stats": [
+  {"big": "-5.46%", "text": "Nvidia's move in the latest session, to $125.57"},
+  {"big": "$1", "text": "Jensen Huang's new base salary through early 2028"},
+  {"big": "1 trillion", "text": "Turkish words behind the new BILGE models"}
+ ]
+}
