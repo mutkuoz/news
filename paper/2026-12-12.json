@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI & Computing",
+  "headline": "Anthropic Says It Can No Longer Call AI Self-Improvement Risk Low",
+  "deck": "In an update to its August Risk Report, the company moved its rating for AI-driven AI research from low to uncertain and is holding back its next frontier training run until January.",
+  "body": [
+   "Anthropic raised its assessment of catastrophic risk from using AI models to train their successors from low in August to uncertain. The company said it can no longer confidently say the risk is low, but judged that calling it medium or high would overstate the case.",
+   "The change is tied to Model 7, Anthropic's latest internal model, which it describes as substantially more capable than those assessed in August and therefore harder to evaluate. AI research is not fully automated, and models have not built their successors from scratch. But Anthropic has seen cases where a model independently developed an improvement, start to finish, good enough for direct production use. Reuters also reported that the nonprofit METR found in November that Anthropic's models were improving nearly twice as fast as before.",
+   "Security is the main driver. Anthropic says its protections have improved, but that no frontier developer currently has measures strong enough to stop the most sophisticated, well-resourced attackers from stealing model weights. It now requires highly restricted computing clusters for training and running its most capable models, and calls this an early stage of a larger program.",
+   "On pacing, pretraining of the next frontier model is delayed until January and will slip further if progress on weight security and alignment falls short. Smaller experiments and post-training of existing models continue. Anthropic is also testing a 14-day waiting period before new frontier models are used for capabilities research. Its separate alignment risk rating stays at low, though higher than in August, and Anthropic says that assessment partly rests on subjective judgment.",
+   "The company says it will publish its next full Risk Report in the coming months and urges other frontier labs to report on risks from their own models, including internal ones. In a CBS 60 Minutes excerpt due to air Sunday, chief executive Dario Amodei criticized other technology chiefs for not grasping how unpredictable AI systems are."
+  ],
+  "image": {
+   "src": "/assets/times/upgrades-catastrophic-ai-risk-assessment.jpg",
+   "alt": "Illustration from Daily Sabah's report on Anthropic's risk assessment",
+   "caption": "Daily Sabah's image for its report on Anthropic's revised catastrophic-risk rating.",
+   "credit": "Photo: dailysabah.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read Anthropic's risk-updates post in full: it is a clear example of how a lab states uncertainty and mitigations in plain language.",
+    "Note the weight-security and pacing measures it lists; they are concrete, citable ideas for any project on AI safety or governance."
+   ]
+  },
+  "source": "dailysabah.com (Reuters), anthropic.com"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Türkiye Posts a Fourth Straight Current Account Surplus",
+   "body": [
+    "Türkiye recorded its fourth consecutive monthly current account surplus, Daily Sabah reported.",
+    "Separately, Meta announced entrepreneurship-focused investment plans for the country."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Claude Helps Find a Dwarf Planet Candidate",
+   "body": [
+    "Nolan Koblischke, a University of Toronto astrophysics PhD student, used Claude to find a bright dwarf planet candidate in public telescope archives, working alongside an MIT team.",
+    "Anthropic also published a randomized study of 400 social scientists: those given Claude Code started 14 percent more empirical projects after six months, but did not submit or post more papers."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,066.17",
+   "change": "+0.28%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,587.96",
+   "change": "+1.09%"
+  },
+  {
+   "name": "Dow",
+   "value": "48,993.88",
+   "change": "−0.31%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$127.53",
+   "change": "+1.56%"
+  },
+  {
+   "name": "Intel",
+   "value": "$54.65",
+   "change": "+2.57%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,776",
+   "change": "−0.59%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.18",
+   "change": "+0.36%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$82.74",
+   "change": "−8.25%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,753",
+   "change": "+0.20%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$47,409",
+   "change": "+1.14%"
+  }
+ ],
+ "markets_note": "",
+ "weather": {
+  "now": "4° / -3°",
+  "cond": "mist",
+  "summary": "Now -3°C, feels like -6°C, humidity 95%.",
+  "days": [
+   {
+    "d": "SAT",
+    "c": "Mist",
+    "t": "4° / -3°"
+   },
+   {
+    "d": "SUN",
+    "c": "Heavy snow",
+    "t": "2° / -3°"
+   },
+   {
+    "d": "MON",
+    "c": "Sunny",
+    "t": "0° / -6°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "14 days",
+   "text": "Waiting period Anthropic is testing before new models are used for capabilities research."
+  },
+  {
+   "big": "January",
+   "text": "When pretraining of Anthropic's next frontier model is now due to start."
+  },
+  {
+   "big": "−8.25%",
+   "text": "Brent crude's move in today's market snapshot, to $82.74."
+  }
+ ]
+}
