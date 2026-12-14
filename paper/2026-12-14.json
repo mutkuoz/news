@@ -1,0 +1,126 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI & Computing",
+  "headline": "TIME Names Anthropic's Dario Amodei Person of the Year",
+  "deck": "The 43-year-old CEO leads a company now valued near $1.55 trillion after a record IPO, and the choice has already drawn questions about TIME's ownership.",
+  "body": [
+    "TIME magazine has named Dario Amodei, chief executive of Anthropic, its 2026 Person of the Year. The cover was reported on 10 December. The magazine says Amodei now has his hands on the steering wheel of a technology poised to transform the planet.",
+    "Amodei is 43. He co-founded Anthropic in early 2021 with his sister Daniela and five other former OpenAI colleagues. He had earlier been research director at OpenAI and a researcher at Google, and he kept a relatively low profile during his OpenAI years. TIME had already named him one of the world's 100 most influential people in 2025.",
+    "The recognition arrives after a record-breaking stock market debut. Anthropic priced its initial public offering in November, and the company now has a market capitalization of roughly $1.55 trillion.",
+    "The selection is not free of controversy. TIME's owner, Salesforce CEO Marc Benioff, is a major Anthropic investor and business partner, which has drawn scrutiny of the choice.",
+    "The honour also lands as Anthropic is candid about risk. The company raised its rating for the danger of using AI models to train their successors from low in August to uncertain, and on 10 December it published updates to its Risk Report on catastrophic risks from misalignment and automated AI research."
+  ],
+  "image": {
+   "src": "/assets/times/rcher-to-person-of-the-year-dario-amodei.jpg",
+   "alt": "Illustration from Daily Sabah's profile of Dario Amodei",
+   "caption": "The image Daily Sabah ran with its profile of Dario Amodei, TIME's 2026 Person of the Year.",
+   "credit": "Photo: dailysabah.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read Anthropic's updated Risk Report and the research post on accelerating AI capabilities, and note which claims are evidence and which are forecasts.",
+    "Compare TIME's profile with Anthropic's own posts, keeping in mind the Benioff investment, to practise separating coverage from conflicts of interest."
+   ]
+  },
+  "source": "Daily Sabah"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Ankara Weighs Tying 2027 Taxes and Fees to Inflation",
+   "body": [
+    "Treasury and Finance Minister Mehmet Şimşek says Türkiye is considering indexing 2027 tax and fee increases to inflation targets rather than the revaluation rate, currently 27.83 percent. The change depends on budget capacity.",
+    "Annual inflation edged up to 30.08 percent in November from 29.77 percent in October. The government expects 29.5 percent by the end of 2026 and 21 percent in 2027, and Şimşek called the energy supply shock about seven times larger than the one caused by the war in Ukraine."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "AI Bubble Fears Ease, but JP Morgan Sees a $2.8 Trillion Debt Bill",
+   "body": [
+    "The S&P 500's price-to-earnings ratio stood at 20.10 on 11 December, down from 25.63 a year earlier but still above the historical average of 19.4. AI-related stocks make up 40 to 45 percent of the index's value.",
+    "JP Morgan estimates hyperscalers will cover only about a quarter of planned capital spending through 2030 from cash and equity sales, leaving roughly $2.8 trillion to be financed with debt."
+   ]
+  }
+ ],
+ "markets": [
+ {
+  "name": "S&P 500",
+  "value": "7,066.17",
+  "change": "+0.28%"
+ },
+ {
+  "name": "Nasdaq",
+  "value": "23,587.96",
+  "change": "+1.09%"
+ },
+ {
+  "name": "Dow",
+  "value": "48,993.88",
+  "change": "−0.31%"
+ },
+ {
+  "name": "Nvidia",
+  "value": "$127.53",
+  "change": "+1.56%"
+ },
+ {
+  "name": "Intel",
+  "value": "$54.65",
+  "change": "+2.57%"
+ },
+ {
+  "name": "BIST 100",
+  "value": "10,776",
+  "change": "−0.59%"
+ },
+ {
+  "name": "USD / TRY",
+  "value": "51.22",
+  "change": "+0.06%"
+ },
+ {
+  "name": "Brent crude",
+  "value": "$83.70",
+  "change": "−1.26%"
+ },
+ {
+  "name": "Gold",
+  "value": "$3,731",
+  "change": "−0.33%"
+ },
+ {
+  "name": "Bitcoin",
+  "value": "$47,339",
+  "change": "−0.55%"
+ }
+],
+ "weather": {
+ "now": "3° / -4°",
+ "cond": "clear",
+ "summary": "Now -3°C, feels like -6°C, humidity 85%.",
+ "days": [
+  {
+   "d": "MON",
+   "c": "Sunny",
+   "t": "3° / -4°"
+  },
+  {
+   "d": "TUE",
+   "c": "Overcast",
+   "t": "5° / -3°"
+  },
+  {
+   "d": "WED",
+   "c": "Sunny",
+   "t": "4° / -4°"
+  }
+ ]
+},
+ "stats": [
+  {"big": "$1.55T", "text": "Anthropic's market capitalization, per Daily Sabah"},
+  {"big": "30.08%", "text": "Türkiye's annual inflation rate in November"},
+  {"big": "$2.8T", "text": "Debt JP Morgan expects hyperscalers to need through 2030"}
+ ]
+}
