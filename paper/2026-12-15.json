@@ -1,0 +1,135 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "AI & Computing",
+  "headline": "AI-Assisted Hackers Breach NASA and Dozens of US Agencies",
+  "deck": "A campaign built on a Microsoft IIS flaw hit at least 81 government servers in under 13 hours, and security firms say the victim count could pass 300.",
+  "body": [
+   "Reuters reported a new wave of AI-assisted hacks that reached NASA, the US Department of Energy and the Patent Office. According to The Next Web's summary, the campaign followed the disclosure of a weakness in Microsoft's IIS web server software, which Microsoft calls NemesIIS and patched on 8 December.",
+   "Nearly 80 other federal, state and local bodies were hit in the same campaign. Security firm Infrawatch counted 81 government servers compromised in under 13 hours, 31 of them fully. SocRadar, Hudson Rock and Infrawatch say the potential victim count exceeds 300 organizations. Named victims include Oak Ridge National Laboratory, the Nevada National Security Site, US federal courts and the Kentucky state government. At NASA, the data suggests the attackers obtained credentials and mailbox files.",
+   "The hackers were found because the two operators accidentally exposed their own data online. The three security firms spotted it over several days, and Reuters reviewed it. It itemized the victims and the AI tools used, including ARTEX, an open-source AI attack framework. Infrawatch attributes the campaign to Chinese-speaking attackers, which has not been officially confirmed.",
+   "Microsoft warned that applying the patch will not remove intruders who are already inside, and a second critical IIS flaw is also being actively exploited. SocRadar CEO Huzeyfe Onal said AI is enabling attackers to operate up to 100 times faster than before. Hudson Rock CTO Alon Gal called the flaw almost tailor-made for mass exploitation.",
+   "The Department of Energy said it had secured its systems, and Kentucky said it isolated an affected server. NASA said it does not generally comment on vulnerability reports, and the FBI declined to comment. The news landed as G20 leaders in Miami warned about AI risks, and as Australia's prime minister called for a global response to AI-assisted attacks."
+  ],
+  "image": {
+   "src": "/assets/times/ai-hacks-nasa-us-agencies-microsoft-iis.jpg",
+   "alt": "Image TNW ran with its report on AI-assisted hacks of US agencies",
+   "caption": "The image The Next Web ran with its report on AI-assisted attacks on US government servers.",
+   "credit": "Photo: thenextweb.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read how a flaw patched on 8 December was still exploited at scale, and write a short note on why patching alone does not remove an attacker who is already inside.",
+    "Audit your own web projects: update server software, rotate any credentials stored on public-facing machines, and check logs for odd access."
+   ]
+  },
+  "source": "The Next Web"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Turkish Business Presses the EU on 'Made in Europe' Rules",
+   "body": [
+    "Nail Olpak, president of the Foreign Economic Relations Board (DEIK), wants the EU to recognize Türkiye's role in its industrial supply chains. Under the EU's planned Industrial Accelerator Act, Made in Europe requirements would decide eligibility for EU public purchases and subsidy schemes, and Türkiye is currently excluded.",
+    "Türkiye is the EU's third-largest vehicle export market, and bilateral vehicle and component trade exceeded 50 billion euros last year. Turkish exports reached $261.4 billion in the first 11 months of 2026, up 5.9 percent. Annual inflation was 30.1 percent in November, and the central bank projects 21 percent by the end of 2027."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "OpenAI Launches Skydive, Voice Control for Your Computer",
+   "body": [
+    "OpenAI announced Skydive on Monday, an interface that gives users real-time control of their computer by voice. Users can watch what it does, give feedback and change direction mid-task. A demo showed it opening emails, rescheduling appointments and designing 3D models.",
+    "OpenAI says it runs more than 10 times faster than ChatGPT's existing computer-use features. It is on the ChatGPT desktop app for macOS, with Windows in development, and is open to ChatGPT Pro users outside the EEA, UK and Switzerland and to all Business Premium users worldwide."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "6,984.58",
+   "change": "−1.15%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,308.75",
+   "change": "−1.18%"
+  },
+  {
+   "name": "Dow",
+   "value": "48,499.55",
+   "change": "−1.01%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$123.62",
+   "change": "−3.07%"
+  },
+  {
+   "name": "Intel",
+   "value": "$51.86",
+   "change": "−5.11%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,888",
+   "change": "+1.04%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.25",
+   "change": "+0.10%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$84.56",
+   "change": "−0.26%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,718",
+   "change": "+0.78%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$45,177",
+   "change": "−5.06%"
+  }
+ ],
+ "weather": {
+  "now": "5° / -3°",
+  "cond": "cloudy",
+  "summary": "Now -2°C, feels like -6°C, humidity 88%.",
+  "days": [
+   {
+    "d": "TUE",
+    "c": "Overcast",
+    "t": "5° / -3°"
+   },
+   {
+    "d": "WED",
+    "c": "Partly Cloudy",
+    "t": "3° / -4°"
+   },
+   {
+    "d": "THU",
+    "c": "Sunny",
+    "t": "2° / -5°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "81",
+   "text": "government servers compromised in under 13 hours, per Infrawatch"
+  },
+  {
+   "big": "300+",
+   "text": "organizations potentially affected, per three security firms"
+  },
+  {
+   "big": "$8.6B",
+   "text": "Cloudflare's seven-year CPU deal with an unnamed AI company"
+  }
+ ]
+}
