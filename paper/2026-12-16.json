@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Oracle Spends $30.8 Billion in One Quarter to Build the AI Cloud",
+  "deck": "Record spending pushed free cash flow to about minus $24.4 billion, but cloud revenue more than doubled and the company says its plans are funded through 2030.",
+  "body": [
+   "Oracle reported fiscal second-quarter results for the period ended 30 November, with revenue of $22.1 billion, up 38%. Cloud infrastructure revenue rose 146% to $10 billion, ahead of the $9.06 billion analysts expected. Oracle credited early capacity delivery at its data-centre sites, including a gigawatt-scale AI campus in Abilene, Texas, built for OpenAI and finished ahead of schedule.",
+   "The cost was large. Capital spending hit $30.8 billion in the quarter against $20.2 billion expected, which Oracle said reflected early delivery pulling spending forward. Operating cash flow was $6.4 billion, leaving free cash flow at roughly minus $24.4 billion, described as a record outflow. Oracle kept its full-year capex guidance of $90 billion to $95 billion.",
+   "On funding, Oracle has completed a $20 billion raise, about half in stock and half in senior notes, which it says fully funds its fiscal 2027 to 2030 plans excluding refinancing. It also pointed to about $110 billion in deferred outlays, including customer prepayments and vendor financing. Its long-term targets are unchanged: positive free cash flow in the second half of fiscal 2028 and revenue of $225 billion or more in fiscal 2030.",
+   "There were soft spots. Total backlog was $638 billion, up $115 billion on the year but down from $664 billion a quarter earlier, partly because Oracle removed some bookings under new US rules on overseas remote access to advanced chips. The Financial Times reported severe delays to two OpenAI projects, in New Mexico and Wisconsin, over permitting and construction problems.",
+   "Not everything went wrong. Oracle signed $42 billion of new cloud contracts, including with Google and Meta. When Microsoft did not renew a large GPU contract, Oracle said it resold the cluster at a 12% premium and re-provisioned it in 6.5 hours. Shares, down 49% this year before the report, rose as much as 11% on Tuesday."
+  ],
+  "image": {
+   "src": "/assets/times/cash-30-8bn-capex-abilene-microsoft-gpus.jpg",
+   "alt": "Image The Next Web ran with its report on Oracle's results",
+   "caption": "The image The Next Web ran with its report on Oracle's quarterly results and AI data-centre spending.",
+   "credit": "Photo: thenextweb.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read the free-cash-flow and backlog lines in Oracle's results and write a five-line note on how a company can grow 146% in cloud and still burn $24 billion.",
+    "Watch whether the new US chip remote-access rules keep trimming AI cloud backlogs; it shows how policy shapes compute you may one day rent."
+   ]
+  },
+  "source": "The Next Web"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Trump Says Türkiye's F-35 Purchase Is 'All Set to Go'",
+   "body": [
+    "At the G20 summit in Miami, Trump told President Erdoğan that the planned sale of F-35 and F-16 fighter jets to Türkiye was all set to go. He said Ankara had agreed to give up its Russian S-400 air defence systems, which Bloomberg reported are being transferred to Indonesia. Ankara has not confirmed where they are going.",
+    "The US State Department must certify to Congress that Türkiye no longer has the S-400s before a sale can proceed. Washington removed Türkiye from the F-35 programme in 2019 after it bought the system, and Israel opposes the sale."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Anthropic: Productivity Up in AI-Exposed Industries, Jobs Data Steady",
+   "body": [
+    "Anthropic's December Economic Index report finds output per hour in the most AI-exposed US industries is more than 20% above its November 2022 level, against about 3% for the least exposed. The authors cautiously estimate AI has added 0.3 to 1 percentage point a year to US labor productivity growth since 2025, and note it is likely not the only cause.",
+    "They found no visible effect on unemployment or pay so far. Computing-major enrollment at four-year colleges has fallen just under 20% from its 2024 peak, and Claude users surveyed estimated AI could do 44% of their work tasks on its own, up from 36% in April."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "6,893.46",
+   "change": "−1.30%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,106.43",
+   "change": "−0.87%"
+  },
+  {
+   "name": "Dow",
+   "value": "47,713.51",
+   "change": "−1.62%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$123.62",
+   "change": "−3.07%"
+  },
+  {
+   "name": "Intel",
+   "value": "$51.86",
+   "change": "−5.11%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,888",
+   "change": "+1.04%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.28",
+   "change": "+0.24%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$82.50",
+   "change": "−0.81%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,704",
+   "change": "−0.92%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$44,751",
+   "change": "−2.07%"
+  }
+ ],
+ "markets_note": "Latest figures from market data feeds.",
+ "weather": {
+  "now": "2° / -4°",
+  "cond": "partly cloudy",
+  "summary": "Now -2°C, feels like -4°C, humidity 82%.",
+  "days": [
+   {
+    "d": "WED",
+    "c": "Partly Cloudy",
+    "t": "2° / -4°"
+   },
+   {
+    "d": "THU",
+    "c": "Sunny",
+    "t": "2° / -4°"
+   },
+   {
+    "d": "FRI",
+    "c": "Sunny",
+    "t": "3° / -4°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "$30.8bn",
+   "text": "Oracle's capital spending in a single quarter, against $20.2bn expected."
+  },
+  {
+   "big": "146%",
+   "text": "Growth in Oracle's cloud infrastructure revenue, to $10 billion."
+  },
+  {
+   "big": "1,000",
+   "text": "Prisoners swapped by Russia and Ukraine, the largest exchange of the war."
+  }
+ ]
+}
