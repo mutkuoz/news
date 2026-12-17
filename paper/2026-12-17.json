@@ -1,0 +1,121 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Samsung Plans Up to $133 Billion for US Chipmaking, Tripling Its Pledge",
+  "deck": "About $75 billion of it will build three new fabs in Taylor, Texas, as AI demand squeezes the memory market.",
+  "body": [
+   "Samsung Electronics said on Wednesday it plans to spend up to $133 billion on chipmaking in the United States, according to a company statement reported by Bloomberg. That is more than triple its earlier US pledge of over $37 billion.",
+   "About $75 billion will pay for three new fabs in Taylor, Texas, which will make logic chips and technology for advanced high-bandwidth memory. CNBC reported that the plants will produce chips at the 2-nanometre node or better. Samsung has not said when they will start production. The rest of the money will go to infrastructure for its ongoing US projects, and the company is also upgrading its Austin site.",
+   "The first Taylor fab is already in service, with mass production targeted for 2027, and a second is under construction with production expected in 2030. Tesla is the only customer Samsung has announced for Taylor, under a $16.5 billion chip contract. Korean media reported the second fab will make memory parts for AMD and Nvidia, which Samsung has not confirmed.",
+   "The timing reflects a memory shortage caused by AI data-centre demand, which has pushed chip prices up. Analyst estimates compiled by Bloomberg point to a record operating profit of about $290 billion for Samsung this year. It competes with SK Hynix and Micron in high-bandwidth memory, the kind paired with Nvidia's AI chips, and tripled its HBM4 sales in the third quarter. It plans to start mass production of HBM4E in the first half of 2027.",
+   "Samsung is not alone in building in the US. In 2024 it was awarded up to $4.745 billion in CHIPS Act funding for its Texas projects, TSMC has considered a Texas campus of several fabs each costing at least $20 billion, and on the same day Micron announced an $8.5 billion partnership with Apple on memory for modems."
+  ],
+  "image": {
+   "src": "/assets/times/3b-us-chipmaking-taylor-texas-three-fabs.jpg",
+   "alt": "Illuminated Samsung logo on a store facade",
+   "caption": "An illuminated Samsung logo on a store facade, the image The Next Web ran with its report on the company's US chip plans.",
+   "credit": "Photo: thenextweb.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Look up what high-bandwidth memory is and why AI chips need it, then write a short note on why memory, not just GPUs, is now a bottleneck.",
+    "Watch whether Samsung names more Taylor customers; it shows who is betting on US-made 2nm chips for AI."
+   ]
+  },
+  "source": "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Siper Air Defense System Completes First Vertical Launch",
+   "body": ["Türkiye's domestically developed Siper Block-2 air defense system carried out its first vertical launch, according to Daily Sabah. Separately, Erdoğan confirmed that Ankara is in talks with Indonesia over S-400 systems while consulting Russia, and Trump has said a planned sale of F-35 jets to Türkiye is moving ahead after talks at the G20."]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Google to Pay $1 Billion Over AI Use in Schools",
+   "body": ["Google agreed to pay $1 billion to settle an FTC complaint that it turned on a Gemini-powered chatbot by default for children under 13 without parental or school consent. School administrators will be able to choose a version of Search without AI Overviews, AI Mode or Lens, and parents can apply the same setting through Family Link. Google says the changes will arrive in the coming months."]
+  }
+ ],
+ "markets": [
+ {
+  "name": "S&P 500",
+  "value": "6,974.08",
+  "change": "+1.17%"
+ },
+ {
+  "name": "Nasdaq",
+  "value": "23,448.50",
+  "change": "+1.48%"
+ },
+ {
+  "name": "Dow",
+  "value": "47,916.42",
+  "change": "+0.43%"
+ },
+ {
+  "name": "Nvidia",
+  "value": "$123.28",
+  "change": "+3.41%"
+ },
+ {
+  "name": "Intel",
+  "value": "$53.65",
+  "change": "+4.54%"
+ },
+ {
+  "name": "BIST 100",
+  "value": "10,708",
+  "change": "−1.73%"
+ },
+ {
+  "name": "USD / TRY",
+  "value": "51.29",
+  "change": "+0.11%"
+ },
+ {
+  "name": "Brent crude",
+  "value": "$86.34",
+  "change": "+0.19%"
+ },
+ {
+  "name": "Gold",
+  "value": "$3,699",
+  "change": "+1.65%"
+ },
+ {
+  "name": "Bitcoin",
+  "value": "$44,808",
+  "change": "+1.30%"
+ }
+],
+ "markets_note": "Latest available quotes",
+ "weather": {
+ "now": "2° / -5°",
+ "cond": "clear",
+ "summary": "Now -4°C, feels like -8°C, humidity 78%.",
+ "days": [
+  {
+   "d": "THU",
+   "c": "Sunny",
+   "t": "2° / -5°"
+  },
+  {
+   "d": "FRI",
+   "c": "Sunny",
+   "t": "4° / -4°"
+  },
+  {
+   "d": "SAT",
+   "c": "Partly Cloudy",
+   "t": "6° / -4°"
+  }
+ ]
+},
+ "stats": [
+  {"big": "$133B", "text": "Samsung's planned US chipmaking investment, over triple its earlier pledge"},
+  {"big": "$75B", "text": "of it for three new fabs in Taylor, Texas"},
+  {"big": "+3.41%", "text": "Nvidia's move in the latest market quotes"}
+ ]
+}

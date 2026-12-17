@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>utku's news — the daily brief, 17 december 2026</title>
+	<meta name="description" content="28 stories in brief — international politics, ai & computing, business & tech, other important news. the 17 december 2026 edition." />
+	<link rel="canonical" href="https://news.utku.space/archive/2026-12-17.html" />
+	<meta name="author" content="Mehmet Utku Öztürk" />
+	<meta name="robots" content="index, follow, max-snippet:-1" />
+	<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+	<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+	<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+	<link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+
+	<meta property="og:type" content="article" />
+	<meta property="og:site_name" content="utku&rsquo;s news" />
+	<meta property="og:locale" content="en" />
+	<meta property="og:url" content="https://news.utku.space/archive/2026-12-17.html" />
+	<meta property="og:title" content="utku's news — the daily brief, 17 december 2026" />
+	<meta property="og:description" content="28 stories in brief — international politics, ai & computing, business & tech, other important news. the 17 december 2026 edition." />
+	<meta property="og:image" content="https://news.utku.space/assets/utku-bg.png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="utku's news — the daily brief, 17 december 2026" />
+	<meta name="twitter:description" content="28 stories in brief — international politics, ai & computing, business & tech, other important news. the 17 december 2026 edition." />
+
+	<!-- self-hosted newsreader + playfair display (same faces as utku.space) -->
+	<link rel="preload" href="/assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="preload" href="/assets/fonts/playfair-display-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="stylesheet" href="/assets/fonts.css" />
+
+	<script>
+	/* apply saved theme before first paint — same storage key as utku.space */
+	(function () {
+		try {
+			var t = localStorage.getItem('theme');
+			if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+		} catch (e) {}
+	})();
+	</script>
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+	--serif:   'Newsreader', Georgia, 'Times New Roman', serif;
+	--display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+/* ── pure black / white theming — mirrors utku.space ───────────────── */
+:root[data-theme="light"] {
+	--bg:#ffffff; --fg:#000000;
+	--fg2:rgba(0,0,0,0.74); --muted:rgba(0,0,0,0.52); --muted2:rgba(0,0,0,0.36);
+	--hair:rgba(0,0,0,0.16);
+	--bg-art-opacity: 1;
+	--bg-art-filter: none;
+}
+:root[data-theme="dark"] {
+	--bg:#000000; --fg:#ffffff;
+	--fg2:rgba(255,255,255,0.78); --muted:rgba(255,255,255,0.54); --muted2:rgba(255,255,255,0.38);
+	--hair:rgba(255,255,255,0.20);
+	--bg-art-opacity: 0.85;
+	--bg-art-filter: invert(1);
+}
+
+html { scroll-behavior: smooth; background: var(--bg); transition: background-color 0.35s ease; }
+
+body {
+	font-family: var(--serif);
+	font-optical-sizing: auto;
+	text-transform: lowercase;
+	color: var(--fg);
+	background: transparent;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	transition: color 0.35s ease;
+	min-height: 100vh;
+	line-height: 1.5;
+}
+
+::selection { background: var(--fg); color: var(--bg); }
+
+/* ── fixed background artwork ──────────────────────────────────────── */
+.page-bg {
+	position: fixed; inset: 0; z-index: 0; pointer-events: none;
+	background-image: url('/assets/utku-bg.png');
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+	opacity: var(--bg-art-opacity);
+	filter: var(--bg-art-filter);
+	transition: opacity 0.35s ease, filter 0.35s ease;
+}
+@supports (-webkit-touch-callout: none) { .page-bg { background-attachment: scroll; } }
+
+/* ── reading progress ──────────────────────────────────────────────── */
+#scrollProgress {
+	position: fixed; top: 0; left: 0; height: 2px; width: 0;
+	background: var(--fg); z-index: 200; opacity: 0.6;
+}
+
+/* ── navbar ────────────────────────────────────────────────────────── */
+#navbar {
+	position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+	display: flex; align-items: center; justify-content: space-between;
+	gap: 1rem; height: 3.4rem; padding: 0 1.3rem;
+	background: color-mix(in srgb, var(--bg) 86%, transparent);
+	backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px);
+	border-bottom: 1px solid var(--hair);
+	transition: background 0.35s ease, border-color 0.35s ease;
+}
+@media (min-width: 720px) { #navbar { padding: 0 2rem; } }
+.nav-brand {
+	font-family: var(--display); font-style: italic; font-weight: 600;
+	font-size: 1.02rem; color: var(--fg); text-decoration: none; white-space: nowrap;
+}
+.nav-links { display: flex; gap: 1.6rem; margin-left: auto; margin-right: 1.3rem; }
+.nav-link {
+	font-family: var(--serif); font-size: 0.86rem; letter-spacing: 0.02em;
+	color: var(--muted); text-decoration: none;
+	position: relative; padding-bottom: 2px; transition: color 0.18s ease;
+}
+.nav-link::after {
+	content: ''; position: absolute; left: 0; right: 100%; bottom: 0; height: 1px;
+	background: var(--fg); transition: right 0.25s cubic-bezier(0.4,0,0.2,1);
+}
+.nav-link:hover { color: var(--fg); }
+.nav-link:hover::after { right: 0; }
+@media (max-width: 520px) { .nav-links { gap: 1rem; } .nav-link.nav-home { display: none; } }
+
+.mode-toggle {
+	display: flex; align-items: center; justify-content: center;
+	width: 2rem; height: 2rem; border-radius: 50%; flex-shrink: 0;
+	border: 1px solid var(--hair); background: transparent; cursor: pointer; color: var(--fg);
+	transition: border-color 0.2s ease, transform 0.4s cubic-bezier(0.34,1.4,0.64,1);
+}
+.mode-toggle:hover { border-color: var(--fg); transform: rotate(-22deg); }
+.mode-toggle:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.mode-toggle svg { width: 0.95rem; height: 0.95rem; }
+:root[data-theme="light"] .icon-moon { display: none; }
+:root[data-theme="dark"]  .icon-sun  { display: none; }
+
+/* ── page column ───────────────────────────────────────────────────── */
+.paper {
+	position: relative; z-index: 1;
+	max-width: 54rem; margin: 0 auto;
+	padding: 6rem 1.3rem 4rem;
+}
+@media (min-width: 720px) { .paper { padding: 7rem 2.4rem 5rem; } }
+.section { scroll-margin-top: 4.5rem; margin-top: 3rem; }
+
+/* ── masthead ──────────────────────────────────────────────────────── */
+.masthead { border-bottom: 1px solid var(--hair); padding-bottom: 1.2rem; }
+.dateline {
+	display: flex; align-items: center; justify-content: space-between; gap: 0.6rem;
+	font-size: 0.72rem; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.9rem;
+}
+.nameplate {
+	font-family: var(--display); font-weight: 700;
+	font-size: clamp(2.4rem, 8vw, 4.6rem); line-height: 1; text-align: center;
+	letter-spacing: -0.02em;
+}
+.subline {
+	margin-top: 0.9rem; text-align: center;
+	font-style: italic; font-size: 0.88rem; color: var(--muted);
+}
+.subline a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--hair); padding-bottom: 1px; }
+.subline a:hover { border-color: var(--fg); }
+
+/* ── section rule-head ─────────────────────────────────────────────── */
+.rule-head { margin-bottom: 0.2rem; padding-bottom: 0.45rem; border-bottom: 1px solid var(--hair); }
+.rule-head-label { font-family: var(--serif); font-size: 1rem; font-weight: 600; letter-spacing: 0.01em; color: var(--fg); }
+
+/* ── the briefs ────────────────────────────────────────────────────── */
+.briefs { list-style: none; }
+.briefs li {
+	border-top: 1px solid var(--hair);
+	padding: 0.72rem 0 0.72rem 1.15rem;
+	position: relative;
+	font-size: 0.98rem; line-height: 1.75; color: var(--fg2);
+	transition: padding-left 0.25s cubic-bezier(0.4,0,0.2,1);
+}
+.briefs li:first-child { border-top: none; }
+.briefs li::before {
+	content: '·'; position: absolute; left: 0.15rem; top: 0.62rem;
+	font-family: var(--display); font-weight: 700; font-size: 1.15rem; color: var(--muted);
+}
+.briefs li:hover { padding-left: 1.45rem; }
+.briefs li:hover::before { color: var(--fg); }
+.briefs a {
+	color: var(--fg); text-decoration: none;
+	border-bottom: 1px solid var(--hair); padding-bottom: 1px;
+	transition: border-color 0.18s ease, opacity 0.18s ease;
+}
+.briefs a:hover { border-color: var(--fg); }
+.briefs strong { color: var(--fg); font-weight: 600; }
+
+/* ── previous editions ─────────────────────────────────────────────── */
+.prev-list { display: grid; }
+.prev-link {
+	display: grid; grid-template-columns: 8.5rem 1fr; align-items: baseline; gap: 1rem;
+	padding: 0.7rem 0; border-top: 1px solid var(--hair);
+	text-decoration: none; color: var(--fg);
+	transition: padding-left 0.25s cubic-bezier(0.4,0,0.2,1);
+}
+.prev-list .prev-link:first-child { border-top: none; }
+.prev-link:hover { padding-left: 0.5rem; }
+.prev-link .d { font-size: 0.74rem; letter-spacing: 0.03em; color: var(--muted); }
+.prev-link:hover .d { color: var(--fg); }
+.prev-link .t { font-size: 0.95rem; font-weight: 500; }
+.prev-link:hover .t { text-decoration: underline; text-underline-offset: 3px; }
+.more-note { margin-top: 1.2rem; font-style: italic; font-size: 0.9rem; color: var(--muted2); }
+.more-note a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--hair); padding-bottom: 1px; }
+.more-note a:hover { border-color: var(--fg); }
+
+/* ── colophon ──────────────────────────────────────────────────────── */
+.colophon { margin-top: 4rem; padding-top: 1.1rem; border-top: 1px solid var(--hair); }
+.colophon-line { font-size: 0.82rem; color: var(--muted); line-height: 1.9; letter-spacing: 0.02em; }
+.colophon-line a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--hair); padding-bottom: 1px; }
+.colophon-line a:hover { border-color: var(--fg); }
+
+/* ── reveal ────────────────────────────────────────────────────────── */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.6s cubic-bezier(0.4,0,0.2,1), transform 0.6s cubic-bezier(0.4,0,0.2,1); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	.reveal { opacity: 1; transform: none; transition: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- fixed background artwork — sits under everything, never scrolls -->
+<div class="page-bg" aria-hidden="true"></div>
+
+<!-- reading-progress hairline -->
+<div id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ═══ NAVBAR ════════════════════════════════════════════════════════════ -->
+<nav id="navbar">
+	<a href="/" class="nav-brand">utku&rsquo;s&nbsp;news</a>
+	<div class="nav-links">
+		<a href="/times/" class="nav-link">the utku times</a>
+		<a href="/archive.html" class="nav-link">archive</a>
+		<a href="https://utku.space" class="nav-link nav-home">utku&rsquo;s space ↗</a>
+	</div>
+	<button class="mode-toggle" id="modeToggle" aria-label="toggle dark mode" title="day / night (d)">
+		<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+			<circle cx="12" cy="12" r="4.5"></circle>
+			<path d="M12 1.5v2.5M12 20v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M1.5 12h2.5M20 12h2.5M4.2 19.8l1.8-1.8M18 6l1.8-1.8"></path>
+		</svg>
+		<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+			<path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"></path>
+		</svg>
+	</button>
+</nav>
+
+<!-- ═══ PAGE ══════════════════════════════════════════════════════════════ -->
+<main class="paper" id="top">
+
+	<!-- ── MASTHEAD ───────────────────────────────────────────────────── -->
+	<header class="masthead reveal">
+		<div class="dateline">
+			<span>ankara &middot; türkiye</span>
+			<span>17 december 2026</span>
+		</div>
+		<h1 class="nameplate">the daily brief</h1>
+		<p class="subline">fresh every morning at 09:00 gmt+3</p>
+	</header>
+
+	<section class="section reveal">
+		<div class="rule-head"><h2 class="rule-head-label">international politics</h2></div>
+		<ul class="briefs">
+			<li>Houthi forces struck a power plant in southern Saudi Arabia, causing a limited outage with no casualties reported, as the Iran war's live coverage continues — <a href="https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage" target="_blank" rel="noopener">source</a></li>
+			<li>France's top court rejected Marine Le Pen's challenge in her graft case — <a href="https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge" target="_blank" rel="noopener">source</a></li>
+			<li>The US Supreme Court agreed to hear a challenge to New Jersey's gun magazine capacity limit, a major gun-rights test — <a href="https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test" target="_blank" rel="noopener">source</a></li>
+			<li>Argentina suspended its 2027 primary elections, which analysts say improves President Milei's re-election prospects — <a href="https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects" target="_blank" rel="noopener">source</a></li>
+			<li>The Supreme Court will review the Justice Department's bid to overturn an $83.3 million defamation verdict against Trump in the E. Jean Carroll case — <a href="https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict" target="_blank" rel="noopener">source</a></li>
+			<li>An oil tanker was sunk in an attack off Djibouti, leaving four crew missing — <a href="https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti" target="_blank" rel="noopener">source</a></li>
+			<li>Israeli artillery hit a UN facility in southern Syria, killing at least four peacekeepers; Israel called it unintentional and Türkiye condemned the attack — <a href="https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israels-unlawful-attack-on-un-post-in-syria" target="_blank" rel="noopener">source</a></li>
+			<li>Trump faces a deadline on Epstein legislation that becomes law automatically if he neither signs nor vetoes it — <a href="https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation" target="_blank" rel="noopener">source</a></li>
+			<li>Erdoğan confirmed Türkiye is in talks with Indonesia over S-400 systems while consulting Russia — <a href="https://www.dailysabah.com/politics/diplomacy/erdogan-confirms-s-400-talks-with-indonesia-consultations-with-russia" target="_blank" rel="noopener">source</a></li>
+		</ul>
+	</section>
+	<section class="section reveal">
+		<div class="rule-head"><h2 class="rule-head-label">ai &amp; computing</h2></div>
+		<ul class="briefs">
+			<li>Anthropic is working with Arm and HHMI Janelia to expand the physical devices AI agents can operate through its Model Hardware Standard — <a href="https://www.anthropic.com/news" target="_blank" rel="noopener">source</a></li>
+			<li>Anthropic says it now runs more AI agents than human employees, and its new post tests how much sooner larger agent teams reach results in AI R&amp;D and science — <a href="https://www.anthropic.com/institute/scaling-agents" target="_blank" rel="noopener">source</a></li>
+			<li>Anthropic's Economic Index report finds labor productivity rising faster in AI-exposed US industries, with no visible effect yet on unemployment or wages, and will now publish data monthly — <a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">source</a></li>
+			<li>Anthropic launched a beta "Sign in with Claude" for 20-plus plugins, including Airtable, Zapier, Vercel and Supabase, giving apps login only and no access to plan usage — <a href="https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps" target="_blank" rel="noopener">source</a></li>
+			<li>Google agreed to pay $1bn to settle an FTC complaint that it switched on a Gemini chatbot by default for under-13s, and schools will be able to turn off AI search — <a href="https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools" target="_blank" rel="noopener">source</a></li>
+			<li>Google is restricting its hacking-capable Gemini Titanium cyber model to vetted security defenders — <a href="https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon" target="_blank" rel="noopener">source</a></li>
+			<li>Adobe is adding a setting that lets Photoshop and Lightroom users switch off all generative AI features — <a href="https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting" target="_blank" rel="noopener">source</a></li>
+		</ul>
+	</section>
+	<section class="section reveal">
+		<div class="rule-head"><h2 class="rule-head-label">business &amp; tech</h2></div>
+		<ul class="briefs">
+			<li>Samsung plans to spend up to $133bn on US chipmaking, more than triple its earlier pledge, including about $75bn for three new fabs in Taylor, Texas — <a href="https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs" target="_blank" rel="noopener">source</a></li>
+			<li>Ramp raised $3bn at a $78bn valuation and is opening its in-house AI tools to outside users — <a href="https://thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools" target="_blank" rel="noopener">source</a></li>
+			<li>Apple is quietly scaling back Vision Pro sales, with stores running out of stock — <a href="https://thenextweb.com/news/apple-vision-pro-scaling-back-sales-stores-out-of-stock" target="_blank" rel="noopener">source</a></li>
+			<li>New York's attorney general is examining what Nvidia's board knew about CEO Jensen Huang's extramarital affairs — <a href="https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair" target="_blank" rel="noopener">source</a></li>
+			<li>Türkiye's Ciner and US-based Orion agreed to acquire a 60% stake in Rio Tinto's borates business — <a href="https://www.dailysabah.com/business/energy/turkiyes-ciner-orion-to-acquire-60-stake-in-rio-tintos-borates-business" target="_blank" rel="noopener">source</a></li>
+			<li>The EU accepted AliExpress's plan to curb illegal products after a €550M fine — <a href="https://thenextweb.com/news/eu-accepts-aliexpress-dsa-action-plan-illegal-products" target="_blank" rel="noopener">source</a></li>
+		</ul>
+	</section>
+	<section class="section reveal">
+		<div class="rule-head"><h2 class="rule-head-label">other important news</h2></div>
+		<ul class="briefs">
+			<li>Stone tools from central China dated to 146,000 years ago suggest ancient humans had advanced technical skills during a harsh ice age — <a href="https://www.sciencedaily.com/releases/2026/12/261216061748.htm" target="_blank" rel="noopener">source</a></li>
+			<li>X-ray imaging and AI may help researchers read Roman scrolls carbonized by the Vesuvius eruption — <a href="https://www.sciencedaily.com/releases/2026/12/261214013834.htm" target="_blank" rel="noopener">source</a></li>
+			<li>Hubble imaged a dense field of stars near the Milky Way's center, preparing for the Roman telescope's search for hidden planets and black holes — <a href="https://www.sciencedaily.com/releases/2026/12/261214013827.htm" target="_blank" rel="noopener">source</a></li>
+			<li>An analysis of 173 countries estimates COVID-19 vaccines returned up to $809 in value per dollar spent in their first year — <a href="https://www.sciencedaily.com/releases/2026/12/261213035437.htm" target="_blank" rel="noopener">source</a></li>
+			<li>A bacterial nutrient-uptake channel that also lets toxins and antibiotics in has been identified as a weakness that could be exploited for new treatments — <a href="https://www.sciencedaily.com/releases/2026/12/261214013824.htm" target="_blank" rel="noopener">source</a></li>
+			<li>Türkiye's domestic Siper Block-2 air defense system completed its first vertical launch — <a href="https://www.dailysabah.com/business/defense/turkiyes-siper-air-defense-system-completes-1st-vertical-launch" target="_blank" rel="noopener">source</a></li>
+		</ul>
+	</section>
+
+	<!-- ── PREVIOUS EDITIONS ──────────────────────────────────────────── -->
+	<section class="section reveal">
+		<div class="rule-head"><h2 class="rule-head-label">previous editions</h2></div>
+		<div class="prev-list">
+			<a class="prev-link" href="/archive/2026-12-16.html"><span class="d">2026-12-16</span><span class="t">the 16 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-15.html"><span class="d">2026-12-15</span><span class="t">the 15 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-14.html"><span class="d">2026-12-14</span><span class="t">the 14 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-13.html"><span class="d">2026-12-13</span><span class="t">the 13 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-12.html"><span class="d">2026-12-12</span><span class="t">the 12 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-11.html"><span class="d">2026-12-11</span><span class="t">the 11 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-10.html"><span class="d">2026-12-10</span><span class="t">the 10 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-09.html"><span class="d">2026-12-09</span><span class="t">the 9 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-08.html"><span class="d">2026-12-08</span><span class="t">the 8 december 2026 edition</span></a>
+			<a class="prev-link" href="/archive/2026-12-07.html"><span class="d">2026-12-07</span><span class="t">the 7 december 2026 edition</span></a>
+		</div>
+		<p class="more-note"><a href="/archive.html">full archive →</a></p>
+	</section>
+
+	<!-- ── COLOPHON ───────────────────────────────────────────────────── -->
+	<footer class="colophon reveal">
+		<p class="colophon-line">researched, written &amp; published every morning at 09:00 gmt+3 by <a href="https://claude.com/claude-code" target="_blank" rel="noopener">claude</a> &middot; part of <a href="https://utku.space">utku&rsquo;s space</a></p>
+	</footer>
+
+</main>
+
+<!-- ═══ SCRIPT ════════════════════════════════════════════════════════════ -->
+<script>
+/* ── day / night (instant twin of the utku.space cinematic) ────────── */
+(function () {
+	var html = document.documentElement;
+	function setTheme(t) {
+		html.setAttribute('data-theme', t);
+		try { localStorage.setItem('theme', t); } catch (e) {}
+	}
+	function flip() { setTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); }
+	document.getElementById('modeToggle').addEventListener('click', flip);
+	document.addEventListener('keydown', function (e) {
+		if ((e.key === 'd' || e.key === 'D') && !e.metaKey && !e.ctrlKey && !e.altKey) flip();
+	});
+})();
+
+/* ── reading progress ──────────────────────────────────────────────── */
+(function () {
+	var bar = document.getElementById('scrollProgress');
+	function paint() {
+		var h = document.documentElement;
+		var max = h.scrollHeight - h.clientHeight;
+		bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+	}
+	addEventListener('scroll', paint, { passive: true }); paint();
+})();
+
+/* ── reveal on scroll ──────────────────────────────────────────────── */
+(function () {
+	var els = document.querySelectorAll('.reveal');
+	if (!('IntersectionObserver' in window)) {
+		els.forEach(function (el) { el.classList.add('visible'); }); return;
+	}
+	var io = new IntersectionObserver(function (entries) {
+		entries.forEach(function (en) {
+			if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
+		});
+	}, { threshold: 0.06 });
+	els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
