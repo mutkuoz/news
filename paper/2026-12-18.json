@@ -1,0 +1,134 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Databricks Raises $4 Billion at a $236 Billion Valuation",
+  "deck": "Revenue has passed an $8 billion run rate, and the CEO says an IPO is coming, though not when.",
+  "body": [
+   "Databricks said on Wednesday it has raised $4 billion at a $236 billion valuation, according to The Next Web. TPG led the round, with Clearlake, J.P. Morgan Asset Management and T. Rowe Price as co-leads. More than 20 other investors joined, including Andreessen Horowitz, BlackRock, Coatue, GIC, Temasek and Thrive Capital.",
+   "The valuation is about 24 percent above the $190 billion set in an August raise of $5 billion. Revenue run rate has passed $8 billion, up from $7 billion over the summer, and growth exceeded 70 percent year over year in the quarter ended October. Less than 10 percent of that revenue comes from reselling AI tokens. The company says more than 20,000 organizations use its platform, including 70 percent of the Fortune 500.",
+   "The company also showed two AI products. Genie is a background agent for long-running jobs that asks people for decisions when it needs them. Unity Ontology maps how a business operates so AI agents share the same definitions, and it is being released as open source in Unity Catalog OSS. Snowflake, Palantir and Microsoft are pursuing similar offerings for the AI data layer.",
+   "CEO Ali Ghodsi told the Wall Street Journal that Databricks may buy smaller startups, particularly in cybersecurity, healthcare and financial services. On an IPO he said simply, \"We will be public,\" and told DealBook a listing might come next year. In June he had called 2026 a bad year to go public. Coatue's Thomas Laffont said a listing could come in a quarter, a year or three.",
+   "Ghodsi's pitch is that a company's data and the way it runs are now its most valuable intellectual property. Investors are paying a high price for the idea that whoever organises that data best will supply the agents that act on it."
+  ],
+  "image": {
+   "src": "/assets/times/icks-valuation-236bn-4bn-tpg-revenue-8bn.jpg",
+   "alt": "A red Databricks sign reading The data plus AI company at a beachside booth",
+   "caption": "A Databricks booth with the company's red sign, the image The Next Web ran with its report on the funding round.",
+   "credit": "Photo: thenextweb.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read the Unity Ontology release in Unity Catalog OSS: it is open source, so you can study how a company encodes shared definitions for AI agents.",
+    "Treat the data layer as the interesting part of the AI stack: pick a small project this month that gives an agent clean, well-defined data to work with."
+   ]
+  },
+  "source": "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Trump Signals F-35 Agreement With Türkiye After Talks With Erdoğan",
+   "body": [
+    "President Trump indicated that the United States and Türkiye are close to an agreement on F-35 fighter jets after bilateral talks with President Erdoğan at the G20, Daily Sabah reported. Another report from the outlet says the two countries are reportedly moving toward resolving the F-35 and CAATSA sanctions disputes. Neither the terms nor a timetable have been published."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Anthropic Opens Claude Conjectures, With Up to $100 Million in Grants",
+   "body": [
+    "Anthropic published an open catalog of several hundred candidate biology discoveries that Claude agents found over about two months of analysing public genomics data. Each entry is labelled a conjecture: a claim backed by strong evidence but not yet confirmed by experiment. Anthropic is offering up to $100 million so scientists can test them, with an initial $120,000 in cash and $100,000 in Claude credits per accepted project. Applicants must be affiliated with an academic or nonprofit institution, and grantees must share results, including null results, within six months."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,196.60",
+   "change": "+3.19%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,420.18",
+   "change": "+4.14%"
+  },
+  {
+   "name": "Dow",
+   "value": "48,973.79",
+   "change": "+2.21%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$137.77",
+   "change": "+11.75%"
+  },
+  {
+   "name": "Intel",
+   "value": "$58.59",
+   "change": "+9.21%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,892",
+   "change": "+1.72%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.37",
+   "change": "+0.22%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$87.56",
+   "change": "−2.34%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,697",
+   "change": "−1.01%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$44,581",
+   "change": "+1.35%"
+  }
+ ],
+ "markets_note": "Latest available quotes",
+ "weather": {
+  "now": "4° / -4°",
+  "cond": "clear",
+  "summary": "Now -4°C, feels like -7°C, humidity 78%.",
+  "days": [
+   {
+    "d": "FRI",
+    "c": "Sunny",
+    "t": "4° / -4°"
+   },
+   {
+    "d": "SAT",
+    "c": "Overcast",
+    "t": "5° / -3°"
+   },
+   {
+    "d": "SUN",
+    "c": "Sunny",
+    "t": "8° / -1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "$236B",
+   "text": "Databricks' valuation after its new $4 billion round"
+  },
+  {
+   "big": "70%+",
+   "text": "year-over-year growth in the quarter ended October"
+  },
+  {
+   "big": "+11.75%",
+   "text": "Nvidia's move in the latest market quotes"
+  }
+ ]
+}
