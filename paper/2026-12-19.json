@@ -1,0 +1,124 @@
+{
+  "tagline": "All the news that fits, in three sheets",
+  "lead": {
+    "kicker": "Business & Tech",
+    "headline": "Microsoft Pulls Its Post-Quantum Encryption Deadline Forward to 2027",
+    "deck": "The company fears AI could find a flaw in today's encryption before quantum computers can break it.",
+    "body": [
+      "Microsoft has moved its target for protecting critical products and services with post-quantum encryption to the end of 2027, Bloomberg reported on Friday, according to The Next Web. The previous goal was 2029. It is the company's second change this year: in June it brought the target forward from 2033 to 2029.",
+      "Azure CTO Mark Russinovich said the worry is that AI could uncover a critical weakness in current encryption before quantum computers become able to break it. Today's encryption rests on maths problems long thought close to unsolvable. \"We view it as existential that we have to,\" he said, while stressing that no such flaw is known: \"Do we know about some flaw that AI has discovered in classical cryptography that says it's broken? No.\"",
+      "The timing follows claims earlier this month from OpenAI and Anthropic that their unreleased models had found weaknesses in the maths behind some encryption. Russinovich also pointed to a rise in automated attacks on infrastructure, and to an autonomous hacking tool called ARTEX. He said agentic AI toolkits have democratized access to what used to be nation-state level capabilities.",
+      "Microsoft will move to hybrid cryptography, which combines current encryption with post-quantum algorithms, according to Reuters, and is joining the Post-Quantum Cryptography Alliance, a Linux Foundation group. Amazon's cloud division says it aims to move its own services by the end of March. Microsoft, Amazon and other firms signed a joint statement this month urging organizations to move faster, and the US National Security Agency has issued similar warnings.",
+      "Nothing has been broken yet. The shift shows how seriously the biggest cloud providers now treat AI as a security researcher, for attackers as well as defenders."
+    ],
+    "image": {
+      "src": "/assets/times/post-quantum-encryption-2027-ai-hacking.jpg",
+      "alt": "Illustration published by The Next Web with its report on Microsoft's post-quantum encryption timeline",
+      "caption": "The image The Next Web ran with its report on Microsoft's new post-quantum deadline.",
+      "credit": "Photo: thenextweb.com"
+    },
+    "box": {
+      "title": "What Utku should do",
+      "items": [
+        "Read about hybrid cryptography (classical plus post-quantum) and try one open-source post-quantum library in a small test project, so you can explain the idea concretely.",
+        "Check which encryption your own projects rely on for secrets and keys, and note which would need to change if post-quantum became the default."
+      ]
+    },
+    "source": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+  },
+  "secondary": [
+    {
+      "kicker": "Türkiye",
+      "headline": "Turkish Firm Sends First Direct Rail Cargo to Armenia",
+      "body": [
+        "A Turkish company has made the first direct railway shipment to Armenia, following a trade deal signed by the two countries' leaders at the G20 summit, Daily Sabah reported. The cargo marks a practical step in opening trade links between the neighbours."
+      ]
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic to Block Pretraining Research on Its Next Opus Model",
+      "body": [
+        "Anthropic said that starting with its next Opus model, Claude will block work on large language model pretraining, and that it has changed how public models are trained to slow their progress in LLM research and development. Blocks are visible and fall back to an earlier Claude model. Non-LLM machine learning work, such as fraud or recommendation tools, is not targeted. The company argues that algorithmic shortcuts spread quickly once shared and could enable dangerous models without safeguards."
+      ]
+    }
+  ],
+  "markets": [
+ {
+  "name": "S&P 500",
+  "value": "7,301.33",
+  "change": "+1.46%"
+ },
+ {
+  "name": "Nasdaq",
+  "value": "24,888.18",
+  "change": "+1.92%"
+ },
+ {
+  "name": "Dow",
+  "value": "49,574.63",
+  "change": "+1.23%"
+ },
+ {
+  "name": "Nvidia",
+  "value": "$141.22",
+  "change": "+2.50%"
+ },
+ {
+  "name": "Intel",
+  "value": "$58.80",
+  "change": "+0.36%"
+ },
+ {
+  "name": "BIST 100",
+  "value": "11,010",
+  "change": "+1.09%"
+ },
+ {
+  "name": "USD / TRY",
+  "value": "51.37",
+  "change": "−0.08%"
+ },
+ {
+  "name": "Brent crude",
+  "value": "$88.23",
+  "change": "−1.59%"
+ },
+ {
+  "name": "Gold",
+  "value": "$3,675",
+  "change": "−1.59%"
+ },
+ {
+  "name": "Bitcoin",
+  "value": "$46,910",
+  "change": "+4.77%"
+ }
+],
+  "weather": {
+ "now": "5° / -4°",
+ "cond": "cloudy",
+ "summary": "Now -3°C, feels like -7°C, humidity 72%.",
+ "days": [
+  {
+   "d": "SAT",
+   "c": "Overcast",
+   "t": "5° / -4°"
+  },
+  {
+   "d": "SUN",
+   "c": "Sunny",
+   "t": "8° / -1°"
+  },
+  {
+   "d": "MON",
+   "c": "Sunny",
+   "t": "9° / -1°"
+  }
+ ]
+},
+  "stats": [
+    {"big": "2027", "text": "Microsoft's new post-quantum deadline, moved from 2029"},
+    {"big": "7-2", "text": "Bank of Japan vote to lift its rate to a 31-year high near 1.5%"},
+    {"big": "47", "text": "entities the US added to its trade blacklist on Friday"}
+  ]
+}
