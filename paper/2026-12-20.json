@@ -1,0 +1,131 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Apple Commits $8.5 Billion to Micron for US-Made Memory",
+  "deck": "A modem-memory deal gives Micron a boost as doubts grow about how long the AI chip boom can last.",
+  "body": [
+   "Micron announced an $8.5 billion partnership with Apple on Wednesday, December 17, to supply memory chips for Apple's in-house 5G cellular modems, according to The Daily Upside. The chips will be made at Micron's plant in Manassas, Virginia, where the company will add $1 billion in capacity. The article describes them as advanced LPDDR5X memory, the first of that type to be produced in the United States.",
+   "Micron shares rose nearly 8% on the news, though they remain about 33% below their June peak. The announcement came the same day as Micron's first-quarter earnings call, with analysts expecting revenue growth of more than 350% over the year before. Results were not available in the reporting used for this article.",
+   "The deal lands at an uneasy moment for memory makers. Their shares soared in the first half of 2026 on hopes that AI demand could end the industry's boom-and-bust cycle, and companies expanded capacity. Micron raised its fiscal 2026 capital spending plan to $30 billion from about $20 billion. Bloomberg's analysis, cited by the Daily Upside, says Samsung, SK Hynix and Micron lost a combined $1 trillion in market value from October through early December.",
+   "Bears point to several headwinds. IDC forecasts smartphone shipments will fall 14% in 2026 as memory-driven price rises hurt demand, TrendForce says memory prices are starting to decline, and data center buildouts have slowed amid market unease, local political pushback and tighter US export controls. Emarketer analyst Jacob Bourne said the deal gives Micron diversification amid uncertainty about the pace of the AI data center buildout.",
+   "The Apple order does not remove that uncertainty, but it ties a large customer to US-made memory for years. Other outlets reported the Apple deal also lifted a wider group of chipmakers on the day."
+  ],
+  "image": {
+   "src": "/assets/times/n-announces-major-memory-deal-with-apple.jpg",
+   "alt": "Image published by The Daily Upside with its report on the Micron and Apple memory deal",
+   "caption": "The image The Daily Upside ran with its report on the Micron and Apple memory deal.",
+   "credit": "Photo: thedailyupside.com"
+  },
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Treat memory as a cost and a constraint when planning any hardware-heavy project: prices are swinging, so check current RAM and GPU prices before committing a budget.",
+    "Read Micron's earnings release and Apple's announcement to see how chip supply chains tie into AI demand, and use it as a real example when explaining why compute is scarce."
+   ]
+  },
+  "source": "https://www.thedailyupside.com/technology/semiconductors/micron-announces-major-memory-deal-with-apple/"
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Central Bank Holds Rate at 36% as Inflation Edges Up to 30.08%",
+   "body": [
+    "Türkiye's central bank kept its one-week repo rate at 36% and said upside risks to the inflation outlook remain intact, Hürriyet Daily News reported. Annual inflation rose from 29.77% in October to 30.08% in November, with consumer prices up 1.11% on the month.",
+    "Market participants trimmed their year-end 2026 inflation expectation to 29.93% and cut their growth forecasts to 2.8% for 2026 and 3.8% for 2027. They expect the dollar to trade at 51.68 liras at year-end."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Anthropic Opens a Catalog of 270 Biology Ideas and Offers $100 Million to Test Them",
+   "body": [
+    "Anthropic launched Claude Conjectures, a public catalog of 270 proposed biological discoveries. According to The Neuron, thousands of Claude agents produced 2.3 million initial leads over two months from public biology data.",
+    "Anthropic is offering up to $100 million in grants to researchers who pursue the best candidates; accepted projects initially receive $120,000 in cash and $100,000 in Claude credits."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "Nasdaq",
+   "value": "24,888.18",
+   "change": "+1.92%"
+  },
+  {
+   "name": "Dow",
+   "value": "49,574.63",
+   "change": "+1.23%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$141.22",
+   "change": "+2.50%"
+  },
+  {
+   "name": "Intel",
+   "value": "$58.80",
+   "change": "+0.36%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,010",
+   "change": "+1.09%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.37",
+   "change": "−0.08%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$90.02",
+   "change": "+0.40%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,678",
+   "change": "−1.52%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$46,463",
+   "change": "+1.66%"
+  }
+ ],
+ "markets_note": "S&P 500 unavailable from the data source today.",
+ "weather": {
+  "now": "8° / -1°",
+  "cond": "cloudy",
+  "summary": "Now -1°C, feels like -4°C, humidity 72%.",
+  "days": [
+   {
+    "d": "SUN",
+    "c": "Sunny",
+    "t": "8° / -1°"
+   },
+   {
+    "d": "MON",
+    "c": "Overcast",
+    "t": "9° / -1°"
+   },
+   {
+    "d": "TUE",
+    "c": "Overcast",
+    "t": "7° / -1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "$8.5B",
+   "text": "Apple's memory-chip commitment to Micron's Virginia plant"
+  },
+  {
+   "big": "$1T",
+   "text": "market value lost by Samsung, SK Hynix and Micron, October to early December"
+  },
+  {
+   "big": "30.08%",
+   "text": "Türkiye's annual inflation rate in November"
+  }
+ ]
+}
