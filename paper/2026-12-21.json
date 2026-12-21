@@ -1,0 +1,136 @@
+{
+ "tagline": "All the news that fits, in three sheets",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Senate Passes Sweeping AI Chip Export Curbs by Unanimous Consent",
+  "deck": "A package aimed at keeping advanced chips and chipmaking tools from adversaries now heads to the House, amid a scandal touching Nvidia.",
+  "body": [
+   "The US Senate unanimously passed a combined package of chip export control bills overnight on Saturday, by unanimous consent, CNBC reported. The text was not immediately available, and the article gives no vote tally. The package now goes to the House, which could take it up as early as next week.",
+   "It draws on three bills. The AI Overwatch Act, from Senators Elizabeth Warren and Jim Banks, would bar exports of the most powerful AI chips to US adversaries including China, Iran, Cuba and North Korea. The Chip Security Act, from Senator Tom Cotton, would require location verification for advanced AI chips to curb diversion. The MATCH Act, from Senators Pete Ricketts and Andy Kim, would block sales of chipmaking equipment to companies in adversary countries and impose similar restrictions on allies that do not follow suit.",
+   "The measures moved on their own because they had been attached to the annual defense bill, which failed to pass for the first time in more than six decades. A person familiar with the package told CNBC it also includes the Blade and ECRA Penalty Increase Acts.",
+   "The vote follows a scandal around Nvidia. CNBC reports that CEO Jensen Huang reportedly had an affair with a woman who was an executive at Megaspeed, a chip customer that she describes as a suspected Chinese spy. Megaspeed is under investigation for chip diversion to China, and the Commerce Department recently blacklisted it. On Thursday, Senate Banking Committee members questioned Commerce Secretary Howard Lutnick about what they called slow enforcement of export controls.",
+   "Senate Democratic Leader Chuck Schumer urged the House to pass the bill quickly. CNBC separately reports that Megaspeed could face further action in Singapore. The bills are not law until the House passes them and they are signed."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Watch the House vote: if the chip-location and equipment rules become law, hardware access and cloud pricing for AI builders outside the US could shift, so avoid betting a project on one specific GPU supplier.",
+    "Keep your own work portable: write code that runs on rented cloud GPUs from several providers and on smaller open models, so a rule change does not stall it."
+   ]
+  },
+  "source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+  "image": {
+   "src": "/assets/times/s-senate-passes-new-chip-export-controls.webp",
+   "alt": "Image TechCrunch published with its report on the Senate chip export controls",
+   "caption": "The image TechCrunch ran with its report on the Senate's new chip export controls.",
+   "credit": "Photo: techcrunch.com"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Drones Hit Three Ships Sailing From Türkiye in the Black Sea",
+   "body": [
+    "Three commercial vessels sailing from Türkiye were hit by drones in the western Black Sea on December 18, in three waves, Romanian authorities said, according to Hürriyet Daily News. One was the Panama-flagged tanker Oris Sofi, linked to a missing Turkish captain, Koray Öztürk. The search continued on December 20.",
+    "Romanian President Nicușor Dan said there was no doubt the drones were launched from Crimea; Russia denies targeting commercial vessels. The Turkish Chamber of Shipping says more than 200 civilian and commercial vessels have been attacked in the Black Sea since February 2022, most of them this year."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Anthropic Will Block Claude From Helping Pretrain New AI Models",
+   "body": [
+    "Anthropic said its next Opus model will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes, CNBC reported. The company argues algorithmic compute multipliers are harder to control than chips and could help Chinese firms catch up or enable dangerous models.",
+    "Anthropic acknowledged the approach has already frustrated some customers. Work such as financial models, recommendation systems and fraud prevention is not blocked. Critics including Elon Musk and Hugging Face CEO Clement Delangue said it slows legitimate research and concentrates power."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,301.33",
+   "change": "+1.46%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,888.18",
+   "change": "+1.92%"
+  },
+  {
+   "name": "Dow",
+   "value": "49,574.63",
+   "change": "+1.23%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$141.22",
+   "change": "+2.50%"
+  },
+  {
+   "name": "Intel",
+   "value": "$58.80",
+   "change": "+0.36%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,010",
+   "change": "+1.09%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.42",
+   "change": "+0.03%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$87.99",
+   "change": "−2.26%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,665",
+   "change": "−0.35%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$45,574",
+   "change": "−3.13%"
+  }
+ ],
+ "markets_note": "Latest figures from market data feeds.",
+ "weather": {
+  "now": "9° / -1°",
+  "cond": "partly cloudy",
+  "summary": "Now -1°C, feels like -4°C, humidity 89%.",
+  "days": [
+   {
+    "d": "MON",
+    "c": "Cloudy",
+    "t": "9° / -1°"
+   },
+   {
+    "d": "TUE",
+    "c": "Patchy rain nearby",
+    "t": "6° / -1°"
+   },
+   {
+    "d": "WED",
+    "c": "Overcast",
+    "t": "9° / -1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "3",
+   "text": "bills combined into the Senate's chip export package"
+  },
+  {
+   "big": "200+",
+   "text": "Black Sea vessels attacked since February 2022, per Turkish shipping chamber"
+  },
+  {
+   "big": "$100M",
+   "text": "in grants Anthropic offers to test Claude's biology conjectures"
+  }
+ ]
+}
