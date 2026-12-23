@@ -1,0 +1,131 @@
+{
+ "tagline": "Congress has spoken; the pen has not",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "Trump Leaves Chip Export Bill in Doubt as Chip Stocks Slide",
+  "deck": "The measure passed without a single no vote, but the president says only \"We'll see.\"",
+  "body": [
+   "President Donald Trump declined on Tuesday to say he will sign the Export Controls Modernization Act, a bipartisan bill tightening the sale of AI chips to China. \"We'll see,\" he said when asked. The Senate passed it unanimously on Sunday and the House followed on Monday.",
+   "The bill would limit the administration's power to authorize AI chip exports to China, add anti-smuggling safeguards and give Congress more oversight of export licenses. A ban on Blackwell and similarly powerful processors would last at least 18 months, while less powerful H200-class chips could still be sold under license, Hürriyet Daily News reported.",
+   "Timing matters. Congress has less than two weeks left in its term and has left Washington for the year, so Trump could effectively kill the bill without a formal veto, CNBC reported.",
+   "Investors did not wait. Nvidia fell 4.6% after S&P Global cut its long-term credit rating to AA- from AA, citing potential export control violations. AMD lost 5.8% and Dutch equipment maker ASML's U.S.-listed shares fell 4.2%.",
+   "Abroad, ASML warned of worse chip shortages, and China's Foreign Ministry accused Washington of overstretching national security."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Treat the bill as unsettled: check whether it has been signed before building any plan or write-up around the new rules.",
+    "If a project relies on rented high-end GPUs, note the provider and chip and keep a fallback."
+   ]
+  },
+  "source": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+  "image": {
+   "src": "/assets/times/chip-exports-means-for-the-u-s-and-china.jpg",
+   "alt": "The US Capitol dome under a cloudy sky",
+   "caption": "The U.S. Capitol, where the chip export bill passed both chambers.",
+   "credit": "Photo: pbs.org"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Ankara Pushes Back on \"Made in Europe\" Rules",
+   "body": [
+    "President Erdoğan warned that Türkiye may chart its own path if it is excluded from the European Union's proposed \"Made in Europe\" rules.",
+    "Its car incentives would leave out Türkiye, home to Renault and Mercedes-Benz plants."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Claude Helps Design a Dark Matter Hunt",
+   "body": [
+    "UC Berkeley physicist Ben Safdi describes using Claude on a proposed, not yet funded axion detector, finding a design at about half the cost of the leading published one.",
+    "Early code had serious bugs. Safdi is due to start as an Anthropic contractor in January."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,318.07",
+   "change": "−0.42%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,745.98",
+   "change": "−1.08%"
+  },
+  {
+   "name": "Dow",
+   "value": "49,781.23",
+   "change": "−0.04%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$134.93",
+   "change": "−4.60%"
+  },
+  {
+   "name": "Intel",
+   "value": "$56.87",
+   "change": "−3.94%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,930",
+   "change": "−1.52%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.48",
+   "change": "+0.05%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$90.93",
+   "change": "−3.16%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,617",
+   "change": "+0.27%"
+  }
+ ],
+ "markets_note": "Latest feed figures; Brent is a live quote and differs from Tuesday's settlement.",
+ "weather": {
+  "now": "9° / -0°",
+  "cond": "cloudy",
+  "summary": "Now -0°C, feels like -4°C, humidity 85%.",
+  "days": [
+   {
+    "d": "WED",
+    "c": "Overcast",
+    "t": "9° / -0°"
+   },
+   {
+    "d": "THU",
+    "c": "Overcast",
+    "t": "11° / 0°"
+   },
+   {
+    "d": "FRI",
+    "c": "Patchy rain nearby",
+    "t": "11° / 2°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "331–0",
+   "text": "House vote for the chip export bill now awaiting a signature"
+  },
+  {
+   "big": "4.6%",
+   "text": "Nvidia's share price fall on Tuesday"
+  },
+  {
+   "big": "18",
+   "text": "months, the minimum length of the bill's ban on Blackwell-class exports to China"
+  }
+ ]
+}
