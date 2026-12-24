@@ -1,0 +1,136 @@
+{
+ "tagline": "The truce holds; the chip bill waits",
+ "lead": {
+  "kicker": "Business & Tech",
+  "headline": "US and China Buy Six More Months of Trade Calm",
+  "deck": "The truce now runs to July 10, while an unsigned chip export bill threatens to unsettle it.",
+  "body": [
+   "The United States and China agreed on Wednesday to extend their trade truce by six months, moving its expiry from January 10 to July 10. Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced it in a joint statement, saying the step \"avoids unnecessary disruption to the economy.\"",
+   "It is the second extension since September and follows the fourth in-person meeting this year between President Donald Trump and China's Xi Jinping, at the G20 summit in Florida.",
+   "The calm comes with a complication. Trump is weighing whether to sign a bipartisan bill that would limit approval of advanced AI chip sales to China and press allies to restrict chipmaking equipment. He has not committed, and has warned it could cause a large-scale trade war.",
+   "China's Commerce Ministry has threatened retaliation, and Reuters reported that Beijing is weighing broader rare earth export curbs. The announcement did not say whether the suspension of a rule covering subsidiaries of blacklisted companies, which expires January 10, will be extended.",
+   "Investors liked the news on chips. Nvidia closed up 4.4% on Wednesday, while rare earth miner MP Materials, up as much as 11% earlier, ended nearly 2% lower."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Do not read the truce as settling chip policy: check whether the export bill has been signed or vetoed before relying on either outcome.",
+    "For hardware-dependent projects, note which GPU you rely on and keep a fallback provider."
+   ]
+  },
+  "source": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+  "image": {
+   "src": "/assets/times/treasury-sec-bessent-says-215039753-html.jpg",
+   "alt": "Xi Jinping and Donald Trump standing on a red carpet beside a G20 Miami sign",
+   "caption": "Xi Jinping and Donald Trump at the G20 summit in Florida.",
+   "credit": "Photo: finance.yahoo.com"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Minimum Wage to Rise 30% in January",
+   "body": [
+    "The net monthly minimum wage will go from 28,075.50 to 36,521 liras on January 1, the labor minister announced.",
+    "The TÜRK-İŞ union, which had sought 46,000 liras, said the figure falls far short. The trade minister said inspectors will act against excessive price rises."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Machine-Checked Math, at 77 Million Lines",
+   "body": [
+    "A guest post on Anthropic's research site describes agents building a shared library of formal mathematics in the Lean proof assistant.",
+    "Lean catches bad proofs, the authors argue, but not a theorem that was stated wrongly. That is where auditing is needed."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,378.44",
+   "change": "+0.82%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "25,028.96",
+   "change": "+1.14%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,106.46",
+   "change": "+0.65%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$140.81",
+   "change": "+4.36%"
+  },
+  {
+   "name": "Intel",
+   "value": "$58.00",
+   "change": "+1.99%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "10,949",
+   "change": "+0.18%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.63",
+   "change": "+0.27%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$88.12",
+   "change": "−2.79%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,649",
+   "change": "+0.83%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$47,027",
+   "change": "−1.99%"
+  }
+ ],
+ "markets_note": "Latest feed figures; Brent and gold are live quotes. Bitcoin trades around the clock.",
+ "weather": {
+  "now": "11° / 0°",
+  "cond": "overcast",
+  "summary": "Now 1°C, feels like -2°C, humidity 77%.",
+  "days": [
+   {
+    "d": "THU",
+    "c": "Overcast",
+    "t": "11° / 0°"
+   },
+   {
+    "d": "FRI",
+    "c": "Moderate or heavy rain shower",
+    "t": "12° / 3°"
+   },
+   {
+    "d": "SAT",
+    "c": "Light rain shower",
+    "t": "9° / 1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "6",
+   "text": "months added to the US–China trade truce, now ending July 10"
+  },
+  {
+   "big": "4.4%",
+   "text": "Nvidia's gain on Wednesday"
+  },
+  {
+   "big": "30%",
+   "text": "rise in Türkiye's minimum wage from January"
+  }
+ ]
+}
