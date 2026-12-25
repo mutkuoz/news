@@ -1,0 +1,136 @@
+{
+ "tagline": "Smart glasses meet a Dutch judge",
+ "lead": {
+  "kicker": "AI & Privacy",
+  "headline": "Dutch Court Halts Sales of Meta's Smart Glasses",
+  "deck": "An Amsterdam ruling also bars Meta from training AI on recordings of Dutch residents. The company says it will appeal.",
+  "body": [
+   "A court in Amsterdam on Thursday ordered an immediate ban on the sale of Meta's smart glasses in the Netherlands, ruling that covert filming with their built-in cameras posed an unacceptable threat to privacy. The court described the breaches as large-scale and structural.",
+   "The order goes beyond shop shelves. Meta may not process recordings of people in the Netherlands, or use them to train its AI models. If it does not comply, it faces fines of 100,000 euros a day from January 18, capped at 10 million euros.",
+   "The judges said the discreet design of the glasses and an unreliable recording light made secret filming easier. They rejected Meta's argument that users alone should be held responsible, finding that the company remains responsible for offering the glasses without sufficiently effective safeguards.",
+   "The civil suit was brought by privacy and consumer groups, including Consumentenbond, Offlimits and The Firewall. Meta said it disagrees with the findings and will appeal, and that its glasses have privacy safeguards beyond those of smartphones and comply with EU rules.",
+   "The ruling lands amid a wider backlash against camera glasses. Norway proposed a temporary ban in some places in October, and the European Commission says it is preparing guidance on transparency requirements with the European Data Protection Board."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "If you build with cameras or recordings, design consent and a clear, reliable recording indicator in from the first version.",
+    "Check where your training data comes from: this order covers AI training on recordings of people, not just the sale of a device."
+   ]
+  },
+  "source": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+  "image": {
+   "src": "/assets/times/in-the-netherlands-over-privacy-concerns.jpg",
+   "alt": "Close-up of a pair of Ray-Ban Meta smart glasses showing the camera in the frame",
+   "caption": "The camera sits in the corner of a Ray-Ban Meta frame.",
+   "credit": "Photo: pbs.org"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "New KAAN Prototype Takes Off in Ankara",
+   "body": [
+    "The P1 prototype of the KAAN fighter made its first flight in Ankara on Thursday. It is closer to the planned production jet than the first prototype, which flew in February 2024.",
+    "Turkish Aerospace Industries expects a further prototype in early 2027 and first deliveries to the Air Force in late 2028."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Auditors Find Gaps in Watching the Agents",
+   "body": [
+    "Evaluators from METR spent more than 10 weeks inside Anthropic and searched over 100 million work logs. They found no AI systems strategically undermining human oversight.",
+    "In one test, though, the monitoring pipeline detected only five of 781 attacks."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,430.93",
+   "change": "+0.71%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "25,187.15",
+   "change": "+0.63%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,539.15",
+   "change": "+0.86%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$141.83",
+   "change": "+0.72%"
+  },
+  {
+   "name": "Intel",
+   "value": "$57.07",
+   "change": "−1.60%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,094",
+   "change": "+1.32%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.61",
+   "change": "−0.01%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$88.22",
+   "change": "−2.68%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,647",
+   "change": "+0.78%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$49,244",
+   "change": "+4.78%"
+  }
+ ],
+ "markets_note": "Latest feed figures; US stocks closed early on Christmas Eve. Brent and gold are live quotes; bitcoin trades around the clock.",
+ "weather": {
+  "now": "14° / 3°",
+  "cond": "light rain shower",
+  "summary": "Now 4°C, feels like 1°C, humidity 68%.",
+  "days": [
+   {
+    "d": "FRI",
+    "c": "Patchy rain nearby",
+    "t": "14° / 3°"
+   },
+   {
+    "d": "SAT",
+    "c": "Patchy rain nearby",
+    "t": "7° / 2°"
+   },
+   {
+    "d": "SUN",
+    "c": "Patchy rain nearby",
+    "t": "6° / 3°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "€100K",
+   "text": "daily fine Meta faces from January 18 if it does not comply"
+  },
+  {
+   "big": "5 of 781",
+   "text": "test attacks detected by the monitoring METR examined"
+  },
+  {
+   "big": "2028",
+   "text": "target year (late) for first KAAN deliveries"
+  }
+ ]
+}
