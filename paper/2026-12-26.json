@@ -1,0 +1,136 @@
+{
+ "tagline": "A lab chief asks for a referee",
+ "lead": {
+  "kicker": "AI Policy",
+  "headline": "Altman Asks Washington for an AI Agency",
+  "deck": "OpenAI's chief wants a new federal body for the most capable systems, with limits on how far they can advance.",
+  "body": [
+   "Sam Altman, the chief executive of OpenAI, is urging the US government to create a new federal agency to lead its work on AI safety. In a post on X on December 23 he called this an urgent moment for AI, writing that models are now smarter than people in some important ways and that the shift requires the federal government's attention.",
+   "The agency would have a dual mandate: to protect people from serious harms AI could cause, and to ensure they have abundant access to the technology and its benefits. Altman said it should focus only on the most capable labs, and only on systems reasonably capable of causing catastrophic harm.",
+   "Those systems would have to observe common capability limits and meet safety case requirements before moving past them. Eventually, he wrote, the agency will have to limit how smart AI can be relative to people, with the ceiling rising as human capability increases.",
+   "Altman argued for an agency because AI and its science change too quickly for fixed laws. He favours a national framework over state-by-state rules, but said OpenAI will keep working with California and other states until one exists. The agency could also represent the US in setting international safety standards.",
+   "This is a proposal from a company boss, not government policy. It follows a wider debate about pacing: Anthropic chief Dario Amodei has argued that slowing down will need coordination among frontier labs and governments."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Read Altman's own post and separate the three ideas: who would be covered, what a safety case must show, and who sets the capability limits.",
+    "If you build on frontier models, keep your evaluations and safety notes written down; the proposal targets the largest labs, but the habit of showing why a system is safe travels well."
+   ]
+  },
+  "source": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "image": {
+   "src": "/assets/times/the-attention-of-the-federal-government.webp",
+   "alt": "Sam Altman gesturing with both hands while speaking on a stage",
+   "caption": "Sam Altman speaking at an earlier public event.",
+   "credit": "Photo: techcrunch.com"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Şimşek Sees 21% Inflation in 2027",
+   "body": [
+    "Finance Minister Mehmet Şimşek told CNN Türk it is highly likely inflation will fall to 21% next year, provided no major new shock arrives. The market expects 24%.",
+    "Annual inflation was 30.08% in November. Şimşek said the Central Bank estimates the war has added at least seven points to it."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Suspected AI Hack Hits Korean Travellers",
+   "body": [
+    "South Korea's customs service says data on about 860,000 users of its traveller declaration site may have been exposed, including names and dates of birth.",
+    "The agency blocked the unusual access and is still investigating how it happened and how far it went."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,430.93",
+   "change": "+0.71%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "25,187.15",
+   "change": "+0.63%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,539.15",
+   "change": "+0.86%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$141.83",
+   "change": "+0.72%"
+  },
+  {
+   "name": "Intel",
+   "value": "$57.07",
+   "change": "−1.60%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,074",
+   "change": "−0.19%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.62",
+   "change": "+0.25%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$90.80",
+   "change": "+0.17%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,647",
+   "change": "+0.78%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$49,444",
+   "change": "+0.52%"
+  }
+ ],
+ "markets_note": "Latest feed figures; US markets were shut for Christmas. Bitcoin trades around the clock.",
+ "weather": {
+  "now": "9° / 1°",
+  "cond": "partly cloudy",
+  "summary": "Now 2°C, feels like 0°C, humidity 88%.",
+  "days": [
+   {
+    "d": "SAT",
+    "c": "Patchy rain nearby",
+    "t": "9° / 1°"
+   },
+   {
+    "d": "SUN",
+    "c": "Patchy rain nearby",
+    "t": "7° / 2°"
+   },
+   {
+    "d": "MON",
+    "c": "Patchy rain nearby",
+    "t": "6° / 2°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "860,000",
+   "text": "people whose data may be exposed in the Korea customs hack"
+  },
+  {
+   "big": "21%",
+   "text": "Şimşek's inflation forecast for Türkiye in 2027"
+  },
+  {
+   "big": "13.4T",
+   "text": "yen in Japan's record draft defence budget"
+  }
+ ]
+}
