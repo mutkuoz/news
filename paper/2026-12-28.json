@@ -1,0 +1,131 @@
+{
+ "tagline": "A law without a signature",
+ "lead": {
+  "kicker": "Chips & AI",
+  "headline": "Chip Controls to Become Law Without Trump",
+  "deck": "The president calls the bill unnecessary but says he will not veto it, days after saying he would sign.",
+  "body": [
+   "President Trump said on Sunday that he will not sign the Export Controls Modernization Act of 2026, and will not veto it either. The bill, meant to limit China's access to advanced AI chips and related technology, becomes law on January 1 without his signature.",
+   "Congress passed it without a single vote against: the Senate by unanimous consent and the House by 331 to 0. It was split off from a broader defence policy bill, and support was driven partly by anger over a scandal involving Nvidia and reports that chips were diverted to China.",
+   "The law requires exported chips to carry location verification or another way of checking that they have not been diverted. It raises penalties, bans sales of Nvidia's more advanced Blackwell chips to China, and requires the administration to tell Congress when certain chips are approved for sale there.",
+   "Trump said the bill does serious damage to relations with China and blamed it for Beijing ending a pledge to buy American farm goods. On Thursday he had indicated that he would sign it, and he has not explained the change.",
+   "China has protested and warned of retaliation. Reuters reported last week that Beijing is weighing much broader curbs on rare earths, possibly including an outright ban, though it could not confirm that any decision had been taken."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "If a project of yours depends on rented or imported GPUs, list which parts rely on Nvidia hardware and check your provider's export terms after January 1.",
+    "Watch for China's formal response and the January 10 expiry of its suspended rare earth rules; either could affect hardware supply and prices."
+   ]
+  },
+  "source": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+  "image": {
+   "src": "/assets/times/s-effort-to-restrict-chip-sales-to-china.jpg",
+   "alt": "President Trump speaking in front of an American flag",
+   "caption": "President Trump, who let the chip bill proceed while declining to sign it.",
+   "credit": "Photo: aljazeera.com"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Foreign Investment Fell 17% This Year",
+   "body": [
+    "Direct investment from abroad was $9.4 billion in the first ten months of 2026, down 17% on the year, Hürriyet Daily News reports.",
+    "The investors' association YASED expects appetite to rise in 2027 as financing gets cheaper, and wants structural reforms and more predictable rules."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Google Fences Gemini Off From Code-Breaking",
+   "body": [
+    "Google says its newest Gemini models will refuse to help weaken widely used cryptography, starting with Carbon and Neon.",
+    "Defensive work such as moving to post-quantum encryption should still be allowed, though the company says some requests may be refused needlessly."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,430.93",
+   "change": "+0.71%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "25,187.15",
+   "change": "+0.63%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,539.15",
+   "change": "+0.86%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$141.83",
+   "change": "+0.72%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,074",
+   "change": "−0.19%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.65",
+   "change": "+0.05%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$87.87",
+   "change": "−3.23%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,607",
+   "change": "−1.10%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$48,459",
+   "change": "−1.70%"
+  }
+ ],
+ "markets_note": "Latest feed figures, taken before Monday's opening in Istanbul and New York.",
+ "weather": {
+  "now": "6° / 4°",
+  "cond": "light drizzle",
+  "summary": "Now 4°C, feels like 2°C, humidity 92%.",
+  "days": [
+   {
+    "d": "MON",
+    "c": "Patchy rain nearby",
+    "t": "6° / 4°"
+   },
+   {
+    "d": "TUE",
+    "c": "Moderate snow",
+    "t": "5° / -1°"
+   },
+   {
+    "d": "WED",
+    "c": "Partly Cloudy",
+    "t": "4° / -2°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "331–0",
+   "text": "House vote for the chip export control bill"
+  },
+  {
+   "big": "Jan 1",
+   "text": "the day the bill becomes law without a signature"
+  },
+  {
+   "big": "17%",
+   "text": "fall in foreign direct investment into Türkiye this year"
+  }
+ ]
+}
