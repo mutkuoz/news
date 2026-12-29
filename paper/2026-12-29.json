@@ -1,0 +1,136 @@
+{
+ "tagline": "Follow the servers",
+ "lead": {
+  "kicker": "Chips & AI",
+  "headline": "Singapore Charges Megaspeed Over Nvidia Servers",
+  "deck": "Two charges cover 576 machines worth $161.8 million that prosecutors say came from fraud.",
+  "body": [
+   "Singapore on Monday charged Megaspeed, a former Nvidia customer, with two offences under its law on the proceeds of crime. The charges cover 576 servers worth $161.84 million, which authorities say were obtained through fraud.",
+   "The first charge concerns 512 Dell servers valued at $142.8 million, and the second 64 Asus servers valued at about $19 million. All used Nvidia's H800 chip, a scaled-down version of the H100. Prosecutors allege that Megaspeed conspired with a local company, Aperia International, in 2024, and that the machines were passed to another Singapore firm, Superphi.",
+   "Aperia and Superphi already face charges of their own, and the case is adjourned to February 22. If convicted, Megaspeed could be fined up to S$1 million per charge or twice the value of the criminal proceeds, whichever is higher.",
+   "The Singapore case is separate from the United States investigation into alleged efforts to route Nvidia chips to China. Megaspeed has not been charged in the US and denies the diversion allegations.",
+   "Senior Minister K. Shanmugam said Singapore will not let itself be used as a conduit for getting around other countries' export controls. The company is also tied to the affair that led to Nvidia chief Jensen Huang's brief resignation in November."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "If you rent GPUs from a smaller cloud provider, check who runs it and whether it or its parent is under investigation or on a US blacklist, and keep a second provider ready.",
+    "Treat the charges as allegations for now; the next point to check is the February 22 court date."
+   ]
+  },
+  "source": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+  "image": {
+   "src": "/assets/times/now-faces-criminal-charges-in-singapore.webp",
+   "alt": "Megaspeed International sign on a glass office wall",
+   "caption": "The Megaspeed name on a glass wall at an office entrance.",
+   "credit": "Photo: techcrunch.com"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Aselsan Lands $549 Million From TUSAŞ",
+   "body": [
+    "Aselsan has signed contracts worth $549.3 million with Turkish Aerospace Industries to mass-produce aircraft systems, including avionics, radar and electronic warfare equipment.",
+    "The defence firm reported the deals on December 28 without giving a delivery schedule. It won a record $14 billion in new contracts in the first nine months of 2026."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Nvidia Wants a Frontier Model of Its Own",
+   "body": [
+    "Jensen Huang says Nvidia will become a frontier AI model company, pushing its language models to the level it claims in robotics, biology and transportation.",
+    "The move could put the chipmaker in competition with some of its biggest customers. Huang also plans for Nvidia to keep some hardware and rent it out."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,418.97",
+   "change": "−0.16%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "25,090.63",
+   "change": "−0.38%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,481.92",
+   "change": "−0.11%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$141.85",
+   "change": "+0.01%"
+  },
+  {
+   "name": "Intel",
+   "value": "$58.44",
+   "change": "+2.40%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,043",
+   "change": "−0.27%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.67",
+   "change": "+0.04%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$88.90",
+   "change": "−1.39%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,615",
+   "change": "+0.32%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$49,088",
+   "change": "−0.30%"
+  }
+ ],
+ "markets_note": "Latest feed figures, taken before Tuesday's opening in Istanbul and New York.",
+ "weather": {
+  "now": "4° / -0°",
+  "cond": "moderate snow",
+  "summary": "Now 3°C, feels like 1°C, humidity 98%.",
+  "days": [
+   {
+    "d": "TUE",
+    "c": "Moderate snow",
+    "t": "4° / -0°"
+   },
+   {
+    "d": "WED",
+    "c": "Partly Cloudy",
+    "t": "4° / -2°"
+   },
+   {
+    "d": "THU",
+    "c": "Sunny",
+    "t": "5° / -3°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "576",
+   "text": "Nvidia-powered servers named in the Singapore charges"
+  },
+  {
+   "big": "$161.8M",
+   "text": "the value authorities put on those servers"
+  },
+  {
+   "big": "Feb 22",
+   "text": "the date the Megaspeed case is adjourned to"
+  }
+ ]
+}
