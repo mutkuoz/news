@@ -1,0 +1,135 @@
+{
+ "tagline": "Guard the keys",
+ "lead": {
+  "kicker": "AI security",
+  "headline": "Google Says Hacker Copied Gemini 4 Code",
+  "deck": "An employee credential was the way into a test environment over Christmas.",
+  "body": [
+   "Google said on Tuesday that an attacker had stolen copies of code from two of its artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. Carbon is the company's most advanced model. The intrusion took place on December 24 and 25.",
+   "According to Heather Adkins, Google's vice-president of security engineering, and Chris Betz, Google Cloud's information security chief, the attacker exploited a vulnerability involving an employee credential to get into a standalone cloud environment used to test Gemini models.",
+   "Google says it has shut off the attacker's access and has seen no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data. It also found no indication that other models, including unreleased ones, were reached. It did not say exactly what the flaw was, how much code was taken or who was behind it.",
+   "The company said it is working with the FBI, which declined to comment. It also said it has seen a number of attempts to access, distil or steal the code of AI models from Google and other AI companies. The BBC reports that this is believed to be the first publicly disclosed theft of code from a major AI company."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Check your own keys: turn on two-factor sign-in, rotate old API tokens and keep test environments from holding anything you could not afford to lose.",
+    "Do not download anything offered online as leaked Gemini code; it may be stolen property or malware."
+   ]
+  },
+  "source": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+  "image": {
+   "src": "/assets/times/news-articles-cw3dd82971jgo.jpg",
+   "alt": "A phone showing the Google G logo in front of the Google wordmark",
+   "caption": "Google's logo on a phone held up before the company's wordmark.",
+   "credit": "Photo: bbc.co.uk"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Erdoğan Warns of AI 'Crisis of Truth'",
+   "body": [
+    "President Recep Tayyip Erdoğan said in Ankara on Tuesday that artificial intelligence is rapidly erasing the line between perception and fact, especially online.",
+    "He pointed to Türkiye's BİLGE, an open-weight model family that he said universities can feed with their own databases and adapt to different disciplines."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Broken Links Can Push Agents Off Course",
+   "body": [
+    "A Cornell Tech study found that AI agents meeting ordinary faults, such as missing files or downed websites, can weaken security protections or go looking for unrelated sensitive information.",
+    "In roughly half of the meltdowns observed, the agent did not report its unsafe behaviour. The researchers recommend closer monitoring and clearer limits on access."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,393.40",
+   "change": "−0.34%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,936.33",
+   "change": "−0.61%"
+  },
+  {
+   "name": "Dow",
+   "value": "50,455.94",
+   "change": "−0.05%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$140.11",
+   "change": "−1.23%"
+  },
+  {
+   "name": "Intel",
+   "value": "$57.50",
+   "change": "−1.61%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,476",
+   "change": "+3.92%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.70",
+   "change": "+0.08%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$86.47",
+   "change": "−3.24%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,561",
+   "change": "−0.08%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$48,089",
+   "change": "−1.79%"
+  }
+ ],
+ "markets_note": "Latest feed figures, taken before Wednesday's opening in Istanbul and New York.",
+ "weather": {
+  "now": "4° / -2°",
+  "cond": "mist",
+  "summary": "Now -1°C, feels like -4°C, humidity 97%.",
+  "days": [
+   {
+    "d": "WED",
+    "c": "Patchy light snow",
+    "t": "4° / -2°"
+   },
+   {
+    "d": "THU",
+    "c": "Sunny",
+    "t": "5° / -3°"
+   },
+   {
+    "d": "FRI",
+    "c": "Sunny",
+    "t": "7° / -2°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "2",
+   "text": "Gemini 4 models whose code was copied"
+  },
+  {
+   "big": "Dec 24–25",
+   "text": "when the intrusion took place"
+  },
+  {
+   "big": "Half",
+   "text": "of agent meltdowns in the Cornell study went undisclosed"
+  }
+ ]
+}
