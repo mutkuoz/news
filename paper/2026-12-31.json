@@ -1,0 +1,136 @@
+{
+ "tagline": "On the last day of the year, read the permissions.",
+ "lead": {
+  "kicker": "AI & Privacy",
+  "headline": "Anthropic Pulls a Hidden Device Check From Claude",
+  "deck": "An anti-fraud test in Claude Desktop collected machine details without telling users. The company says it is off and the data is being deleted.",
+  "body": [
+   "Anthropic has withdrawn a test that quietly collected information about computers running its Claude Desktop app. It ran from 15 to 27 December on fewer than 10% of Free, Pro, Max and Ultra accounts, and was not run on Team or Enterprise accounts.",
+   "The aim, the company says, was to catch people creating fake accounts in bulk and reselling access to Claude. The code gathered details such as whether a disk was encrypted and whether a VPN was in use. MacRumors reports that it also collected computer IDs, hardware serial numbers and processor details.",
+   "Users were not told. A researcher posting as WildVariable01 shared the code on 26 December. Anthropic says the test did not read chats, documents or anything typed, but acknowledged that the code was broader than the test required. It says it will find ways to be more transparent about future tests.",
+   "A similar check in the iOS and Android apps has been disabled and will be removed in a later update. Anthropic says it is deleting what it gathered, except where the law requires it to be kept. MacRumors reports that users cannot tell whether their account was included.",
+   "It is not the first such episode. Earlier this year the company removed hidden code from Claude Code that had been identifying some users in China. CNBC reports that the new case drew public criticism, including from security industry figures, and calls for an independent audit."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Update Claude Desktop to the latest version, and update the phone app too when the release that removes the code arrives.",
+    "Check what each desktop AI tool can reach, and run ones you do not need to install in the browser instead."
+   ]
+  },
+  "source": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+  "image": {
+   "src": "/assets/times/6-12-29-anthropic-removes-claude-spyware.jpg",
+   "alt": "The Claude logo: an orange burst beside the word Claude",
+   "caption": "The logo of Claude, whose desktop app carried the data-collection test.",
+   "credit": "Photo: macrumors.com"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "S-400s Have Left the Country",
+   "body": [
+    "Ankara's defence ministry said on Wednesday that the Russian-made S-400 system is no longer in Türkiye and that it has written to US Defence Secretary Pete Hegseth. It did not say where the system went.",
+    "US law bars Türkiye from the F-35 programme while it holds the system, so the move clears a key hurdle. Congress, with Democrats in control from 3 January, could still complicate matters."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Microsoft's AI Chief Puts a Date on It",
+   "body": [
+    "Mustafa Suleyman, who runs Microsoft AI, predicted in a long post that AI will surpass human intelligence by the end of 2027.",
+    "He called for international cooperation, including with China, and a coordinated slowdown of systems that can improve themselves. These are forecasts, not established facts."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,331.44",
+   "change": "−0.84%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,729.82",
+   "change": "−0.83%"
+  },
+  {
+   "name": "Dow",
+   "value": "49,962.51",
+   "change": "−0.98%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$136.67",
+   "change": "−2.46%"
+  },
+  {
+   "name": "Intel",
+   "value": "$56.57",
+   "change": "−1.62%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,517",
+   "change": "+0.36%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.83",
+   "change": "+0.26%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$86.97",
+   "change": "−0.07%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,580",
+   "change": "+1.32%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$50,895",
+   "change": "+5.96%"
+  }
+ ],
+ "markets_note": "Latest feed figures, taken before Thursday's opening in Istanbul and New York.",
+ "weather": {
+  "now": "5° / -3°",
+  "cond": "haze",
+  "summary": "Now -3°C, feels like -5°C, humidity 85%.",
+  "days": [
+   {
+    "d": "THU",
+    "c": "Sunny",
+    "t": "5° / -3°"
+   },
+   {
+    "d": "FRI",
+    "c": "Partly Cloudy",
+    "t": "7° / -2°"
+   },
+   {
+    "d": "SAT",
+    "c": "Cloudy",
+    "t": "8° / -1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "13",
+   "text": "days, 15 to 27 December inclusive, that the device check ran"
+  },
+  {
+   "big": "Under 10%",
+   "text": "of eligible consumer accounts included in the test"
+  },
+  {
+   "big": "$15.7bn",
+   "text": "Broadcom loan Oracle has reportedly arranged for OpenAI chips"
+  }
+ ]
+}
