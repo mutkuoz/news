@@ -1,0 +1,136 @@
+{
+ "tagline": "New year, new passwords.",
+ "lead": {
+  "kicker": "AI & Security",
+  "headline": "Anthropic Puts Security First for 2027",
+  "deck": "Its chief executive says protecting models now comes ahead of building them faster, and backs laws that would make labs earn their computing power.",
+  "body": [
+   "Anthropic will make security its top priority in the new year, chief executive Dario Amodei wrote on X on 30 December, even if that slows the development of new models. Some of the company's strongest model builders have already moved to security work, and he said the shift will grow in January.",
+   "The pledge followed a rough week for the industry. Google said an attacker had copied code from two of its Gemini 4 models on 24 and 25 December. Reuters, citing an unnamed source, reported that hackers also tried to break into Anthropic around the same time and failed. It could not confirm that the same attacker was behind both.",
+   "Anthropic found no sign that source code, customer or employee data, or model weights were affected. Amodei did not claim this was all down to good defences. Who resists an attack and who falls prey to one, he wrote, can involve a lot of luck, and the company's security must become much stronger soon.",
+   "He also said Anthropic is broadly supportive of laws that would tie the computing power a lab may use for research to clear security standards. Having a lead is pointless, he argued, if intellectual property and models can simply be stolen.",
+   "There are markers to watch. In November the company delayed pretraining its next model by at least six weeks, until January. Its safety roadmap aims to have at least 60% of a long list of protections fully or almost fully in place by 1 July, a target it has only moderate confidence of meeting."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Rotate old API keys and tokens, delete the ones no project uses, and turn on two-factor sign-in for code and model accounts.",
+    "Keep secrets out of repositories and test environments: Google's intruder got in through a separate cloud environment used for testing."
+   ]
+  },
+  "source": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+  "image": {
+   "src": "/assets/times/dei-anthropic-security-top-priority-2027.jpg",
+   "alt": "A man in glasses speaking at a World Economic Forum session",
+   "caption": "A World Economic Forum session, pictured with TNW's report on Amodei's security pledge.",
+   "credit": "Photo: thenextweb.com"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Ankara Sends Washington Its Wish List",
+   "body": [
+    "With the Russian S-400 system gone, Defence Minister Yaşar Güler has written to US Defence Secretary Pete Hegseth setting out what Ankara expects next.",
+    "It wants restrictions on Türkiye's defence industry lifted and the legal and administrative steps completed. The US State Department has welcomed the removal as significant progress."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Data Centres Get a Licence for Orbit",
+   "body": [
+    "US regulators have approved Starcloud, a two-year-old Nvidia-backed start-up, to deploy up to 88,000 satellites as data centres, starting in 2028.",
+    "Astronomers warn that with a life of about five years each, roughly 17,600 would need replacing every year."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,265.61",
+   "change": "−0.90%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,493.17",
+   "change": "−0.96%"
+  },
+  {
+   "name": "Dow",
+   "value": "49,520.78",
+   "change": "−0.88%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$134.85",
+   "change": "−1.33%"
+  },
+  {
+   "name": "Intel",
+   "value": "$55.52",
+   "change": "−1.86%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,762",
+   "change": "+2.13%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.84",
+   "change": "+0.09%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$90.26",
+   "change": "+3.71%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,589",
+   "change": "+1.56%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$49,216",
+   "change": "−1.45%"
+  }
+ ],
+ "markets_note": "Latest feed figures at press time; most exchanges are closed for New Year's Day.",
+ "weather": {
+  "now": "7° / -3°",
+  "cond": "clear",
+  "summary": "Now -3°C, feels like -6°C, humidity 80%.",
+  "days": [
+   {
+    "d": "FRI",
+    "c": "Partly Cloudy",
+    "t": "7° / -3°"
+   },
+   {
+    "d": "SAT",
+    "c": "Overcast",
+    "t": "8° / -1°"
+   },
+   {
+    "d": "SUN",
+    "c": "Sunny",
+    "t": "9° / -1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "6 weeks",
+   "text": "minimum delay Anthropic set in November to pretraining its next model"
+  },
+  {
+   "big": "60%",
+   "text": "share of listed protections Anthropic aims to have fully or almost fully in place by 1 July"
+  },
+  {
+   "big": "6.1%",
+   "text": "gain in the S&P 500 over 2026"
+  }
+ ]
+}
