@@ -1,0 +1,136 @@
+{
+ "tagline": "Patch first, celebrate later.",
+ "lead": {
+  "kicker": "Cybersecurity & AI",
+  "headline": "Europe's Banks Pull the Plug as AI Hacks Mount",
+  "deck": "At least 18 lenders in six countries have cut back online services, some after breaches and others as a precaution.",
+  "body": [
+   "At least 18 European banks in six countries restricted online services over the past two weeks, The Record reported on 31 December. Some had been breached and others acted as a precaution, amid fears that AI-enabled attacks could disrupt the financial system. No authority has linked the disruptions to one another.",
+   "Italy has been hit hard. CSE, which runs IT for 223 banks, confirmed a Christmas attack that blocked about 5 million customers from online services, and said no data or money was stolen. It then planned to suspend online services until 4 January to fix weaknesses that, its chief executive said, AI makes easy to find and exploit.",
+   "The Italian government counted 1,422 cyber incidents between 1 October and 28 December, up from 137 a year earlier. The share of attacks that exploited vulnerabilities rose from 7.1% to 60.6%, which the government linked to agentic AI.",
+   "In the Netherlands, trouble at BNG Bank, which handles allowance payments for about 95% of municipalities, left some councils unable to pay welfare benefits. Some handed out cash. Banks in Malta, Germany, France and Belgium have also reported incidents or suspended services.",
+   "Regulators had seen it coming. A European Central Bank board member said banks reported 90 cyber incidents to it in 2026, double the figure a year earlier, and the Bank of England's 2027 stress test will examine an AI-related operational disruption."
+  ],
+  "box": {
+   "title": "What Utku should do",
+   "items": [
+    "Update dependencies and anything exposed to the internet now: exploiting known weaknesses is where Italy saw the sharpest rise.",
+    "Check your own apps' third-party providers and keep an offline fallback: the ECB says about 40% of major incidents at big banks come through outside suppliers."
+   ]
+  },
+  "source": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+  "image": {
+   "src": "/assets/times/banks-shut-online-services-amid-ai-fears.png",
+   "alt": "The European Central Bank tower in Frankfurt",
+   "caption": "The European Central Bank's Frankfurt tower; the ECB counts twice as many bank cyber incidents as a year earlier.",
+   "credit": "Photo: therecord.media"
+  }
+ },
+ "secondary": [
+  {
+   "kicker": "Türkiye",
+   "headline": "Togg and KAAN Close the Year on a High",
+   "body": [
+    "Togg built 61,222 vehicles in 2026, including 9,891 in December, Industry and Technology Minister Mehmet Fatih Kacır said. There are now 150,052 on the road.",
+    "On 31 December a new prototype of the KAAN fighter retracted its landing gear, climbed to 15,000 feet and stayed airborne for 34 minutes."
+   ]
+  },
+  {
+   "kicker": "AI",
+   "headline": "Claude Users Take Anthropic to Court",
+   "body": [
+    "Two subscribers filed a proposed class action in San Francisco on 30 December over Umber Finch, a Claude Desktop program that inspected computers without asking.",
+    "Anthropic says the test reached fewer than 10% of individual accounts, did not read chats or documents, and has been removed, with the data being deleted except where law requires keeping it. The claims are untested."
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,265.61",
+   "change": "−0.90%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,493.17",
+   "change": "−0.96%"
+  },
+  {
+   "name": "Dow",
+   "value": "49,520.78",
+   "change": "−0.88%"
+  },
+  {
+   "name": "Nvidia",
+   "value": "$134.85",
+   "change": "−1.33%"
+  },
+  {
+   "name": "Intel",
+   "value": "$55.52",
+   "change": "−1.86%"
+  },
+  {
+   "name": "BIST 100",
+   "value": "11,762",
+   "change": "+2.13%"
+  },
+  {
+   "name": "USD / TRY",
+   "value": "51.79",
+   "change": "+0.19%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "$90.33",
+   "change": "+3.79%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,597",
+   "change": "+1.79%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$47,253",
+   "change": "−4.20%"
+  }
+ ],
+ "markets_note": "Latest feed figures at press time; stock exchanges are closed for the weekend.",
+ "weather": {
+  "now": "8° / -1°",
+  "cond": "overcast",
+  "summary": "Now -1°C, feels like -4°C, humidity 72%.",
+  "days": [
+   {
+    "d": "SAT",
+    "c": "Overcast",
+    "t": "8° / -1°"
+   },
+   {
+    "d": "SUN",
+    "c": "Sunny",
+    "t": "9° / -1°"
+   },
+   {
+    "d": "MON",
+    "c": "Overcast",
+    "t": "9° / -1°"
+   }
+  ]
+ },
+ "stats": [
+  {
+   "big": "18+",
+   "text": "European banks that restricted online services in two weeks"
+  },
+  {
+   "big": "1,422",
+   "text": "cyber incidents Italy counted from 1 October to 28 December, against 137 a year earlier"
+  },
+  {
+   "big": "5m",
+   "text": "bank customers blocked from online services by the Christmas attack on CSE"
+  }
+ ]
+}
